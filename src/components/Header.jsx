@@ -14,13 +14,22 @@ export default function Header() {
             <span /><span /><span />
           </button>
 
-          {/* Logo */}
+          {/* Logo — matches Metro's cart-in-box + METRO Online text */}
           <a href="/" className="logo-link">
             <div className="logo-wrap">
-              <div className="logo-cart-icon">🛒</div>
+              <div className="logo-icon-box">
+                <svg width="30" height="30" viewBox="0 0 36 36" fill="none">
+                  <rect width="36" height="36" rx="4" fill="#0057B8"/>
+                  <path d="M6 10h24M6 14h24" stroke="#fff" strokeWidth="1.5" opacity="0.4"/>
+                  <path d="M10 14v10a2 2 0 002 2h12a2 2 0 002-2V14" stroke="#FFC107" strokeWidth="1.8" strokeLinecap="round"/>
+                  <path d="M14 14v-3a4 4 0 018 0v3" stroke="#FFC107" strokeWidth="1.8" strokeLinecap="round"/>
+                  <circle cx="14" cy="26" r="1.5" fill="#FFC107"/>
+                  <circle cx="22" cy="26" r="1.5" fill="#FFC107"/>
+                </svg>
+              </div>
               <div className="logo-text-wrap">
                 <span className="logo-metro">METRO</span>
-                <span className="logo-online"> Online</span>
+                <span className="logo-online">Online</span>
               </div>
             </div>
           </a>
@@ -43,7 +52,7 @@ export default function Header() {
 
           {/* Location */}
           <button className="location-btn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
               <circle cx="12" cy="10" r="3"/>
             </svg>
@@ -68,7 +77,7 @@ export default function Header() {
           {/* Cart */}
           <button className="cart-btn">
             <span className="cart-badge">{cartCount}</span>
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
               <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
               <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
             </svg>
@@ -78,12 +87,12 @@ export default function Header() {
         {/* Mobile Menu */}
         {menuOpen && (
           <div className="mobile-menu">
-            <a href="/category/fruits-vegetables">Fruits & Vegetables</a>
-            <a href="/category/meat">Meat</a>
+            <a href="/category/fresh-food/fruits-and-vegetables">Fruits & Vegetables</a>
+            <a href="/category/fresh-food/meat">Meat</a>
             <a href="/category/beverages">Beverages</a>
             <a href="/category/dairy">Dairy</a>
-            <a href="/category/snacks">Snacks</a>
-            <a href="/category/electronics">Electronics</a>
+            <a href="/category/grocery/snacks">Snacks</a>
+            <a href="/nf_shopping/campaign/category/electronics-gala">Electronics Gala</a>
           </div>
         )}
       </header>
@@ -91,7 +100,7 @@ export default function Header() {
       <style>{`
         .header {
           background: #fff;
-          box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+          box-shadow: 0 1px 4px rgba(0,0,0,0.1);
           position: sticky;
           top: 0;
           z-index: 1000;
@@ -99,17 +108,19 @@ export default function Header() {
         .header-inner {
           display: flex;
           align-items: center;
-          gap: 12px;
-          padding: 10px 16px;
+          gap: 10px;
+          padding: 8px 16px;
           max-width: 1300px;
           margin: 0 auto;
+          min-height: 56px;
         }
         .menu-btn {
           display: flex;
           flex-direction: column;
           gap: 5px;
-          padding: 4px;
+          padding: 6px 4px;
           cursor: pointer;
+          flex-shrink: 0;
         }
         .menu-btn span {
           display: block;
@@ -117,35 +128,38 @@ export default function Header() {
           height: 2px;
           background: #333;
           border-radius: 2px;
-          transition: 0.3s;
         }
         .logo-link { text-decoration: none; flex-shrink: 0; }
-        .logo-wrap { display: flex; align-items: center; gap: 6px; }
-        .logo-cart-icon {
-          font-size: 28px;
-          background: var(--metro-blue);
-          border-radius: 6px;
-          padding: 4px 8px;
+        .logo-wrap { display: flex; align-items: center; gap: 2px; }
+        .logo-icon-box { flex-shrink: 0; }
+        .logo-text-wrap {
+          display: flex;
+          flex-direction: column;
+          line-height: 1;
+          margin-left: 4px;
         }
-        .logo-text-wrap { display: flex; flex-direction: column; line-height: 1.1; }
         .logo-metro {
-          font-size: 20px;
+          font-size: 17px;
           font-weight: 700;
-          color: var(--metro-blue);
-          letter-spacing: 1px;
+          color: #0057B8;
+          letter-spacing: 0.5px;
+          font-family: Arial, sans-serif;
         }
         .logo-online {
-          font-size: 13px;
-          color: var(--metro-yellow);
+          font-size: 11px;
+          color: #FFC107;
           font-weight: 700;
+          font-style: italic;
+          font-family: Arial, sans-serif;
         }
         .search-form {
           flex: 1;
           display: flex;
-          border: 1.5px solid #ddd;
+          border: 1.5px solid #ccc;
           border-radius: 4px;
           overflow: hidden;
-          max-width: 500px;
+          max-width: 520px;
+          min-width: 150px;
         }
         .search-input {
           flex: 1;
@@ -155,13 +169,14 @@ export default function Header() {
           font-size: 14px;
           font-family: inherit;
           color: #333;
+          background: #fff;
         }
         .search-btn {
           background: #fff;
           border: none;
           border-left: 1px solid #ddd;
           padding: 0 14px;
-          color: var(--metro-gray);
+          color: #888;
           cursor: pointer;
           display: flex;
           align-items: center;
@@ -171,13 +186,16 @@ export default function Header() {
         .location-btn {
           display: flex;
           align-items: center;
-          gap: 8px;
+          gap: 6px;
           color: #333;
           cursor: pointer;
           font-family: inherit;
           flex-shrink: 0;
+          background: none;
+          border: none;
+          padding: 4px;
         }
-        .location-btn svg { color: var(--metro-blue); flex-shrink: 0; }
+        .location-btn svg { color: #0057B8; flex-shrink: 0; }
         .location-text {
           display: flex;
           flex-direction: column;
@@ -185,15 +203,18 @@ export default function Header() {
           line-height: 1.3;
         }
         .deliver-label { font-size: 11px; color: #888; }
-        .deliver-city { font-size: 13px; font-weight: 700; color: var(--metro-blue); }
+        .deliver-city { font-size: 13px; font-weight: 700; color: #0057B8; }
         .account-btn {
           display: flex;
           align-items: center;
-          gap: 8px;
+          gap: 6px;
           color: #333;
           cursor: pointer;
           font-family: inherit;
           flex-shrink: 0;
+          background: none;
+          border: none;
+          padding: 4px;
         }
         .account-btn svg { color: #555; }
         .account-text {
@@ -207,15 +228,17 @@ export default function Header() {
         .cart-btn {
           position: relative;
           cursor: pointer;
-          color: #333;
+          color: #0057B8;
           padding: 4px 6px;
           flex-shrink: 0;
+          background: none;
+          border: none;
         }
         .cart-badge {
           position: absolute;
-          top: -4px;
-          right: -4px;
-          background: var(--metro-blue);
+          top: -2px;
+          right: -2px;
+          background: #0057B8;
           color: #fff;
           font-size: 10px;
           font-weight: 700;
@@ -225,13 +248,14 @@ export default function Header() {
           display: flex;
           align-items: center;
           justify-content: center;
+          line-height: 1;
         }
         .mobile-menu {
           display: flex;
           flex-direction: column;
           background: #fff;
           border-top: 1px solid #eee;
-          padding: 8px 0;
+          padding: 4px 0;
           box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
         .mobile-menu a {
@@ -239,12 +263,14 @@ export default function Header() {
           font-size: 14px;
           color: #333;
           border-bottom: 1px solid #f5f5f5;
-          transition: background 0.2s;
         }
         .mobile-menu a:hover { background: #f0f6ff; color: var(--metro-blue); }
-        @media (max-width: 768px) {
+        @media (max-width: 900px) {
           .location-btn .location-text, .account-text { display: none; }
-          .search-form { max-width: 180px; }
+        }
+        @media (max-width: 600px) {
+          .search-form { max-width: 160px; }
+          .account-btn { display: none; }
         }
       `}</style>
     </>

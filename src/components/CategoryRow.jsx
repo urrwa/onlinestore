@@ -1,165 +1,169 @@
-import { categories } from '../data/products';
-
-const categoryColors = {
-  'fruits-vegetables': '#4caf50',
-  'meat': '#f44336',
-  'tea-coffee': '#795548',
-  'flour-rice-pulses': '#ff9800',
-  'beverages': '#2196f3',
-  'snacks': '#ff5722',
-  'frozen-snacks': '#00bcd4',
-  'health-beauty': '#e91e63',
-  'laundry-cleaning': '#3f51b5',
-  'toiletries': '#9c27b0',
-  'dairy': '#ffc107',
-  'electronics': '#1565c0',
-};
-
-const categoryBg = {
-  'fruits-vegetables': '#e8f5e9',
-  'meat': '#ffebee',
-  'tea-coffee': '#efebe9',
-  'flour-rice-pulses': '#fff3e0',
-  'beverages': '#e3f2fd',
-  'snacks': '#fbe9e7',
-  'frozen-snacks': '#e0f7fa',
-  'health-beauty': '#fce4ec',
-  'laundry-cleaning': '#e8eaf6',
-  'toiletries': '#f3e5f5',
-  'dairy': '#fffde7',
-  'electronics': '#e3f2fd',
-};
-
 export default function CategoryRow() {
+  const categories = [
+    { name: 'Electronics\nGala', href: '/nf_shopping/campaign/category/electronics-gala', isSpecial: true, label: 'Electronics Gala' },
+    { name: 'Fruits &\nVegetables', href: '/category/fresh-food/fruits-and-vegetables', emoji: '🥦', color: '#e8f5e9' },
+    { name: 'Meat', href: '/category/fresh-food/meat', emoji: '🥩', color: '#fce4ec' },
+    { name: 'Tea & Coffee', href: '/category/grocery/tea-and-coffee', emoji: '☕', color: '#fff3e0' },
+    { name: 'Flour, Rice &\nPulses', href: '/category/cooking-essentials/commodities', emoji: '🌾', color: '#fff8e1' },
+    { name: 'Beverages', href: '/category/beverages', emoji: '🥤', color: '#e3f2fd' },
+    { name: 'Snacks', href: '/category/grocery/snacks', emoji: '🍟', color: '#fafafa' },
+    { name: 'Frozen\nSnacks', href: '/category/frozen-food/frozen-ready-to-cook', emoji: '❄️', color: '#e1f5fe' },
+    { name: 'Health &\nBeauty', href: '/category/health-and-beauty', emoji: '💄', color: '#fce4ec' },
+    { name: 'Laundry &\nCleaning', href: '/category/household/laundry', emoji: '🧺', color: '#e8eaf6' },
+    { name: 'Toiletries', href: '/store/health-and-beauty/toiletries/women-care', emoji: '🧴', color: '#f3e5f5' },
+    { name: 'Dairy', href: '/category/dairy', emoji: '🥛', color: '#e3f2fd' },
+  ];
+
   return (
     <>
-      <div className="cat-section">
-        <div className="cat-scroll">
-          {/* Electronics Gala tile */}
-          <a href="/electronics-gala" className="cat-item cat-gala">
-            <div className="cat-gala-content">
-              <div className="gala-emoji">📺</div>
-              <div className="gala-text">
-                <div className="gala-label">METRO</div>
-                <div className="gala-label2">Electronics</div>
-                <div className="gala-label3">Gala</div>
-              </div>
-            </div>
-          </a>
-
-          {categories.filter(c => !c.special).map(cat => (
-            <a key={cat.id} href={`/category/${cat.slug}`} className="cat-item">
-              <div
-                className="cat-img-wrap"
-                style={{ background: categoryBg[cat.slug] || '#f5f5f5' }}
-              >
-                <span className="cat-emoji" style={{ color: categoryColors[cat.slug] || '#333' }}>
-                  {cat.emoji}
-                </span>
-                {cat.badge && <span className="cat-badge">{cat.badge}</span>}
+      <div className="cat-wrapper">
+        <div className="cat-row">
+          {categories.map((cat, i) => (
+            <a
+              key={i}
+              href={cat.href}
+              className={`cat-tile${cat.isSpecial ? ' cat-tile--special' : ''}`}
+            >
+              <div className="cat-img-wrap" style={cat.isSpecial ? {} : { background: cat.color }}>
+                {cat.isSpecial ? (
+                  <div className="special-inner">
+                    <div className="special-badge">40%<br/>OFF</div>
+                    <div className="special-text">
+                      <div className="special-title">METRO</div>
+                      <div className="special-title2">ELECTRONICS</div>
+                      <div className="special-title3">GALA</div>
+                      <div className="special-sub">YAAR BOHAT AALA!</div>
+                    </div>
+                  </div>
+                ) : (
+                  <span className="cat-emoji">{cat.emoji}</span>
+                )}
               </div>
               <span className="cat-name">{cat.name}</span>
             </a>
           ))}
-
-          {/* Electronics link on right */}
-          <a href="/category/electronics" className="cat-item cat-electronics-link">
-            <div className="cat-img-wrap" style={{ background: '#e3f2fd' }}>
-              <span className="cat-emoji" style={{ color: '#1565c0' }}>📺</span>
-            </div>
-            <span className="cat-name">Electronics</span>
-            <svg className="cat-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1565c0" strokeWidth="2.5">
-              <path d="m9 18 6-6-6-6"/>
-            </svg>
-          </a>
         </div>
+        <a href="/nf_shopping" className="electronics-link">
+          <span>Electronics</span>
+          <span className="el-arrow">›</span>
+        </a>
       </div>
 
       <style>{`
-        .cat-section {
+        .cat-wrapper {
+          position: relative;
           background: #fff;
-          border-bottom: 1px solid var(--metro-border);
-          padding: 0;
+          border-top: 1px solid #eee;
+          border-bottom: 1px solid #eee;
         }
-        .cat-scroll {
-          display: flex;
-          align-items: stretch;
-          overflow-x: auto;
+        .cat-row {
+          display: grid;
+          grid-template-columns: repeat(6, 1fr);
           gap: 0;
+          max-width: 1300px;
+          margin: 0 auto;
+          overflow-x: auto;
           scrollbar-width: none;
-          border-top: 1px solid var(--metro-border);
         }
-        .cat-scroll::-webkit-scrollbar { display: none; }
-        .cat-item {
+        .cat-row::-webkit-scrollbar { display: none; }
+        .cat-tile {
           display: flex;
           flex-direction: column;
           align-items: center;
           gap: 6px;
-          padding: 10px 10px 8px;
-          min-width: 80px;
-          flex-shrink: 0;
-          border-right: 1px solid var(--metro-border);
+          padding: 12px 8px;
           text-decoration: none;
           color: #333;
-          transition: background 0.2s;
-          position: relative;
+          border-right: 1px solid #f0f0f0;
+          border-bottom: 1px solid #f0f0f0;
+          transition: background 0.15s;
+          cursor: pointer;
+          min-width: 100px;
         }
-        .cat-item:last-child { border-right: none; }
-        .cat-item:hover { background: #f0f6ff; }
+        .cat-tile:hover { background: #f7faff; }
+        .cat-tile:last-child { border-right: none; }
         .cat-img-wrap {
-          width: 54px;
-          height: 54px;
+          width: 72px;
+          height: 72px;
           border-radius: 6px;
           display: flex;
           align-items: center;
           justify-content: center;
           overflow: hidden;
-          position: relative;
           flex-shrink: 0;
         }
-        .cat-emoji { font-size: 28px; }
-        .cat-badge {
-          position: absolute;
-          top: 2px;
-          right: 2px;
-          background: var(--metro-red);
-          color: #fff;
-          font-size: 9px;
-          font-weight: 700;
-          padding: 1px 4px;
-          border-radius: 3px;
-          white-space: nowrap;
+        .cat-emoji {
+          font-size: 36px;
+          line-height: 1;
         }
+        .cat-tile--special .cat-img-wrap {
+          background: linear-gradient(135deg, #0d2b5a 0%, #1a4f8a 50%, #0057B8 100%);
+          width: 72px;
+          height: 72px;
+        }
+        .special-inner {
+          display: flex;
+          align-items: center;
+          gap: 4px;
+          padding: 4px;
+          width: 100%;
+          height: 100%;
+        }
+        .special-badge {
+          background: #FFC107;
+          color: #000;
+          font-size: 10px;
+          font-weight: 900;
+          line-height: 1.1;
+          padding: 2px 3px;
+          border-radius: 3px;
+          text-align: center;
+          flex-shrink: 0;
+        }
+        .special-text {
+          color: #fff;
+          text-align: left;
+        }
+        .special-title { font-size: 8px; font-weight: 900; letter-spacing: 0.5px; }
+        .special-title2 { font-size: 6px; font-weight: 700; letter-spacing: 0.3px; }
+        .special-title3 { font-size: 8px; font-weight: 900; letter-spacing: 0.5px; }
+        .special-sub { font-size: 5px; color: #FFC107; font-weight: 600; }
         .cat-name {
           font-size: 11px;
-          font-weight: 600;
+          color: #444;
           text-align: center;
           line-height: 1.3;
-          color: #444;
-          max-width: 72px;
-          text-transform: uppercase;
-          letter-spacing: 0.3px;
+          white-space: pre-line;
+          font-weight: 500;
         }
-        .cat-gala {
-          min-width: 100px;
-          background: linear-gradient(135deg, #0d47a1, #1565c0);
-          color: #fff !important;
+        .electronics-link {
+          display: none;
+          align-items: center;
+          gap: 4px;
+          padding: 8px 16px;
+          font-size: 13px;
+          font-weight: 600;
+          color: #0057B8;
+          text-decoration: none;
+          white-space: nowrap;
+          border-left: 1px solid #eee;
+          flex-shrink: 0;
         }
-        .cat-gala:hover { background: linear-gradient(135deg, #1a237e, #0d47a1) !important; }
-        .cat-gala-content { display: flex; align-items: center; gap: 8px; }
-        .gala-emoji { font-size: 30px; }
-        .gala-text { display: flex; flex-direction: column; }
-        .gala-label { font-size: 11px; font-weight: 700; color: #fff; letter-spacing: 0.5px; }
-        .gala-label2 { font-size: 10px; color: rgba(255,255,255,0.9); }
-        .gala-label3 { font-size: 10px; color: var(--metro-yellow); font-weight: 700; }
-        .cat-electronics-link { flex-direction: row; align-items: center; gap: 4px; min-width: 110px; }
-        .cat-electronics-link .cat-name { font-size: 13px; font-weight: 700; color: var(--metro-blue); }
-        .cat-arrow { flex-shrink: 0; }
-        @media (max-width: 768px) {
-          .cat-item { min-width: 70px; padding: 8px 6px; }
-          .cat-img-wrap { width: 46px; height: 46px; }
-          .cat-emoji { font-size: 22px; }
-          .cat-name { font-size: 10px; }
+        .el-arrow { font-size: 18px; }
+        @media (max-width: 1024px) {
+          .cat-row {
+            grid-template-columns: repeat(6, minmax(100px, 1fr));
+          }
+        }
+        @media (max-width: 700px) {
+          .cat-row {
+            grid-template-columns: repeat(4, minmax(80px, 1fr));
+          }
+          .cat-img-wrap, .cat-tile--special .cat-img-wrap {
+            width: 56px;
+            height: 56px;
+          }
+          .cat-emoji { font-size: 28px; }
         }
       `}</style>
     </>

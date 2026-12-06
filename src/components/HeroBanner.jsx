@@ -3,63 +3,59 @@ import { useState, useEffect } from 'react';
 const slides = [
   {
     id: 1,
-    title: 'Metro Electronics Gala',
+    href: '/nf_shopping/campaign/category/electronics-gala',
+    bg: 'linear-gradient(135deg, #0d1b3e 0%, #1a3a6e 40%, #0057B8 100%)',
+    title: 'METRO ELECTRONICS GALA',
     subtitle: 'YAAR BOHAT AALA!',
     offer: 'UP TO 40% OFF',
-    cta: 'BUY NOW',
-    bg: 'linear-gradient(135deg, #1a237e 0%, #0d47a1 50%, #1565c0 100%)',
+    cta: 'Shop Now',
+    ctaStyle: 'light',
+    tags: ['Samsung', 'Haier', 'PEL', 'Dawlance'],
     emoji: '📺',
-    badge: '2026',
-    brands: ['TCL', 'Samsung', 'LG', 'Haier', 'Dawlance', 'Orient'],
-    startDate: '19th NOV',
   },
   {
     id: 2,
-    title: 'Tea & Coffee',
-    subtitle: 'Best Prices',
-    offer: null,
+    href: '/brand/coca-cola',
+    bg: 'linear-gradient(135deg, #1a1a1a 0%, #8b0000 50%, #c62828 100%)',
+    title: 'ZALIMA',
+    subtitle: 'Pila De',
+    offer: 'Coca-Cola',
     cta: 'Buy Now',
-    bg: 'linear-gradient(135deg, #1b5e20 0%, #2e7d32 60%, #388e3c 100%)',
-    emoji: '☕',
-    badge: null,
-    brands: ['Lipton', 'Tapal', 'Supreme', 'Nescafe', 'Davidoff'],
-    startDate: null,
+    ctaStyle: 'light',
+    emoji: '🥤',
   },
   {
     id: 3,
-    title: 'Beverages',
+    href: '/category/beverages',
+    bg: 'linear-gradient(135deg, #0d47a1 0%, #1565c0 50%, #42a5f5 100%)',
+    title: 'BEVERAGES',
     subtitle: 'Best Prices',
-    offer: null,
+    offer: 'Shop Now',
     cta: 'Buy Now',
-    bg: 'linear-gradient(135deg, #880e4f 0%, #c2185b 60%, #e91e63 100%)',
-    emoji: '🥤',
-    badge: null,
-    brands: ['Pepsi', 'Coca-Cola', 'Sprite', 'Red Bull', '7Up'],
-    startDate: null,
+    ctaStyle: 'light',
+    emoji: '🍹',
   },
   {
     id: 4,
-    title: 'Fruits & Vegetables',
-    subtitle: 'Best Prices',
-    offer: '33% OFF',
+    href: '/category/dairy',
+    bg: 'linear-gradient(135deg, #e65100 0%, #f57c00 50%, #ffa726 100%)',
+    title: 'DAIRY',
+    subtitle: 'Fresh Every Day',
+    offer: 'Quality Assured',
     cta: 'Buy Now',
-    bg: 'linear-gradient(135deg, #1b5e20 0%, #33691e 60%, #558b2f 100%)',
-    emoji: '🥦',
-    badge: null,
-    brands: [],
-    startDate: null,
+    ctaStyle: 'dark',
+    emoji: '🥛',
   },
   {
     id: 5,
-    title: 'Dairy Products',
-    subtitle: 'Fresh Every Day',
-    offer: null,
+    href: '/category/cooking-essentials/commodities',
+    bg: 'linear-gradient(135deg, #37474f 0%, #546e7a 50%, #78909c 100%)',
+    title: 'COMMODITIES',
+    subtitle: 'Best Prices',
+    offer: 'Flour, Rice, Pulses & More',
     cta: 'Buy Now',
-    bg: 'linear-gradient(135deg, #e65100 0%, #f57c00 60%, #fb8c00 100%)',
-    emoji: '🥛',
-    badge: null,
-    brands: ['Milkpak', 'Olpers', 'Nestle', 'Nurpur'],
-    startDate: null,
+    ctaStyle: 'light',
+    emoji: '🌾',
   },
 ];
 
@@ -77,166 +73,156 @@ export default function HeroBanner() {
 
   return (
     <>
-      <div className="hero-wrap">
-        <div className="hero-slide" style={{ background: slide.bg }}>
+      <div className="hero">
+        <a href={slide.href} className="hero-slide" style={{ background: slide.bg }}>
           <div className="hero-content">
-            {slide.badge && <span className="hero-badge">{slide.title} {slide.badge}</span>}
-            <h1 className="hero-subtitle">{slide.subtitle}</h1>
-            {slide.offer && <div className="hero-offer">{slide.offer}</div>}
-            {slide.startDate && (
-              <div className="hero-date">STARTING {slide.startDate}</div>
-            )}
-            {slide.brands.length > 0 && (
-              <div className="hero-brands">
-                {slide.brands.map(b => (
-                  <span key={b} className="hero-brand-tag">{b}</span>
-                ))}
-              </div>
-            )}
-            <button className="hero-cta">{slide.cta}</button>
-          </div>
-          <div className="hero-visual">
             <div className="hero-emoji">{slide.emoji}</div>
+            <div className="hero-text">
+              <div className="hero-title">{slide.title}</div>
+              {slide.subtitle && <div className="hero-subtitle">{slide.subtitle}</div>}
+              <div className="hero-offer">{slide.offer}</div>
+              {slide.tags && (
+                <div className="hero-tags">
+                  {slide.tags.map(t => (
+                    <span key={t} className="hero-tag">{t}</span>
+                  ))}
+                </div>
+              )}
+              <button className={`hero-cta hero-cta--${slide.ctaStyle}`}>{slide.cta}</button>
+            </div>
           </div>
-        </div>
+        </a>
 
         {/* Dots */}
         <div className="hero-dots">
           {slides.map((_, i) => (
             <button
               key={i}
-              className={`hero-dot${i === current ? ' active' : ''}`}
+              className={`hero-dot${i === current ? ' hero-dot--active' : ''}`}
               onClick={() => setCurrent(i)}
-              aria-label={`Slide ${i + 1}`}
+              aria-label={`Go to slide ${i + 1}`}
             />
           ))}
         </div>
       </div>
 
       <style>{`
-        .hero-wrap {
+        .hero {
           position: relative;
           overflow: hidden;
+          background: #000;
         }
         .hero-slide {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          min-height: 220px;
-          padding: 32px 48px;
-          color: #fff;
-          transition: background 0.6s;
+          display: block;
+          text-decoration: none;
+          height: 280px;
+          position: relative;
+          transition: background 0.5s;
         }
         .hero-content {
-          flex: 1;
-          max-width: 500px;
-        }
-        .hero-badge {
-          display: inline-block;
-          background: rgba(255,255,255,0.15);
-          border: 1px solid rgba(255,255,255,0.3);
-          border-radius: 4px;
-          font-size: 12px;
-          font-weight: 700;
-          padding: 3px 10px;
-          margin-bottom: 10px;
-          letter-spacing: 0.5px;
-        }
-        .hero-subtitle {
-          font-size: 36px;
-          font-weight: 700;
-          line-height: 1.1;
-          margin-bottom: 12px;
-          text-shadow: 0 2px 8px rgba(0,0,0,0.3);
-        }
-        .hero-offer {
-          display: inline-block;
-          background: var(--metro-yellow);
-          color: #333;
-          font-size: 22px;
-          font-weight: 700;
-          padding: 6px 18px;
-          border-radius: 4px;
-          margin-bottom: 12px;
-        }
-        .hero-date {
-          font-size: 15px;
-          font-weight: 600;
-          opacity: 0.9;
-          margin-bottom: 16px;
-          letter-spacing: 1px;
-        }
-        .hero-brands {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 6px;
-          margin-bottom: 16px;
-        }
-        .hero-brand-tag {
-          background: rgba(255,255,255,0.2);
-          border: 1px solid rgba(255,255,255,0.4);
-          border-radius: 3px;
-          padding: 2px 8px;
-          font-size: 11px;
-          font-weight: 600;
-          letter-spacing: 0.5px;
-        }
-        .hero-cta {
-          background: #fff;
-          color: #1a237e;
-          font-size: 15px;
-          font-weight: 700;
-          padding: 10px 28px;
-          border-radius: 4px;
-          cursor: pointer;
-          border: none;
-          font-family: inherit;
-          transition: transform 0.2s, box-shadow 0.2s;
-          box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-        }
-        .hero-cta:hover {
-          transform: translateY(-2px);
-          box-shadow: 0 6px 16px rgba(0,0,0,0.3);
-        }
-        .hero-visual {
           display: flex;
           align-items: center;
-          justify-content: center;
+          gap: 24px;
+          height: 100%;
+          padding: 0 48px;
+          max-width: 1300px;
+          margin: 0 auto;
         }
         .hero-emoji {
           font-size: 100px;
-          filter: drop-shadow(0 8px 24px rgba(0,0,0,0.3));
-          animation: heroFloat 3s ease-in-out infinite;
+          line-height: 1;
+          filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));
+          animation: float 3s ease-in-out infinite;
+          flex-shrink: 0;
         }
-        @keyframes heroFloat {
+        @keyframes float {
           0%, 100% { transform: translateY(0); }
-          50% { transform: translateY(-10px); }
+          50% { transform: translateY(-8px); }
+        }
+        .hero-text { color: #fff; }
+        .hero-title {
+          font-size: 32px;
+          font-weight: 900;
+          letter-spacing: 1px;
+          text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+          line-height: 1.1;
+        }
+        .hero-subtitle {
+          font-size: 20px;
+          font-weight: 700;
+          color: #FFC107;
+          margin-top: 4px;
+        }
+        .hero-offer {
+          font-size: 18px;
+          font-weight: 700;
+          margin-top: 6px;
+          opacity: 0.9;
+        }
+        .hero-tags {
+          display: flex;
+          gap: 8px;
+          flex-wrap: wrap;
+          margin-top: 10px;
+        }
+        .hero-tag {
+          background: rgba(255,255,255,0.15);
+          border: 1px solid rgba(255,255,255,0.4);
+          color: #fff;
+          border-radius: 4px;
+          padding: 3px 10px;
+          font-size: 12px;
+          font-weight: 600;
+          backdrop-filter: blur(4px);
+        }
+        .hero-cta {
+          margin-top: 14px;
+          border-radius: 24px;
+          padding: 10px 28px;
+          font-size: 15px;
+          font-weight: 700;
+          cursor: pointer;
+          font-family: inherit;
+          border: 2px solid #fff;
+          display: inline-block;
+        }
+        .hero-cta--light {
+          background: #fff;
+          color: #333;
+        }
+        .hero-cta--dark {
+          background: transparent;
+          color: #fff;
         }
         .hero-dots {
+          position: absolute;
+          bottom: 14px;
+          left: 50%;
+          transform: translateX(-50%);
           display: flex;
-          justify-content: center;
           gap: 8px;
-          padding: 10px 0;
-          background: #fff;
+          z-index: 10;
         }
         .hero-dot {
           width: 10px;
           height: 10px;
           border-radius: 50%;
-          background: #ccc;
-          border: none;
+          background: rgba(255,255,255,0.4);
+          border: 1.5px solid rgba(255,255,255,0.7);
           cursor: pointer;
-          transition: background 0.3s, transform 0.2s;
+          transition: background 0.3s, transform 0.3s;
         }
-        .hero-dot.active {
-          background: var(--metro-blue);
+        .hero-dot--active {
+          background: #fff;
           transform: scale(1.2);
         }
-        @media (max-width: 600px) {
-          .hero-slide { padding: 24px 20px; min-height: 180px; }
-          .hero-subtitle { font-size: 24px; }
+        @media (max-width: 768px) {
+          .hero-slide { height: 200px; }
+          .hero-content { padding: 0 20px; gap: 16px; }
           .hero-emoji { font-size: 60px; }
-          .hero-offer { font-size: 16px; }
+          .hero-title { font-size: 20px; }
+          .hero-subtitle { font-size: 14px; }
+          .hero-offer { font-size: 13px; }
         }
       `}</style>
     </>
