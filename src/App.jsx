@@ -27,21 +27,22 @@ function App() {
       <TopBar />
       <Header />
       <main>
-        <HeroBanner />
-        <CategoryRow />
-        <ProductSection />
-        <PopularCategories />
-        <CategoryBannerSection />
-        <PulsesSection />
-        <HealthBeautySection />
-        <TeaCoffeeSection />
-        <SnacksSection />
-        <BeveragesSection />
-        <FrozenFoodSection />
-        <DairySection />
-        <ExploreMoreSection />
+        {/* Metro Online section order — exact match from API */}
+        <HeroBanner />           {/* banner_lg */}
+        <CategoryRow />          {/* usp_tiles */}
+        <ProductSection />       {/* big_section: Fresh Food */}
+        <PopularCategories />    {/* category_tile: Popular Categories */}
+        <PulsesSection />        {/* big_section: Commodities */}
+        <HealthBeautySection />  {/* big_section: Health and Beauty */}
+        <CategoryBannerSection />{/* category_banner */}
+        <TeaCoffeeSection />     {/* big_section: Tea and Coffee */}
+        <SnacksSection />        {/* big_section: Snacks */}
+        <BeveragesSection />     {/* big_section: Beverages */}
+        <FrozenFoodSection />    {/* big_section: Frozen Food */}
+        <DairySection />         {/* big_section: Dairy */}
+        <NewsletterSection />    {/* newsletter */}
+        <ExploreMoreSection />   {/* explore_more */}
         <WhyMetro />
-        <NewsletterSection />
         <SeoTextSections />
       </main>
       <Footer />
