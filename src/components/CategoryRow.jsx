@@ -2,64 +2,64 @@ export default function CategoryRow() {
   const categories = [
     {
       name: 'Electronics Gala',
-      href: '/nf_shopping/campaign/category/electronics-gala',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Electronics%20Gala.webp',
+      href: 'https://www.metro-online.pk/nf_shopping/campaign/category/electronics-gala',
+      img: 'https://prodimages.metro-online.pk/Misc/51299a89-82ce-4638-920d-e35d9dcb9ff0.jpeg',
       special: true,
     },
     {
       name: 'Fruits & Vegetables',
-      href: '/category/fresh-food/fruits-and-vegetables',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Fruits%20and%20Vegetables.webp',
+      href: 'https://www.metro-online.pk/category/fresh-food/fruits-and-vegetables',
+      img: 'https://v2.metro-online.pk/CMS/fe1cedb2-9f1c-4e03-ac98-bfdbf8d01e8b.jpeg',
     },
     {
       name: 'Meat',
-      href: '/category/fresh-food/meat',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Meat.webp',
+      href: 'https://www.metro-online.pk/category/fresh-food/meat',
+      img: 'https://v2.metro-online.pk/CMS/d4ccf238-4806-4a99-a99a-3246b56243a1.webp',
     },
     {
       name: 'Tea & Coffee',
-      href: '/category/grocery/tea-and-coffee',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Tea%20and%20Coffee.webp',
+      href: 'https://www.metro-online.pk/category/grocery/tea-and-coffee',
+      img: 'https://v2.metro-online.pk/CMS/584de8a5-0d78-4cc9-a03c-8c584e6b3ba6.webp',
     },
     {
       name: 'Flour Rice & Pulses',
-      href: '/category/cooking-essentials/commodities',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Flour%20Rice%20and%20Pulses.webp',
+      href: 'https://www.metro-online.pk/category/cooking-essentials/commodities',
+      img: 'https://v2.metro-online.pk/CMS/d9801d6b-4935-4ff2-870e-3eca45f796f6.webp',
     },
     {
       name: 'Beverages',
-      href: '/category/beverages',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Beverages.webp',
+      href: 'https://www.metro-online.pk/category/beverages',
+      img: 'https://v2.metro-online.pk/CMS/33864ba9-e34b-4ead-b1a3-cce2361656d8.webp',
     },
     {
       name: 'Snacks',
-      href: '/category/grocery/snacks',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Snacks.webp',
+      href: 'https://www.metro-online.pk/category/grocery/snacks',
+      img: 'https://v2.metro-online.pk/CMS/c029ae0f-e105-46b2-a7f8-bfbc19649b0e.webp',
     },
     {
       name: 'Frozen Snacks',
-      href: '/category/frozen-food/frozen-ready-to-cook',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Frozen%20Snacks.webp',
+      href: 'https://www.metro-online.pk/category/frozen-food/frozen-ready-to-cook',
+      img: 'https://v2.metro-online.pk/CMS/5900e7ed-2f8e-4120-a803-b2c668c4934f.webp',
     },
     {
       name: 'Health & Beauty',
-      href: '/category/health-and-beauty',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Health%20and%20Beauty.webp',
+      href: 'https://www.metro-online.pk/category/health-and-beauty',
+      img: 'https://v2.metro-online.pk/CMS/853a3902-744d-44a5-89f6-2a667566c5d9.jpeg',
     },
     {
       name: 'Laundry & Cleaning',
-      href: '/category/household/laundry',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Laundry%20and%20Cleaning.webp',
+      href: 'https://www.metro-online.pk/category/household/laundry',
+      img: 'https://v2.metro-online.pk/CMS/972bf704-f140-4f2a-9397-211704c6c378.png',
     },
     {
       name: 'Toiletries',
-      href: '/store/health-and-beauty/toiletries/women-care',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Toiletries.webp',
+      href: 'https://www.metro-online.pk/store/health-and-beauty/toiletries/women-care',
+      img: 'https://v2.metro-online.pk/CMS/4157a92c-6fa0-41ee-9bff-73042fd49d98.webp',
     },
     {
       name: 'Dairy',
-      href: '/category/dairy',
-      img: 'https://www.metro-online.pk/cdn/images/banners/Category%20Row/Dairy.webp',
+      href: 'https://www.metro-online.pk/category/dairy',
+      img: 'https://prodimages.metro-online.pk/Misc/4afec02e-14f4-4763-a7c5-c95752043937.webp',
     },
   ];
 
@@ -67,25 +67,9 @@ export default function CategoryRow() {
     <>
       <div className="cat-row">
         {categories.map((cat) => (
-          <a
-            key={cat.name}
-            href={`https://www.metro-online.pk${cat.href}`}
-            className={`cat-tile${cat.special ? ' cat-tile--special' : ''}`}
-          >
+          <a key={cat.name} href={cat.href} className={`cat-tile${cat.special ? ' cat-tile--special' : ''}`}>
             <div className="cat-img-wrap">
-              <img
-                src={cat.img}
-                alt={cat.name}
-                className="cat-img"
-                onError={(e) => {
-                  // fallback: colored box with emoji
-                  e.target.style.display = 'none';
-                  e.target.nextSibling.style.display = 'flex';
-                }}
-              />
-              <div className="cat-fallback" style={{ display: 'none' }}>
-                {cat.special ? '⚡' : '🛒'}
-              </div>
+              <img src={cat.img} alt={cat.name} className="cat-img" />
               {cat.special && <div className="cat-badge">40% OFF</div>}
             </div>
             <span className="cat-name">{cat.name}</span>
@@ -107,14 +91,13 @@ export default function CategoryRow() {
           flex-direction: column;
           align-items: center;
           text-decoration: none;
-          padding: 10px 6px;
+          padding: 10px 6px 8px;
           border-right: 1px solid #e8e8e8;
           border-bottom: 1px solid #e8e8e8;
           transition: background 0.15s;
           cursor: pointer;
         }
-        .cat-tile:last-child { border-right: none; }
-        .cat-tile:nth-child(6) { border-right: none; }
+        .cat-tile:nth-child(6n) { border-right: none; }
         .cat-tile:nth-child(n+7) { border-bottom: none; }
         .cat-tile:hover { background: #f5f8ff; }
         .cat-img-wrap {
@@ -130,33 +113,21 @@ export default function CategoryRow() {
           height: 70px;
           object-fit: contain;
         }
-        .cat-fallback {
-          font-size: 36px;
-          align-items: center;
-          justify-content: center;
-        }
-        .cat-tile--special {
-          background: linear-gradient(135deg, #0d1b3e, #1a3a6e, #0057B8);
-          position: relative;
-          overflow: hidden;
-        }
-        .cat-tile--special .cat-name { color: #FFC107; font-weight: 700; }
-        .cat-tile--special:hover { background: linear-gradient(135deg, #0d1b3e, #1a3a6e, #0068d6); }
+        .cat-tile--special { position: relative; overflow: hidden; }
         .cat-badge {
           position: absolute;
-          top: 4px;
-          right: 4px;
+          top: 2px;
+          right: 2px;
           background: #D32F2F;
           color: #fff;
           font-size: 9px;
           font-weight: 700;
           padding: 2px 5px;
           border-radius: 3px;
-          letter-spacing: 0.3px;
         }
         .cat-name {
-          margin-top: 6px;
-          font-size: 11px;
+          margin-top: 5px;
+          font-size: 10px;
           font-weight: 700;
           text-align: center;
           color: #333;
@@ -165,12 +136,12 @@ export default function CategoryRow() {
           letter-spacing: 0.3px;
         }
         @media (max-width: 768px) {
-          .cat-row { grid-template-columns: repeat(3, 1fr); }
-          .cat-tile:nth-child(3n) { border-right: none; }
-          .cat-tile:nth-child(6) { border-right: none; border-bottom: 1px solid #e8e8e8; }
+          .cat-row { grid-template-columns: repeat(4, 1fr); }
+          .cat-tile:nth-child(4n) { border-right: none; }
         }
         @media (max-width: 480px) {
-          .cat-row { grid-template-columns: repeat(2, 1fr); }
+          .cat-row { grid-template-columns: repeat(3, 1fr); }
+          .cat-tile:nth-child(3n) { border-right: none; }
         }
       `}</style>
     </>
