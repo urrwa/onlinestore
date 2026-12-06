@@ -8,12 +8,12 @@ export default function TopBar() {
   return (
     <div className="topbar">
       <span className="topbar-text">
-        Metro Electronics Gala 2026 is LIVE! Enjoy up to 40% OFF on your favorite products! 🎉
+        Imran Super Mart — Madina Town, Faisalabad | We are Focused on your needs. 📞 0322-7979588
       </span>
       <button className="topbar-close" onClick={() => setVisible(false)} aria-label="Close">×</button>
       <style>{`
         .topbar {
-          background: var(--metro-blue);
+          background: #cc0000;
           color: #fff;
           text-align: center;
           font-size: 13px;

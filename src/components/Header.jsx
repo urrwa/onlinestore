@@ -14,22 +14,13 @@ export default function Header() {
             <span /><span /><span />
           </button>
 
-          {/* Logo — matches Metro's cart-in-box + METRO Online text */}
+          {/* Logo — Imran Super Mart */}
           <a href="/" className="logo-link">
             <div className="logo-wrap">
-              <div className="logo-icon-box">
-                <svg width="30" height="30" viewBox="0 0 36 36" fill="none">
-                  <rect width="36" height="36" rx="4" fill="#0057B8"/>
-                  <path d="M6 10h24M6 14h24" stroke="#fff" strokeWidth="1.5" opacity="0.4"/>
-                  <path d="M10 14v10a2 2 0 002 2h12a2 2 0 002-2V14" stroke="#FFC107" strokeWidth="1.8" strokeLinecap="round"/>
-                  <path d="M14 14v-3a4 4 0 018 0v3" stroke="#FFC107" strokeWidth="1.8" strokeLinecap="round"/>
-                  <circle cx="14" cy="26" r="1.5" fill="#FFC107"/>
-                  <circle cx="22" cy="26" r="1.5" fill="#FFC107"/>
-                </svg>
-              </div>
+              <img src="/logo.png" alt="Imran Super Mart" className="logo-img" />
               <div className="logo-text-wrap">
-                <span className="logo-metro">METRO</span>
-                <span className="logo-online">Online</span>
+                <span className="logo-metro">IMRAN</span>
+                <span className="logo-online">Super Mart</span>
               </div>
             </div>
           </a>
@@ -131,26 +122,30 @@ export default function Header() {
         }
         .logo-link { text-decoration: none; flex-shrink: 0; }
         .logo-wrap { display: flex; align-items: center; gap: 2px; }
-        .logo-icon-box { flex-shrink: 0; }
+        .logo-img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
         .logo-text-wrap {
           display: flex;
           flex-direction: column;
           line-height: 1;
-          margin-left: 4px;
+          margin-left: 6px;
         }
         .logo-metro {
-          font-size: 17px;
-          font-weight: 700;
-          color: #0057B8;
-          letter-spacing: 0.5px;
-          font-family: Arial, sans-serif;
+          font-size: 16px;
+          font-weight: 900;
+          color: #cc0000;
+          letter-spacing: 1px;
+          font-family: Arial Black, Arial, sans-serif;
         }
         .logo-online {
           font-size: 11px;
-          color: #FFC107;
+          color: #333;
           font-weight: 700;
-          font-style: italic;
           font-family: Arial, sans-serif;
+          background: #cc0000;
+          color: #fff;
+          padding: 1px 4px;
+          border-radius: 2px;
+          margin-top: 2px;
         }
         .search-form {
           flex: 1;
