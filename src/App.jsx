@@ -4,10 +4,14 @@ import Header from './components/Header';
 import HeroBanner from './components/HeroBanner';
 import CategoryRow from './components/CategoryRow';
 import ProductSection from './components/ProductSection';
+import PopularCategories from './components/PopularCategories';
+import PulsesSection from './components/PulsesSection';
+import HealthBeautySection from './components/HealthBeautySection';
+import LaundrySection from './components/LaundrySection';
+import WhyMetro from './components/WhyMetro';
 import Footer from './components/Footer';
 import NotificationPopup from './components/NotificationPopup';
 import ScrollToTop from './components/ScrollToTop';
-import ElectronicsBanner from './components/ElectronicsBanner';
 
 function App() {
   return (
@@ -18,11 +22,15 @@ function App() {
         <HeroBanner />
         <CategoryRow />
         <ProductSection />
+        <PopularCategories />
+        <PulsesSection />
+        <HealthBeautySection />
+        <LaundrySection />
+        <WhyMetro />
       </main>
       <Footer />
       <NotificationPopup />
       <ScrollToTop />
-      <ElectronicsBanner />
     </>
   );
 }
