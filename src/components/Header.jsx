@@ -132,8 +132,11 @@ export default function Header() {
         .logo-img {
           width: 52px;
           height: 52px;
-          object-fit: contain;
+          object-fit: cover;
           flex-shrink: 0;
+          border-radius: 50%;
+          border: 2px solid #eee;
+          background: #fff;
         }
         .logo-text-wrap {
           display: flex;
