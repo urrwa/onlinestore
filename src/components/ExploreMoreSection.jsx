@@ -90,7 +90,7 @@ export default function ExploreMoreSection() {
         }
         .explore-more-see-all {
           font-size: 13px;
-          color: #0057B8;
+          color: #CC0000;
           font-weight: 600;
           text-decoration: none;
         }

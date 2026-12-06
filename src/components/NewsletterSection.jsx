@@ -39,7 +39,7 @@ export default function NewsletterSection() {
 
       <style>{`
         .newsletter-wrap {
-          background: #0057B8;
+          background: #CC0000;
           padding: 32px 16px;
         }
         .newsletter-inner {
@@ -80,7 +80,7 @@ export default function NewsletterSection() {
         }
         .newsletter-btn {
           padding: 11px 22px;
-          background: #FFC107;
+          background: #CC0000;
           color: #222;
           border: none;
           border-radius: 0 4px 4px 0;
@@ -93,7 +93,7 @@ export default function NewsletterSection() {
         }
         .newsletter-btn:hover { background: #e6ad06; }
         .newsletter-thanks {
-          color: #FFC107;
+          color: #CC0000;
           font-size: 15px;
           font-weight: 700;
         }

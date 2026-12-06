@@ -190,7 +190,7 @@ export default function Header() {
           border: none;
           padding: 4px;
         }
-        .location-btn svg { color: #0057B8; flex-shrink: 0; }
+        .location-btn svg { color: #CC0000; flex-shrink: 0; }
         .location-text {
           display: flex;
           flex-direction: column;
@@ -198,7 +198,7 @@ export default function Header() {
           line-height: 1.3;
         }
         .deliver-label { font-size: 11px; color: #888; }
-        .deliver-city { font-size: 13px; font-weight: 700; color: #0057B8; }
+        .deliver-city { font-size: 13px; font-weight: 700; color: #CC0000; }
         .account-btn {
           display: flex;
           align-items: center;
@@ -223,7 +223,7 @@ export default function Header() {
         .cart-btn {
           position: relative;
           cursor: pointer;
-          color: #0057B8;
+          color: #CC0000;
           padding: 4px 6px;
           flex-shrink: 0;
           background: none;
@@ -233,7 +233,7 @@ export default function Header() {
           position: absolute;
           top: -2px;
           right: -2px;
-          background: #0057B8;
+          background: #CC0000;
           color: #fff;
           font-size: 10px;
           font-weight: 700;
@@ -259,7 +259,7 @@ export default function Header() {
           color: #333;
           border-bottom: 1px solid #f5f5f5;
         }
-        .mobile-menu a:hover { background: #f0f6ff; color: var(--metro-blue); }
+        .mobile-menu a:hover { background: #fff5f5; color: var(--metro-blue); }
         @media (max-width: 900px) {
           .location-btn .location-text, .account-text { display: none; }
         }

@@ -133,7 +133,7 @@ export default function ProductCard({ product }) {
           overflow: hidden;
           font-weight: 400;
         }
-        .pcard-name:hover { color: #0057B8; }
+        .pcard-name:hover { color: #CC0000; }
         .pcard-pricing {
           display: flex;
           align-items: center;
@@ -143,7 +143,7 @@ export default function ProductCard({ product }) {
         .pcard-price {
           font-size: 15px;
           font-weight: 700;
-          color: #0057B8;
+          color: #CC0000;
         }
         .pcard-original {
           font-size: 12px;
@@ -153,9 +153,9 @@ export default function ProductCard({ product }) {
         .pcard-add {
           margin-top: auto;
           background: none;
-          border: 1.5px solid #0057B8;
+          border: 1.5px solid #CC0000;
           border-radius: 4px;
-          color: #0057B8;
+          color: #CC0000;
           padding: 7px;
           cursor: pointer;
           display: flex;
@@ -165,20 +165,20 @@ export default function ProductCard({ product }) {
           width: 100%;
         }
         .pcard-add:hover {
-          background: #0057B8;
+          background: #CC0000;
           color: #fff;
         }
         .pcard-qty {
           display: flex;
           align-items: center;
-          border: 1.5px solid #0057B8;
+          border: 1.5px solid #CC0000;
           border-radius: 4px;
           overflow: hidden;
           margin-top: auto;
         }
         .qty-btn {
           flex: 1;
-          background: #0057B8;
+          background: #CC0000;
           color: #fff;
           border: none;
           padding: 6px;
@@ -192,7 +192,7 @@ export default function ProductCard({ product }) {
           text-align: center;
           font-size: 14px;
           font-weight: 600;
-          color: #0057B8;
+          color: #CC0000;
           padding: 2px 0;
         }
       `}</style>

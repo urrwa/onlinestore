@@ -34,7 +34,7 @@ export default function PopularCategories() {
         .pop-cats-title {
           font-size: 15px;
           font-weight: 800;
-          color: #0057B8;
+          color: #CC0000;
           text-align: center;
           margin: 0 0 10px;
           letter-spacing: 1px;
@@ -66,7 +66,7 @@ export default function PopularCategories() {
           border: 2px solid #e8e8e8;
           transition: border-color 0.15s;
         }
-        .pop-cat-item:hover .pop-cat-img-wrap { border-color: #0057B8; }
+        .pop-cat-item:hover .pop-cat-img-wrap { border-color: #CC0000; }
         .pop-cat-img {
           width: 100%;
           height: 100%;
