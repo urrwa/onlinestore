@@ -14,7 +14,6 @@ import FrozenFoodSection from './components/FrozenFoodSection';
 import TeaCoffeeSection from './components/TeaCoffeeSection';
 import SnacksSection from './components/SnacksSection';
 import DairySection from './components/DairySection';
-import NewsletterSection from './components/NewsletterSection';
 import ExploreMoreSection from './components/ExploreMoreSection';
 import Footer from './components/Footer';
 import NotificationPopup from './components/NotificationPopup';
@@ -38,7 +37,6 @@ function App() {
         <TeaCoffeeSection />
         <SnacksSection />
         <DairySection />
-        <NewsletterSection />
         <ExploreMoreSection />
       </main>
       <Footer />

@@ -27,22 +27,22 @@ export default function ScrollToTop() {
           right: 24px;
           width: 44px;
           height: 44px;
-          background: var(--metro-blue);
+          background: #CC0000;
           color: #fff;
           border: none;
           border-radius: 50%;
           font-size: 20px;
           font-weight: 700;
           cursor: pointer;
-          z-index: 500;
-          box-shadow: 0 4px 12px rgba(0,87,184,0.4);
+          z-index: 999;
+          box-shadow: 0 4px 12px rgba(204,0,0,0.4);
           display: flex;
           align-items: center;
           justify-content: center;
           transition: background 0.2s, transform 0.2s;
         }
         .scroll-top-btn:hover {
-          background: var(--metro-dark-blue);
+          background: #990000;
           transform: translateY(-3px);
         }
       `}</style>
