@@ -5,6 +5,7 @@ import HeroBanner from './components/HeroBanner';
 import CategoryRow from './components/CategoryRow';
 import ProductSection from './components/ProductSection';
 import PopularCategories from './components/PopularCategories';
+import CategoryBannerSection from './components/CategoryBannerSection';
 import PulsesSection from './components/PulsesSection';
 import HealthBeautySection from './components/HealthBeautySection';
 import TeaCoffeeSection from './components/TeaCoffeeSection';
@@ -13,6 +14,8 @@ import BeveragesSection from './components/BeveragesSection';
 import FrozenFoodSection from './components/FrozenFoodSection';
 import DairySection from './components/DairySection';
 import WhyMetro from './components/WhyMetro';
+import ExploreMoreSection from './components/ExploreMoreSection';
+import NewsletterSection from './components/NewsletterSection';
 import SeoTextSections from './components/SeoTextSections';
 import Footer from './components/Footer';
 import NotificationPopup from './components/NotificationPopup';
@@ -28,6 +31,7 @@ function App() {
         <CategoryRow />
         <ProductSection />
         <PopularCategories />
+        <CategoryBannerSection />
         <PulsesSection />
         <HealthBeautySection />
         <TeaCoffeeSection />
@@ -35,7 +39,9 @@ function App() {
         <BeveragesSection />
         <FrozenFoodSection />
         <DairySection />
+        <ExploreMoreSection />
         <WhyMetro />
+        <NewsletterSection />
         <SeoTextSections />
       </main>
       <Footer />

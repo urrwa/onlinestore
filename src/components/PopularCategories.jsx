@@ -21,12 +21,12 @@ export default function PopularCategories() {
       img: 'https://v2.metro-online.pk/CMS/65bc79e9-c821-4f48-b135-864feeb07593.jpeg',
     },
     {
-      name: 'Noodles & Pasta',
+      name: 'Noodles and Pasta',
       href: 'https://www.metro-online.pk/category/grocery/packaged-food',
       img: 'https://v2.metro-online.pk/CMS/4987af13-11f1-45e5-af9b-b1d7abd91d59.jpeg',
     },
     {
-      name: 'Oil & Ghee',
+      name: 'Oil and Ghee',
       href: 'https://www.metro-online.pk/category/cooking-essentials/commodities/oil-and-ghee',
       img: 'https://v2.metro-online.pk/CMS/ddabf77d-cb4b-4da3-9362-269c5842e000.jpeg',
     },
