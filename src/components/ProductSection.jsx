@@ -1,13 +1,13 @@
-import { useState } from 'react';
+import { useCart } from '../CartContext';
 
 // Fresh Food — from Metro API (store=10)
 const products = [
-  { name: 'Chicken Mince (Qeema) Per 250GM', price: 'Rs. 287', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620195-0-M.jpg' },
-  { name: 'Mutton Mince (Qeema) Per 250GM', price: 'Rs. 750', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620063-0-M.jpg' },
-  { name: 'Mutton Mix Per 250GM', price: 'Rs. 675', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621010-0-M.jpg' },
-  { name: 'Red Snapper Fish Piece (2-4 Kg Approx)', price: 'Rs. 1,649', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12624598-0-M.jpg' },
-  { name: 'Queen Fish Per KG', price: 'Rs. 949', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12630965-0-M.jpg' },
-  { name: 'Oranges (Fruiter) Per KG', price: 'Rs. 30', imageURL: 'https://prodimages.metro-online.pk/Products/1701951396755.jpg' },
+  { id: 'ff1', name: 'Chicken Mince (Qeema) Per 250GM', price: 287, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620195-0-M.jpg' },
+  { id: 'ff2', name: 'Mutton Mince (Qeema) Per 250GM', price: 750, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620063-0-M.jpg' },
+  { id: 'ff3', name: 'Mutton Mix Per 250GM', price: 675, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621010-0-M.jpg' },
+  { id: 'ff4', name: 'Red Snapper Fish Piece (2-4 Kg Approx)', price: 1649, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12624598-0-M.jpg' },
+  { id: 'ff5', name: 'Queen Fish Per KG', price: 949, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12630965-0-M.jpg' },
+  { id: 'ff6', name: 'Oranges (Fruiter) Per KG', price: 30, imageURL: 'https://prodimages.metro-online.pk/Products/1701951396755.jpg' },
 ];
 const sideImage = 'https://v2.metro-online.pk/CMS/a6be8b0b-125d-4493-a332-4959bfc101a9.webp';
 const sectionTitle = 'Fresh Food';
@@ -21,23 +21,25 @@ export function BigSection({ title, sideImage, seeMoreLink, products }) {
   return (
     <div className="big-section">
       <div className="big-section-grid">
-        <a href={`https://www.metro-online.pk${seeMoreLink}`} className="big-section-banner" target="_blank" rel="noopener noreferrer">
+        <a href={`#${seeMoreLink}`} className="big-section-banner">
           <img src={sideImage} alt={title} className="big-section-banner-img" loading="lazy" />
         </a>
-        {products.map((p, i) => (
-          <ProductCard key={i} product={p} />
+        {products.map((p) => (
+          <ProductCard key={p.id} product={p} />
         ))}
       </div>
-      <a href={`https://www.metro-online.pk${seeMoreLink}`} className="big-section-see-more" target="_blank" rel="noopener noreferrer">
+      <a href={`#${seeMoreLink}`} className="big-section-see-more">
         See More {title} ›
       </a>
     </div>
   );
 }
 
-function ProductCard({ product }) {
-  const [added, setAdded] = useState(false);
-  const handleAdd = (e) => { e.preventDefault(); setAdded(true); setTimeout(() => setAdded(false), 1500); };
+export function ProductCard({ product }) {
+  const { cart, addToCart, removeFromCart } = useCart();
+  const cartItem = cart.find(i => i.id === product.id);
+  const qty = cartItem ? cartItem.qty : 0;
+
   return (
     <div className="metro-product-card">
       <div className="metro-product-img-wrap">
@@ -46,13 +48,18 @@ function ProductCard({ product }) {
       <div className="metro-product-info">
         <p className="metro-product-name">{product.name}</p>
         <div className="metro-product-pricing">
-          <span className="metro-product-price">{product.price}</span>
+          <span className="metro-product-price">Rs. {product.price.toLocaleString()}</span>
         </div>
         <div className="metro-product-actions">
-          <button className="metro-qty-btn" aria-label="Decrease">−</button>
-          <button className={`metro-add-btn${added ? ' added' : ''}`} onClick={handleAdd} aria-label="Add to cart">
-            {added ? '✓' : '+'}
-          </button>
+          {qty > 0 ? (
+            <>
+              <button className="metro-qty-btn" onClick={() => removeFromCart(product.id)} aria-label="Decrease">−</button>
+              <span className="metro-qty-count">{qty}</span>
+              <button className="metro-qty-btn metro-qty-plus" onClick={() => addToCart(product)} aria-label="Increase">+</button>
+            </>
+          ) : (
+            <button className="metro-add-btn" onClick={() => addToCart(product)} aria-label="Add to cart">+</button>
+          )}
         </div>
       </div>
     </div>

@@ -1,13 +1,12 @@
 import { BigSection } from './ProductSection';
 
-// Health and Beauty — from Metro API (store=10)
 const products = [
-  { name: 'Hemani Hydra Fresh Foaming Facewash', price: 'Rs. 619', imageURL: 'https://prodimages.metro-online.pk/Products/330121.webp' },
-  { name: 'Hemani Neem Anti Acne Foaming Facewash', price: 'Rs. 619', imageURL: 'https://prodimages.metro-online.pk/Products/330119.webp' },
-  { name: 'Ponds Lotion Triple Vitamin 50ML', price: 'Rs. 245', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12632491-0-M.jpg' },
-  { name: "Pond's Superlight Gel", price: 'Rs. 1,180', imageURL: 'https://prodimages.metro-online.pk/Products/1732173702762.jpg' },
-  { name: 'Fine Life Handwash Luxury', price: 'Rs. 499', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12622346-0-M.jpg' },
-  { name: 'Fine Life Handwash Coconut', price: 'Rs. 499', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12623750-0-M.jpg' },
+  { id: 'hb1', name: 'Hemani Hydra Fresh Foaming Facewash', price: 619, imageURL: 'https://prodimages.metro-online.pk/Products/330121.webp' },
+  { id: 'hb2', name: 'Hemani Neem Anti Acne Foaming Facewash', price: 619, imageURL: 'https://prodimages.metro-online.pk/Products/330119.webp' },
+  { id: 'hb3', name: 'Ponds Lotion Triple Vitamin 50ML', price: 245, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12632491-0-M.jpg' },
+  { id: 'hb4', name: "Pond's Superlight Gel", price: 1180, imageURL: 'https://prodimages.metro-online.pk/Products/1732173702762.jpg' },
+  { id: 'hb5', name: 'Fine Life Handwash Luxury', price: 499, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12622346-0-M.jpg' },
+  { id: 'hb6', name: 'Fine Life Handwash Coconut', price: 499, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12623750-0-M.jpg' },
 ];
 
 export default function HealthBeautySection() {

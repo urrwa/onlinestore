@@ -1,31 +1,33 @@
-import { useState } from 'react';
+import { useCart } from '../CartContext';
 
-// explore_more — all 20 products from Metro API (store=10)
 const products = [
-  { name: 'Peek Freans Rio Strawberry And Vanilla Ticky Pack', price: 'Rs. 236', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621709-0-M.jpg' },
-  { name: 'Nexton Baby Jelly Mild Fragranced', price: 'Rs. 615', imageURL: 'https://prodimages.metro-online.pk/Products/333253.webp' },
-  { name: 'Ok Methi Khushak 50GM', price: 'Rs. 39', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620793-0-M.jpg' },
-  { name: 'Goodcare Nat Diaper Jumbo Medium', price: 'Rs. 2,650', imageURL: 'https://prodimages.metro-online.pk/Products/1713432707995.jpg' },
-  { name: 'Dasani Water 1.5L', price: 'Rs. 549', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12625463-0-M.jpg' },
-  { name: 'Falak Easy Cook Sella Rice 25 Kg', price: 'Rs. 10,465', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12639603-0-M.jpg' },
-  { name: 'Nexton Baby Powder', price: 'Rs. 520', imageURL: 'https://prodimages.metro-online.pk/Products/325778.webp' },
-  { name: 'Peek Freans Lemon Sandwich', price: 'Rs. 393', imageURL: 'https://prodimages.metro-online.pk/Products/1724317402624.jpg' },
-  { name: 'Dalda Cooking Oil 5LTR', price: 'Rs. 3,130', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621419-0-M.jpg' },
-  { name: 'Garnier Hair Color 7.1 Ash Blond', price: 'Rs. 1,080', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12622892-0-M.jpg' },
-  { name: 'Tresemme Bond Plex & Repair Shampoo 360Ml', price: 'Rs. 980', imageURL: 'https://prodimages.metro-online.pk/Products/1733989771666.jpg' },
-  { name: 'Cerelac Nature Pomegranate', price: 'Rs. 1,280', imageURL: 'https://prodimages.metro-online.pk/Products/312877.jpg' },
-  { name: 'Nana Smarty Diapers Megapack X-large', price: 'Rs. 2,400', imageURL: 'https://prodimages.metro-online.pk/Products/product7.webp' },
-  { name: 'National Chilli Garlic 500 GM', price: 'Rs. 239', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621084-0-M.jpg' },
-  { name: 'Capri Soap White 120GM', price: 'Rs. 145', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621655-0-M.jpg' },
-  { name: "L'Oreal Color Protect Conditioner", price: 'Rs. 540', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12627619-0-M.jpg' },
-  { name: 'Nexton Lotion White', price: 'Rs. 463', imageURL: 'https://prodimages.metro-online.pk/Products/327925.jpg' },
-  { name: 'Sensodyne Complete Protection', price: 'Rs. 535', imageURL: 'https://cdn.metro-group.com/pk/pk_pim_331736001001_01.png' },
-  { name: 'Brite Max Power Detergent Powder', price: 'Rs. 608', imageURL: 'https://prodimages.metro-online.pk/Products/1704709253773.jpg' },
-  { name: 'Wah Potato Sticks Black Pepper', price: 'Rs. 247', imageURL: 'https://prodimages.metro-online.pk/Products/1752485555966.jpg' },
+  { id: 'exp1', name: 'Peek Freans Rio Strawberry And Vanilla Ticky Pack', price: 236, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621709-0-M.jpg' },
+  { id: 'exp2', name: 'Nexton Baby Jelly Mild Fragranced', price: 615, imageURL: 'https://prodimages.metro-online.pk/Products/333253.webp' },
+  { id: 'exp3', name: 'Ok Methi Khushak 50GM', price: 39, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620793-0-M.jpg' },
+  { id: 'exp4', name: 'Goodcare Nat Diaper Jumbo Medium', price: 2650, imageURL: 'https://prodimages.metro-online.pk/Products/1713432707995.jpg' },
+  { id: 'exp5', name: 'Dasani Water 1.5L', price: 549, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12625463-0-M.jpg' },
+  { id: 'exp6', name: 'Falak Easy Cook Sella Rice 25 Kg', price: 10465, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12639603-0-M.jpg' },
+  { id: 'exp7', name: 'Nexton Baby Powder', price: 520, imageURL: 'https://prodimages.metro-online.pk/Products/325778.webp' },
+  { id: 'exp8', name: 'Peek Freans Lemon Sandwich', price: 393, imageURL: 'https://prodimages.metro-online.pk/Products/1724317402624.jpg' },
+  { id: 'exp9', name: 'Dalda Cooking Oil 5LTR', price: 3130, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621419-0-M.jpg' },
+  { id: 'exp10', name: 'Garnier Hair Color 7.1 Ash Blond', price: 1080, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12622892-0-M.jpg' },
+  { id: 'exp11', name: 'Tresemme Bond Plex & Repair Shampoo 360Ml', price: 980, imageURL: 'https://prodimages.metro-online.pk/Products/1733989771666.jpg' },
+  { id: 'exp12', name: 'Cerelac Nature Pomegranate', price: 1280, imageURL: 'https://prodimages.metro-online.pk/Products/312877.jpg' },
+  { id: 'exp13', name: 'Nana Smarty Diapers Megapack X-large', price: 2400, imageURL: 'https://prodimages.metro-online.pk/Products/product7.webp' },
+  { id: 'exp14', name: 'National Chilli Garlic 500 GM', price: 239, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621084-0-M.jpg' },
+  { id: 'exp15', name: 'Capri Soap White 120GM', price: 145, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621655-0-M.jpg' },
+  { id: 'exp16', name: "L'Oreal Color Protect Conditioner", price: 540, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12627619-0-M.jpg' },
+  { id: 'exp17', name: 'Nexton Lotion White', price: 463, imageURL: 'https://prodimages.metro-online.pk/Products/327925.jpg' },
+  { id: 'exp18', name: 'Sensodyne Complete Protection', price: 535, imageURL: 'https://cdn.metro-group.com/pk/pk_pim_331736001001_01.png' },
+  { id: 'exp19', name: 'Brite Max Power Detergent Powder', price: 608, imageURL: 'https://prodimages.metro-online.pk/Products/1704709253773.jpg' },
+  { id: 'exp20', name: 'Wah Potato Sticks Black Pepper', price: 247, imageURL: 'https://prodimages.metro-online.pk/Products/1752485555966.jpg' },
 ];
 
 function ProductCard({ product }) {
-  const [added, setAdded] = useState(false);
+  const { cart, addToCart, removeFromCart } = useCart();
+  const cartItem = cart.find(i => i.id === product.id);
+  const qty = cartItem ? cartItem.qty : 0;
+
   return (
     <div className="metro-product-card">
       <div className="metro-product-img-wrap">
@@ -34,17 +36,22 @@ function ProductCard({ product }) {
       <div className="metro-product-info">
         <p className="metro-product-name">{product.name}</p>
         <div className="metro-product-pricing">
-          <span className="metro-product-price">{product.price}</span>
+          <span className="metro-product-price">Rs. {product.price.toLocaleString()}</span>
         </div>
         <div className="metro-product-actions">
-          <button className="metro-qty-btn" aria-label="Decrease">−</button>
-          <button
-            className={`metro-add-btn${added ? ' added' : ''}`}
-            onClick={() => { setAdded(true); setTimeout(() => setAdded(false), 1500); }}
-            aria-label="Add to cart"
-          >
-            {added ? '✓' : '+'}
-          </button>
+          {qty > 0 ? (
+            <>
+              <button className="metro-qty-btn" onClick={() => removeFromCart(product.id)} aria-label="Decrease">−</button>
+              <span style={{ padding: '0 8px', fontWeight: 600, color: '#CC0000', fontSize: 14 }}>{qty}</span>
+              <button className="metro-qty-btn" onClick={() => addToCart(product)} aria-label="Increase">+</button>
+            </>
+          ) : (
+            <button
+              className="metro-add-btn"
+              onClick={() => addToCart(product)}
+              aria-label="Add to cart"
+            >+</button>
+          )}
         </div>
       </div>
     </div>
@@ -57,13 +64,13 @@ export default function ExploreMoreSection() {
       <div className="explore-more-section">
         <div className="explore-more-header">
           <h2 className="explore-more-title">Explore More</h2>
-          <a href="https://www.metro-online.pk" className="explore-more-see-all" target="_blank" rel="noopener noreferrer">
+          <a href="/category/all" className="explore-more-see-all">
             See All ›
           </a>
         </div>
         <div className="explore-more-grid">
-          {products.map((p, i) => (
-            <ProductCard key={i} product={p} />
+          {products.map((p) => (
+            <ProductCard key={p.id} product={p} />
           ))}
         </div>
       </div>

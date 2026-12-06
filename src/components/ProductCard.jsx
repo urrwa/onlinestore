@@ -1,27 +1,13 @@
-import { useState } from 'react';
+import { useCart } from '../CartContext';
 
 export default function ProductCard({ product }) {
-  const [wishlist, setWishlist] = useState(false);
-  const [qty, setQty] = useState(0);
-
-  const addToCart = () => setQty(1);
-  const inc = () => setQty(q => q + 1);
-  const dec = () => setQty(q => Math.max(0, q - 1));
+  const { cart, addToCart, removeFromCart } = useCart();
+  const cartItem = cart.find(i => i.id === product.id);
+  const qty = cartItem ? cartItem.qty : 0;
 
   return (
     <>
       <div className="pcard">
-        {/* Wishlist */}
-        <button
-          className={`pcard-wish${wishlist ? ' pcard-wish--active' : ''}`}
-          onClick={() => setWishlist(w => !w)}
-          aria-label="Wishlist"
-        >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill={wishlist ? '#e53935' : 'none'} stroke={wishlist ? '#e53935' : '#aaa'} strokeWidth="2">
-            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-          </svg>
-        </button>
-
         {/* Image */}
         <a href={product.href || '#'} className="pcard-img-link">
           <div className="pcard-img-wrap">
@@ -52,7 +38,7 @@ export default function ProductCard({ product }) {
 
           {/* Cart controls */}
           {qty === 0 ? (
-            <button className="pcard-add" onClick={addToCart}>
+            <button className="pcard-add" onClick={() => addToCart(product)}>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
                 <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
@@ -60,9 +46,9 @@ export default function ProductCard({ product }) {
             </button>
           ) : (
             <div className="pcard-qty">
-              <button className="qty-btn" onClick={dec}>−</button>
+              <button className="qty-btn" onClick={() => removeFromCart(product.id)}>−</button>
               <span className="qty-num">{qty}</span>
-              <button className="qty-btn" onClick={inc}>+</button>
+              <button className="qty-btn" onClick={() => addToCart(product)}>+</button>
             </div>
           )}
         </div>
@@ -82,19 +68,6 @@ export default function ProductCard({ product }) {
           min-height: 220px;
         }
         .pcard:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.1); }
-        .pcard-wish {
-          position: absolute;
-          top: 8px;
-          right: 8px;
-          background: none;
-          border: none;
-          cursor: pointer;
-          z-index: 2;
-          padding: 2px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
         .pcard-img-link { text-decoration: none; }
         .pcard-img-wrap {
           height: 130px;
@@ -186,7 +159,7 @@ export default function ProductCard({ product }) {
           cursor: pointer;
           transition: background 0.2s;
         }
-        .qty-btn:hover { background: #004a9f; }
+        .qty-btn:hover { background: #990000; }
         .qty-num {
           flex: 1;
           text-align: center;

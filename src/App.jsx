@@ -1,4 +1,5 @@
 import './index.css';
+import { CartProvider } from './CartContext';
 import TopBar from './components/TopBar';
 import Header from './components/Header';
 import HeroBanner from './components/HeroBanner';
@@ -21,30 +22,29 @@ import ScrollToTop from './components/ScrollToTop';
 
 function App() {
   return (
-    <>
+    <CartProvider>
       <TopBar />
       <Header />
       <main>
-        {/* Exact Metro Online section order — verified from API (store=10) */}
-        <HeroBanner />            {/* 1. banner_lg */}
-        <CategoryRow />           {/* 2. usp_tiles */}
-        <ProductSection />        {/* 4. big_section: Fresh Food */}
-        <PopularCategories />     {/* 5. category_tile: Popular Categories */}
-        <PulsesSection />         {/* 6. big_section: Commodities */}
-        <HealthBeautySection />   {/* 7. big_section: Health and Beauty */}
-        <CategoryBannerSection /> {/* 8. category_banner */}
-        <BeveragesSection />      {/* 9. big_section: Beverages */}
-        <FrozenFoodSection />     {/* 10. big_section: Frozen Food */}
-        <TeaCoffeeSection />      {/* 11. big_section: Tea and Coffee */}
-        <SnacksSection />         {/* 12. big_section: Snacks */}
-        <DairySection />          {/* 13. big_section: Dairy */}
-        <NewsletterSection />     {/* 14. newsletter */}
-        <ExploreMoreSection />    {/* 15. explore_more */}
+        <HeroBanner />
+        <CategoryRow />
+        <ProductSection />
+        <PopularCategories />
+        <PulsesSection />
+        <HealthBeautySection />
+        <CategoryBannerSection />
+        <BeveragesSection />
+        <FrozenFoodSection />
+        <TeaCoffeeSection />
+        <SnacksSection />
+        <DairySection />
+        <NewsletterSection />
+        <ExploreMoreSection />
       </main>
       <Footer />
       <NotificationPopup />
       <ScrollToTop />
-    </>
+    </CartProvider>
   );
 }
 

@@ -1,13 +1,12 @@
 import { BigSection } from './ProductSection';
 
-// Commodities — from Metro API (store=10)
 const products = [
-  { name: 'Ok Red Lobia Whole', price: 'Rs. 198', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12632953-0-M.jpg' },
-  { name: 'Ok Daal Mong Washed Whole', price: 'Rs. 295', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12635872-0-M.jpg' },
-  { name: 'Metro Chef Kainat Sella Rice Whole 5KG', price: 'Rs. 1,749', imageURL: 'https://prodimages.metro-online.pk/Products/1759917691459.jpg' },
-  { name: 'Ok Lobia Red Whole', price: 'Rs. 399', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12641355-0-M.jpg' },
-  { name: 'Ok White Chana Big Whole', price: 'Rs. 285', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12642739-0-M.jpg' },
-  { name: 'Ok Daal Chana Whole', price: 'Rs. 289', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12641324-0-M.jpg' },
+  { id: 'pls1', name: 'Ok Red Lobia Whole', price: 198, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12632953-0-M.jpg' },
+  { id: 'pls2', name: 'Ok Daal Mong Washed Whole', price: 295, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12635872-0-M.jpg' },
+  { id: 'pls3', name: 'Kainat Sella Rice Whole 5KG', price: 1749, imageURL: 'https://prodimages.metro-online.pk/Products/1759917691459.jpg' },
+  { id: 'pls4', name: 'Ok Lobia Red Whole', price: 399, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12641355-0-M.jpg' },
+  { id: 'pls5', name: 'Ok White Chana Big Whole', price: 285, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12642739-0-M.jpg' },
+  { id: 'pls6', name: 'Ok Daal Chana Whole', price: 289, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12641324-0-M.jpg' },
 ];
 
 export default function PulsesSection() {

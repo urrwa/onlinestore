@@ -90,13 +90,13 @@ export default function Footer() {
 
             <div className="footer-app-head">Download App</div>
             <div className="footer-apps">
-              <a href="https://play.google.com/store/apps/details?id=com.metro.metroestore" className="app-store-btn" target="_blank" rel="noreferrer">
+              <a href="#" className="app-store-btn">
                 <span>▶</span> Google Play
               </a>
-              <a href="https://apps.apple.com/pk/app/metro-online/id1262899618" className="app-store-btn" target="_blank" rel="noreferrer">
+              <a href="#" className="app-store-btn">
                 <span>🍎</span> App Store
               </a>
-              <a href="https://appgallery.huawei.com/app/C109408181" className="app-store-btn" target="_blank" rel="noreferrer">
+              <a href="#" className="app-store-btn">
                 <span>📱</span> AppGallery
               </a>
             </div>
