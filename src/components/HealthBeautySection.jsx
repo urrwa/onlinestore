@@ -1,5 +1,6 @@
 import { BigSection } from './ProductSection';
 
+// Health and Beauty — from Metro API (store=10)
 const products = [
   { name: 'Hemani Hydra Fresh Foaming Facewash', price: 'Rs. 619', imageURL: 'https://prodimages.metro-online.pk/Products/330121.webp' },
   { name: 'Hemani Neem Anti Acne Foaming Facewash', price: 'Rs. 619', imageURL: 'https://prodimages.metro-online.pk/Products/330119.webp' },
@@ -14,7 +15,7 @@ export default function HealthBeautySection() {
     <BigSection
       title="Health and Beauty"
       sideImage="https://v2.metro-online.pk/CMS/a85c483c-30d4-400a-b4ac-3bf227a59a13.jpeg"
-      seeMoreLink="https://www.metro-online.pk/category/health-and-beauty"
+      seeMoreLink="/category/health-and-beauty"
       products={products}
     />
   );

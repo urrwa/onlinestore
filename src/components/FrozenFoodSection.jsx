@@ -1,5 +1,6 @@
 import { BigSection } from './ProductSection';
 
+// Frozen Food — from Metro API (store=10)
 const products = [
   { name: 'Panda Fries Straight Cut', price: 'Rs. 599', imageURL: 'https://prodimages.metro-online.pk/Products/1705316160076.jpg' },
   { name: 'Monsalwa Aloo Samosa', price: 'Rs. 425', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12628366-0-M.jpg' },
@@ -14,7 +15,7 @@ export default function FrozenFoodSection() {
     <BigSection
       title="Frozen Food"
       sideImage="https://v2.metro-online.pk/CMS/a5080d0c-8fa7-47af-a054-094ec203c7cb.jpeg"
-      seeMoreLink="https://www.metro-online.pk/category/frozen-food"
+      seeMoreLink="/category/frozen-food"
       products={products}
     />
   );

@@ -5,18 +5,16 @@ import HeroBanner from './components/HeroBanner';
 import CategoryRow from './components/CategoryRow';
 import ProductSection from './components/ProductSection';
 import PopularCategories from './components/PopularCategories';
-import CategoryBannerSection from './components/CategoryBannerSection';
 import PulsesSection from './components/PulsesSection';
 import HealthBeautySection from './components/HealthBeautySection';
-import TeaCoffeeSection from './components/TeaCoffeeSection';
-import SnacksSection from './components/SnacksSection';
+import CategoryBannerSection from './components/CategoryBannerSection';
 import BeveragesSection from './components/BeveragesSection';
 import FrozenFoodSection from './components/FrozenFoodSection';
+import TeaCoffeeSection from './components/TeaCoffeeSection';
+import SnacksSection from './components/SnacksSection';
 import DairySection from './components/DairySection';
-import WhyMetro from './components/WhyMetro';
-import ExploreMoreSection from './components/ExploreMoreSection';
 import NewsletterSection from './components/NewsletterSection';
-import SeoTextSections from './components/SeoTextSections';
+import ExploreMoreSection from './components/ExploreMoreSection';
 import Footer from './components/Footer';
 import NotificationPopup from './components/NotificationPopup';
 import ScrollToTop from './components/ScrollToTop';
@@ -27,23 +25,21 @@ function App() {
       <TopBar />
       <Header />
       <main>
-        {/* Metro Online section order — exact match from API */}
-        <HeroBanner />           {/* banner_lg */}
-        <CategoryRow />          {/* usp_tiles */}
-        <ProductSection />       {/* big_section: Fresh Food */}
-        <PopularCategories />    {/* category_tile: Popular Categories */}
-        <PulsesSection />        {/* big_section: Commodities */}
-        <HealthBeautySection />  {/* big_section: Health and Beauty */}
-        <CategoryBannerSection />{/* category_banner */}
-        <TeaCoffeeSection />     {/* big_section: Tea and Coffee */}
-        <SnacksSection />        {/* big_section: Snacks */}
-        <BeveragesSection />     {/* big_section: Beverages */}
-        <FrozenFoodSection />    {/* big_section: Frozen Food */}
-        <DairySection />         {/* big_section: Dairy */}
-        <NewsletterSection />    {/* newsletter */}
-        <ExploreMoreSection />   {/* explore_more */}
-        <WhyMetro />
-        <SeoTextSections />
+        {/* Exact Metro Online section order — verified from API (store=10) */}
+        <HeroBanner />            {/* 1. banner_lg */}
+        <CategoryRow />           {/* 2. usp_tiles */}
+        <ProductSection />        {/* 4. big_section: Fresh Food */}
+        <PopularCategories />     {/* 5. category_tile: Popular Categories */}
+        <PulsesSection />         {/* 6. big_section: Commodities */}
+        <HealthBeautySection />   {/* 7. big_section: Health and Beauty */}
+        <CategoryBannerSection /> {/* 8. category_banner */}
+        <BeveragesSection />      {/* 9. big_section: Beverages */}
+        <FrozenFoodSection />     {/* 10. big_section: Frozen Food */}
+        <TeaCoffeeSection />      {/* 11. big_section: Tea and Coffee */}
+        <SnacksSection />         {/* 12. big_section: Snacks */}
+        <DairySection />          {/* 13. big_section: Dairy */}
+        <NewsletterSection />     {/* 14. newsletter */}
+        <ExploreMoreSection />    {/* 15. explore_more */}
       </main>
       <Footer />
       <NotificationPopup />

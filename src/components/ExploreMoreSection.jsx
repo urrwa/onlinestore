@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-// Metro explore_more: 6-column product grid, up to 20 products
+// explore_more — all 20 products from Metro API (store=10)
 const products = [
   { name: 'Peek Freans Rio Strawberry And Vanilla Ticky Pack', price: 'Rs. 236', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621709-0-M.jpg' },
   { name: 'Nexton Baby Jelly Mild Fragranced', price: 'Rs. 615', imageURL: 'https://prodimages.metro-online.pk/Products/333253.webp' },
@@ -10,10 +10,18 @@ const products = [
   { name: 'Falak Easy Cook Sella Rice 25 Kg', price: 'Rs. 10,465', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12639603-0-M.jpg' },
   { name: 'Nexton Baby Powder', price: 'Rs. 520', imageURL: 'https://prodimages.metro-online.pk/Products/325778.webp' },
   { name: 'Peek Freans Lemon Sandwich', price: 'Rs. 393', imageURL: 'https://prodimages.metro-online.pk/Products/1724317402624.jpg' },
-  { name: 'Tomatoes Per KG', price: 'Rs. 47', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620008-0-M.jpg' },
+  { name: 'Dalda Cooking Oil 5LTR', price: 'Rs. 3,130', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621419-0-M.jpg' },
   { name: 'Garnier Hair Color 7.1 Ash Blond', price: 'Rs. 1,080', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12622892-0-M.jpg' },
   { name: 'Tresemme Bond Plex & Repair Shampoo 360Ml', price: 'Rs. 980', imageURL: 'https://prodimages.metro-online.pk/Products/1733989771666.jpg' },
   { name: 'Cerelac Nature Pomegranate', price: 'Rs. 1,280', imageURL: 'https://prodimages.metro-online.pk/Products/312877.jpg' },
+  { name: 'Nana Smarty Diapers Megapack X-large', price: 'Rs. 2,400', imageURL: 'https://prodimages.metro-online.pk/Products/product7.webp' },
+  { name: 'National Chilli Garlic 500 GM', price: 'Rs. 239', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621084-0-M.jpg' },
+  { name: 'Capri Soap White 120GM', price: 'Rs. 145', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621655-0-M.jpg' },
+  { name: "L'Oreal Color Protect Conditioner", price: 'Rs. 540', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12627619-0-M.jpg' },
+  { name: 'Nexton Lotion White', price: 'Rs. 463', imageURL: 'https://prodimages.metro-online.pk/Products/327925.jpg' },
+  { name: 'Sensodyne Complete Protection', price: 'Rs. 535', imageURL: 'https://cdn.metro-group.com/pk/pk_pim_331736001001_01.png' },
+  { name: 'Brite Max Power Detergent Powder', price: 'Rs. 608', imageURL: 'https://prodimages.metro-online.pk/Products/1704709253773.jpg' },
+  { name: 'Wah Potato Sticks Black Pepper', price: 'Rs. 247', imageURL: 'https://prodimages.metro-online.pk/Products/1752485555966.jpg' },
 ];
 
 function ProductCard({ product }) {

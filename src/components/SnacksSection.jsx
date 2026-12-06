@@ -1,5 +1,6 @@
 import { BigSection } from './ProductSection';
 
+// Snacks — from Metro API (store=10)
 const products = [
   { name: 'Peek Freans Sooper Snack Pack', price: 'Rs. 320', imageURL: 'https://prodimages.metro-online.pk/Products/324227.webp' },
   { name: 'Peek Freans Choco Lava Munch Pack', price: 'Rs. 398', imageURL: 'https://prodimages.metro-online.pk/Products/324201.webp' },
@@ -14,7 +15,7 @@ export default function SnacksSection() {
     <BigSection
       title="Snacks"
       sideImage="https://v2.metro-online.pk/CMS/f908dde2-7eaf-4279-aa66-98b4375b3fcd.jpeg"
-      seeMoreLink="https://www.metro-online.pk/category/grocery/snacks"
+      seeMoreLink="/category/grocery/snacks"
       products={products}
     />
   );
