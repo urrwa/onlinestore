@@ -7,8 +7,13 @@ import ProductSection from './components/ProductSection';
 import PopularCategories from './components/PopularCategories';
 import PulsesSection from './components/PulsesSection';
 import HealthBeautySection from './components/HealthBeautySection';
-import LaundrySection from './components/LaundrySection';
+import TeaCoffeeSection from './components/TeaCoffeeSection';
+import SnacksSection from './components/SnacksSection';
+import BeveragesSection from './components/BeveragesSection';
+import FrozenFoodSection from './components/FrozenFoodSection';
+import DairySection from './components/DairySection';
 import WhyMetro from './components/WhyMetro';
+import SeoTextSections from './components/SeoTextSections';
 import Footer from './components/Footer';
 import NotificationPopup from './components/NotificationPopup';
 import ScrollToTop from './components/ScrollToTop';
@@ -25,8 +30,13 @@ function App() {
         <PopularCategories />
         <PulsesSection />
         <HealthBeautySection />
-        <LaundrySection />
+        <TeaCoffeeSection />
+        <SnacksSection />
+        <BeveragesSection />
+        <FrozenFoodSection />
+        <DairySection />
         <WhyMetro />
+        <SeoTextSections />
       </main>
       <Footer />
       <NotificationPopup />

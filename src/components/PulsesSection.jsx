@@ -1,91 +1,55 @@
-import ProductCard from './ProductCard';
+import { useState } from 'react';
 
-const pulsesProducts = [
-  {
-    id: 1,
-    name: 'Ok Red Lobia Whole',
-    price: 198,
-    href: 'https://www.metro-online.pk/detail/cooking-essentials/commodities/pulses/ok-red-lobia-whole/12632953',
-    image: 'https://prodimages.metro-online.pk/products_images_new/12632953-0-M.jpg',
-  },
-  {
-    id: 2,
-    name: 'Ok Daal Mong Washed Whole',
-    price: 295,
-    href: 'https://www.metro-online.pk/detail/cooking-essentials/commodities/pulses/ok-daal-mong-washed-whole/12635872',
-    image: 'https://prodimages.metro-online.pk/products_images_new/12635872-0-M.jpg',
-  },
-  {
-    id: 3,
-    name: 'Metro Chef Kainat Sella Rice Whole 5KG',
-    price: 1749,
-    href: 'https://www.metro-online.pk/detail/cooking-essentials/commodities/rice/metro-chef-kainat-sella-rice-whole-5kg',
-    image: 'https://prodimages.metro-online.pk/Products/1759917691459.jpg',
-  },
-  {
-    id: 4,
-    name: 'Ok Lobia Red Whole 1KG',
-    price: 399,
-    href: 'https://www.metro-online.pk/detail/cooking-essentials/commodities/pulses/ok-lobia-red-whole-1kg/12641355',
-    image: 'https://prodimages.metro-online.pk/products_images_new/12641355-0-M.jpg',
-  },
-  {
-    id: 5,
-    name: 'Ok White Chana Big Whole 1KG',
-    price: 285,
-    href: 'https://www.metro-online.pk/detail/cooking-essentials/commodities/pulses/ok-white-chana-big-whole-1kg/12642739',
-    image: 'https://prodimages.metro-online.pk/products_images_new/12642739-0-M.jpg',
-  },
-  {
-    id: 6,
-    name: 'Ok Daal Chana Whole 1KG',
-    price: 289,
-    href: 'https://www.metro-online.pk/detail/cooking-essentials/commodities/pulses/ok-daal-chana-whole-1kg/12641324',
-    image: 'https://prodimages.metro-online.pk/products_images_new/12641324-0-M.jpg',
-  },
+const products = [
+  { name: 'Ok Red Lobia Whole', price: 'Rs. 198', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12632953-0-M.jpg' },
+  { name: 'Ok Daal Mong Washed Whole', price: 'Rs. 295', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12635872-0-M.jpg' },
+  { name: 'Metro Chef Kainat Sella Rice 5KG', price: 'Rs. 1,749', imageURL: 'https://prodimages.metro-online.pk/Products/1759917691459.jpg' },
+  { name: 'Ok Lobia Red Whole', price: 'Rs. 399', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12641355-0-M.jpg' },
+  { name: 'Ok White Chana Big Whole', price: 'Rs. 285', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12642739-0-M.jpg' },
+  { name: 'Ok Daal Chana Whole', price: 'Rs. 289', imageURL: 'https://prodimages.metro-online.pk/products_images_new/12641324-0-M.jpg' },
 ];
+
+const sideImage = 'https://v2.metro-online.pk/CMS/acc1f3f2-4490-4959-8080-13297f946dff.jpeg';
+const seeMoreLink = '/category/cooking-essentials/commodities';
 
 export default function PulsesSection() {
   return (
-    <>
-      <div className="ps-wrapper">
-        <div className="ps-inner">
-          {/* Side Banner */}
-          <a href="https://www.metro-online.pk/category/cooking-essentials/commodities" className="ps-side-banner pulses-banner">
-            <img
-              src="https://v2.metro-online.pk/CMS/acc1f3f2-4490-4959-8080-13297f946dff.jpeg"
-              alt="Flour Rice & Pulses"
-              className="ps-side-img"
-            />
-            <div className="ps-side-overlay pulses-overlay">
-              <div className="ps-side-title" style={{ color: '#fff' }}>FLOUR</div>
-              <div className="ps-side-title" style={{ color: '#fff' }}>RICE &amp;</div>
-              <div className="ps-side-title" style={{ color: '#fff' }}>PULSES</div>
-              <div className="ps-side-sub" style={{ color: '#fff' }}>Best Prices</div>
-              <button className="ps-side-btn pulses-btn">Buy Now</button>
-            </div>
-          </a>
-
-          {/* Products Grid */}
-          <div className="ps-right">
-            <div className="ps-header">
-              <h2 className="ps-title">Flour Rice &amp; Pulses</h2>
-              <a href="https://www.metro-online.pk/category/cooking-essentials/commodities" className="ps-see-more">See More Commodities ›</a>
-            </div>
-            <div className="ps-grid">
-              {pulsesProducts.map(p => (
-                <ProductCard key={p.id} product={p} />
-              ))}
-            </div>
+    <section className="ps-wrapper">
+      <div className="ps-inner">
+        <a href={`https://www.metro-online.pk${seeMoreLink}`} className="ps-side-banner" target="_blank" rel="noopener noreferrer">
+          <img src={sideImage} alt="Commodities" className="ps-side-img" />
+        </a>
+        <div style={{ flex: 1 }}>
+          <div className="ps-section-header">
+            <h2 className="ps-section-title">Commodities</h2>
+            <a href={`https://www.metro-online.pk${seeMoreLink}`} className="ps-see-more" target="_blank" rel="noopener noreferrer">See More &rsaquo;</a>
+          </div>
+          <div className="ps-grid">
+            {products.map((p, i) => (
+              <ProductCard key={i} product={p} />
+            ))}
           </div>
         </div>
       </div>
+    </section>
+  );
+}
 
-      <style>{`
-        .pulses-banner { background: #8B6914; }
-        .pulses-overlay { background: linear-gradient(0deg, rgba(80,50,0,0.75) 0%, rgba(0,0,0,0) 100%); }
-        .pulses-btn { background: #fff; color: #8B6914; }
-      `}</style>
-    </>
+function ProductCard({ product }) {
+  const [added, setAdded] = useState(false);
+  const handleAdd = () => { setAdded(true); setTimeout(() => setAdded(false), 1500); };
+  return (
+    <div className="product-card">
+      <div className="product-img-wrap">
+        <img src={product.imageURL} alt={product.name} className="product-img" loading="lazy" />
+      </div>
+      <div className="product-info">
+        <p className="product-name">{product.name}</p>
+        <div className="product-footer">
+          <span className="product-price">{product.price}</span>
+          <button className={`add-btn${added ? ' added' : ''}`} onClick={handleAdd}>{added ? '✓' : '+'}</button>
+        </div>
+      </div>
+    </div>
   );
 }
