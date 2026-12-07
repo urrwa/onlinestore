@@ -11,7 +11,7 @@ export default function NotificationPopup() {
         <div className="notif-popup" onClick={e => e.stopPropagation()}>
           <div className="notif-icon-wrap">
             <div className="notif-logo-box">
-              <img src="/logo.png" alt="Imran Super Mart" style={{ width: 54, height: 54, borderRadius: '50%', objectFit: 'cover' }} />
+              <img src="/logo.png" alt="Imran Super Mart" style={{ width: 60, height: 60, borderRadius: '50%', objectFit: 'contain', background: '#fff', padding: '4px', boxShadow: '0 0 0 3px #CC0000' }} />
             </div>
           </div>
           <div className="notif-brand">Imran Super Mart</div>
