@@ -39,17 +39,31 @@ export function ProductCard({ product }) {
   const { cart, addToCart, removeFromCart } = useCart();
   const cartItem = cart.find(i => i.id === product.id);
   const qty = cartItem ? cartItem.qty : 0;
+  const discount = product.originalPrice
+    ? Math.round(100 - (product.price / product.originalPrice) * 100)
+    : null;
 
   return (
     <div className="metro-product-card">
+      {discount && <span className="metro-discount-badge">-{discount}%</span>}
+
+      {/* Left: image */}
       <div className="metro-product-img-wrap">
-        <img src={product.imageURL} alt={product.name} className="metro-product-img" loading="lazy" />
+        <img src={product.imageURL || product.image} alt={product.name} className="metro-product-img" loading="lazy" />
       </div>
+
+      {/* Right: info */}
       <div className="metro-product-info">
         <p className="metro-product-name">{product.name}</p>
+        {product.weight && <span className="metro-product-weight">{product.weight}</span>}
+
         <div className="metro-product-pricing">
           <span className="metro-product-price">Rs. {product.price.toLocaleString()}</span>
+          {product.originalPrice && (
+            <span className="metro-product-original">Rs. {product.originalPrice.toLocaleString()}</span>
+          )}
         </div>
+
         <div className="metro-product-actions">
           {qty > 0 ? (
             <>
