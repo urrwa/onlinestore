@@ -1,6 +1,4 @@
 export const categories = [
-  { id: 1, name: 'Fruits & Vegetables', slug: 'fruits-vegetables', emoji: '🥦', badge: '33% OFF' },
-  { id: 2, name: 'Meat', slug: 'meat', emoji: '🥩', badge: null },
   { id: 3, name: 'Tea & Coffee', slug: 'tea-coffee', emoji: '☕', badge: null },
   { id: 4, name: 'Flour, Rice and Pulses', slug: 'flour-rice-pulses', emoji: '🌾', badge: null },
   { id: 5, name: 'Beverages', slug: 'beverages', emoji: '🥤', badge: null },

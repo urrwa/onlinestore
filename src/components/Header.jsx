@@ -81,8 +81,6 @@ export default function Header() {
         {/* Mobile Menu */}
         {menuOpen && (
           <div className="mobile-menu">
-            <a href="#fresh-food">Fruits & Vegetables</a>
-            <a href="#meat">Meat</a>
             <a href="#beverages">Beverages</a>
             <a href="#dairy">Dairy</a>
             <a href="#snacks">Snacks</a>
@@ -128,10 +126,10 @@ export default function Header() {
           border-radius: 2px;
         }
         .logo-link { text-decoration: none; flex-shrink: 0; }
-        .logo-wrap { display: flex; align-items: center; gap: 8px; }
+        .logo-wrap { display: flex; align-items: center; gap: 4px; }
         .logo-img {
-          width: 44px;
-          height: 44px;
+          width: 28px;
+          height: 28px;
           object-fit: contain;
           flex-shrink: 0;
           border-radius: 0;

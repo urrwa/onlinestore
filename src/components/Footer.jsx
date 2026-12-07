@@ -65,8 +65,6 @@ export default function Footer() {
           <div className="footer-col">
             <h4 className="footer-col-title">Quick Links</h4>
             <ul className="footer-list">
-              <li><a href="#fresh-food">Fruits &amp; Vegetables</a></li>
-              <li><a href="#meat">Meat &amp; Poultry</a></li>
               <li><a href="#beverages">Beverages</a></li>
               <li><a href="#dairy">Dairy &amp; Eggs</a></li>
               <li><a href="#snacks">Snacks</a></li>
