@@ -53,24 +53,25 @@ export default function NotificationPopup() {
           margin-bottom: 12px;
         }
         .notif-logo-box {
-          width: 90px;
-          height: 90px;
+          width: 96px;
+          height: 96px;
           border-radius: 50%;
           background: #ffffff;
           display: flex;
           align-items: center;
           justify-content: center;
-          box-shadow: 0 0 0 3.5px #CC0000, 0 0 0 5.5px #ffffff, 0 0 0 7px #CC0000;
+          box-shadow: 0 0 0 3px #CC0000, 0 0 0 5px #ffffff, 0 0 0 7.5px #CC0000;
           padding: 0;
           flex-shrink: 0;
+          overflow: hidden;
         }
         .notif-logo-img {
-          width: 72px;
-          height: 72px;
+          width: 96px;
+          height: 96px;
           border-radius: 50%;
-          object-fit: contain;
-          background: #ffffff;
+          object-fit: cover;
           display: block;
+          background: #ffffff;
         }
         .notif-brand { font-size: 16px; font-weight: 700; color: #333; margin-bottom: 6px; }
         .notif-msg { font-size: 14px; color: #555; margin-bottom: 20px; }
