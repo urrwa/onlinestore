@@ -57,7 +57,7 @@ function App() {
         position: 'relative',
         zIndex: 1,
         background: '#fff',
-        paddingBottom: footerHeight > 0 ? `${footerHeight}px` : '400px',
+        marginBottom: footerHeight > 0 ? `${footerHeight}px` : '400px',
       }}>
         <TopBar />
         <Header />
