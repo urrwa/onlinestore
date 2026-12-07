@@ -3,52 +3,52 @@ export default function CategoryRow() {
     {
       name: 'Fruits & Vegetables',
       href: '#fresh-food',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/fe1cedb2-9f1c-4e03-ac98-bfdbf8d01e8b.jpeg',
+      img: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=200&h=200&fit=crop',
     },
     {
       name: 'Meat',
       href: '#meat',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/d4ccf238-4806-4a99-a99a-3246b56243a1.webp',
+      img: 'https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop',
     },
     {
       name: 'Dairy & Eggs',
       href: '#dairy',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://prodimages.metro-online.pk/Misc/4afec02e-14f4-4763-a7c5-c95752043937.webp',
+      img: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=200&h=200&fit=crop',
     },
     {
       name: 'Beverages',
       href: '#beverages',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/33864ba9-e34b-4ead-b1a3-cce2361656d8.webp',
+      img: 'https://images.unsplash.com/photo-1543253687-c931c8e01820?w=200&h=200&fit=crop',
     },
     {
       name: 'Snacks',
       href: '#snacks',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/c029ae0f-e105-46b2-a7f8-bfbc19649b0e.webp',
+      img: 'https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=200&h=200&fit=crop',
     },
     {
       name: 'Tea & Coffee',
       href: '#tea',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/584de8a5-0d78-4cc9-a03c-8c584e6b3ba6.webp',
+      img: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=200&h=200&fit=crop',
     },
     {
       name: 'Frozen Food',
       href: '#frozen',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/5900e7ed-2f8e-4120-a803-b2c668c4934f.webp',
+      img: 'https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=200&h=200&fit=crop',
     },
     {
       name: 'Health & Beauty',
       href: '#health',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/853a3902-744d-44a5-89f6-2a667566c5d9.jpeg',
+      img: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=200&h=200&fit=crop',
     },
     {
       name: 'House Cleaning',
       href: '#cleaning',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/972bf704-f140-4f2a-9397-211704c6c378.png',
+      img: 'https://images.unsplash.com/photo-1563453392212-326f5e854473?w=200&h=200&fit=crop',
     },
     {
       name: 'Women Care',
       href: '#women',
-      img: 'https://www.metro-online.pk/cdn-cgi/image/width=400,format=auto/https://v2.metro-online.pk/CMS/4157a92c-6fa0-41ee-9bff-73042fd49d98.webp',
+      img: 'https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=200&h=200&fit=crop',
     },
   ];
 
@@ -107,7 +107,7 @@ export default function CategoryRow() {
           height: 100px;
           border-radius: 50%;
           overflow: hidden;
-          background: #f5f5f5;
+          background: #f0f0f0;
           border: 3px solid transparent;
           transition: border-color 0.2s, transform 0.2s;
           flex-shrink: 0;
