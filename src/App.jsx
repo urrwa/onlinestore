@@ -7,7 +7,6 @@ import HeroBanner from './components/HeroBanner';
 import CategoryRow from './components/CategoryRow';
 import PulsesSection from './components/PulsesSection';
 import HealthBeautySection from './components/HealthBeautySection';
-import CategoryBannerSection from './components/CategoryBannerSection';
 import BeveragesSection from './components/BeveragesSection';
 import FrozenFoodSection from './components/FrozenFoodSection';
 import TeaCoffeeSection from './components/TeaCoffeeSection';
@@ -63,7 +62,6 @@ function App() {
           <CategoryRow />
           <PulsesSection />
           <HealthBeautySection />
-          <CategoryBannerSection />
           <BeveragesSection />
           <FrozenFoodSection />
           <TeaCoffeeSection />
