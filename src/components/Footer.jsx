@@ -46,7 +46,7 @@ export default function Footer() {
               </a>
             </div>
             <div className="footer-socials">
-              <a href="https://www.facebook.com/imransupermart" className="social-icon fb" aria-label="Facebook" target="_blank" rel="noreferrer">
+              <a href="https://www.facebook.com/p/IMRAN-SUPER-MART-100066923890680/" className="social-icon fb" aria-label="Facebook" target="_blank" rel="noreferrer">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
                 </svg>
@@ -89,18 +89,7 @@ export default function Footer() {
 
           {/* Payment & Timing */}
           <div className="footer-col">
-            <h4 className="footer-col-title">Store Timing</h4>
-            <div className="store-timing">
-              <div className="timing-row">
-                <span>Mon – Sat</span>
-                <span>9:00 AM – 10:00 PM</span>
-              </div>
-              <div className="timing-row">
-                <span>Sunday</span>
-                <span>10:00 AM – 9:00 PM</span>
-              </div>
-            </div>
-            <h4 className="footer-col-title" style={{marginTop: '20px'}}>Payment Methods</h4>
+            <h4 className="footer-col-title">Payment Methods</h4>
             <div className="payment-methods">
               <span className="pay-tag">Cash</span>
               <span className="pay-tag">JazzCash</span>
