@@ -22,56 +22,55 @@ import ScrollToTop from './components/ScrollToTop';
 
 function App() {
   const footerRef = useRef(null);
-  const [footerHeight, setFooterHeight] = useState(0);
+  const [footerHeight, setFooterHeight] = useState(500);
 
   useEffect(() => {
-    if (!footerRef.current) return;
-    const ro = new ResizeObserver(() => {
-      setFooterHeight(footerRef.current.offsetHeight);
-    });
-    ro.observe(footerRef.current);
-    setFooterHeight(footerRef.current.offsetHeight);
-    return () => ro.disconnect();
+    const measure = () => {
+      if (footerRef.current) {
+        setFooterHeight(footerRef.current.offsetHeight);
+      }
+    };
+    measure();
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
   }, []);
 
   return (
     <CartProvider>
-      <div style={{ position: 'relative' }}>
-        {/* Footer fixed at bottom — behind content, revealed on scroll */}
-        <div ref={footerRef} style={{
-          position: 'fixed',
-          bottom: 0,
-          left: 0,
-          right: 0,
-          zIndex: 0,
-        }}>
-          <Footer />
-        </div>
-
-        {/* Main content sits on top with padding = footer height */}
-        <div style={{ position: 'relative', zIndex: 1, paddingBottom: footerHeight }}>
-          <TopBar />
-          <Header />
-          <main>
-            <HeroBanner />
-            <CategoryRow />
-            <ProductSection />
-            <PopularCategories />
-            <PulsesSection />
-            <HealthBeautySection />
-            <CategoryBannerSection />
-            <BeveragesSection />
-            <FrozenFoodSection />
-            <TeaCoffeeSection />
-            <SnacksSection />
-            <DairySection />
-            <ExploreMoreSection />
-          </main>
-        </div>
-
-        <NotificationPopup />
-        <ScrollToTop />
+      {/* Footer fixed behind — revealed as content scrolls away */}
+      <div ref={footerRef} style={{
+        position: 'fixed',
+        bottom: 0,
+        left: 0,
+        right: 0,
+        zIndex: 0,
+      }}>
+        <Footer />
       </div>
+
+      {/* Main content on top — scrolls up revealing footer underneath */}
+      <div style={{ position: 'relative', zIndex: 1, background: '#fff', marginBottom: footerHeight }}>
+        <TopBar />
+        <Header />
+        <main>
+          <HeroBanner />
+          <CategoryRow />
+          <ProductSection />
+          <PopularCategories />
+          <PulsesSection />
+          <HealthBeautySection />
+          <CategoryBannerSection />
+          <BeveragesSection />
+          <FrozenFoodSection />
+          <TeaCoffeeSection />
+          <SnacksSection />
+          <DairySection />
+          <ExploreMoreSection />
+        </main>
+      </div>
+
+      <NotificationPopup />
+      <ScrollToTop />
     </CartProvider>
   );
 }
