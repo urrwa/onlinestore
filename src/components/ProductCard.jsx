@@ -4,65 +4,69 @@ export default function ProductCard({ product }) {
   const { cart, addToCart, removeFromCart } = useCart();
   const cartItem = cart.find(i => i.id === product.id);
   const qty = cartItem ? cartItem.qty : 0;
+  const discount = product.originalPrice
+    ? Math.round(100 - (product.price / product.originalPrice) * 100)
+    : null;
 
   return (
     <>
       <div className="pcard">
-        {/* Badge */}
-        {product.originalPrice && (
-          <span className="pcard-badge">
-            -{Math.round(100 - (product.price / product.originalPrice) * 100)}%
-          </span>
+        {/* Discount badge */}
+        {discount && (
+          <span className="pcard-discount-badge">-{discount}%</span>
         )}
 
-        {/* Image */}
-        <a href={product.href || '#'} className="pcard-img-link">
-          <div className="pcard-img-wrap">
-            {product.image ? (
-              <img src={product.image} alt={product.name} className="pcard-img" loading="lazy" />
-            ) : (
-              <div className="pcard-img-placeholder">
-                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#ddd" strokeWidth="1.5">
-                  <rect x="3" y="3" width="18" height="18" rx="2"/>
-                  <circle cx="8.5" cy="8.5" r="1.5"/>
-                  <path d="m21 15-5-5L5 21"/>
-                </svg>
-              </div>
+        {/* Left: Image */}
+        <div className="pcard-img-wrap">
+          {product.image ? (
+            <img src={product.image} alt={product.name} className="pcard-img" loading="lazy" />
+          ) : (
+            <div className="pcard-img-placeholder">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ddd" strokeWidth="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="m21 15-5-5L5 21"/>
+              </svg>
+            </div>
+          )}
+        </div>
+
+        {/* Right: Info */}
+        <div className="pcard-info">
+          <span className="pcard-name">{product.name}</span>
+
+          {product.weight && (
+            <span className="pcard-weight">{product.weight}</span>
+          )}
+
+          <div className="pcard-price-row">
+            <span className="pcard-price">Rs. {product.price?.toLocaleString()}</span>
+            {product.originalPrice && (
+              <span className="pcard-original">Rs. {product.originalPrice?.toLocaleString()}</span>
             )}
           </div>
-        </a>
 
-        {/* Info */}
-        <div className="pcard-info">
-          <a href={product.href || '#'} className="pcard-name">{product.name}</a>
-          {product.weight && <span className="pcard-weight">{product.weight}</span>}
-
-          <div className="pcard-bottom">
-            <div className="pcard-pricing">
-              <span className="pcard-price">Rs. {product.price?.toLocaleString()}</span>
-              {product.originalPrice && (
-                <span className="pcard-original">Rs. {product.originalPrice?.toLocaleString()}</span>
-              )}
-            </div>
-
-            {/* Cart controls — Carrefour style */}
+          {/* Cart controls */}
+          <div className="pcard-btn-row">
             {qty === 0 ? (
               <button className="pcard-add-btn" onClick={() => addToCart(product)} aria-label="Add to cart">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                  <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
                 </svg>
               </button>
             ) : (
               <div className="pcard-qty">
                 <button className="qty-minus" onClick={() => removeFromCart(product.id)}>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8">
                     <line x1="5" y1="12" x2="19" y2="12"/>
                   </svg>
                 </button>
                 <span className="qty-num">{qty}</span>
                 <button className="qty-plus" onClick={() => addToCart(product)}>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                    <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8">
+                    <line x1="12" y1="5" x2="12" y2="19"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
                   </svg>
                 </button>
               </div>
@@ -74,104 +78,99 @@ export default function ProductCard({ product }) {
       <style>{`
         .pcard {
           background: #fff;
-          border: 1px solid #ebebeb;
-          border-radius: 10px;
+          border: 1px solid #e8e8e8;
+          border-radius: 12px;
           display: flex;
-          flex-direction: column;
+          flex-direction: row;
+          align-items: center;
           position: relative;
-          transition: box-shadow 0.2s, transform 0.2s;
           overflow: hidden;
-          min-height: 240px;
+          transition: box-shadow 0.2s, transform 0.2s;
+          padding: 12px;
+          gap: 12px;
+          min-height: 110px;
         }
         .pcard:hover {
-          box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-          transform: translateY(-2px);
+          box-shadow: 0 4px 18px rgba(0,0,0,0.09);
+          transform: translateY(-1px);
         }
 
         /* Discount badge */
-        .pcard-badge {
+        .pcard-discount-badge {
           position: absolute;
-          top: 10px;
-          left: 10px;
+          top: 8px;
+          left: 8px;
           background: #CC0000;
           color: #fff;
-          font-size: 11px;
+          font-size: 10px;
           font-weight: 700;
-          padding: 3px 7px;
+          padding: 2px 6px;
           border-radius: 4px;
           z-index: 2;
-          letter-spacing: 0.3px;
+          letter-spacing: 0.2px;
         }
 
-        /* Image */
-        .pcard-img-link { text-decoration: none; display: block; }
+        /* Image — left side */
         .pcard-img-wrap {
-          height: 148px;
+          width: 90px;
+          min-width: 90px;
+          height: 90px;
+          border-radius: 8px;
+          background: #f7f7f7;
           display: flex;
           align-items: center;
           justify-content: center;
-          padding: 12px;
-          background: #fafafa;
+          overflow: hidden;
+          flex-shrink: 0;
         }
         .pcard-img {
-          max-height: 124px;
-          max-width: 100%;
+          width: 100%;
+          height: 100%;
           object-fit: contain;
           transition: transform 0.2s;
         }
-        .pcard:hover .pcard-img { transform: scale(1.04); }
+        .pcard:hover .pcard-img { transform: scale(1.05); }
         .pcard-img-placeholder {
           display: flex;
           align-items: center;
           justify-content: center;
-          width: 100%;
-          height: 100%;
         }
 
-        /* Info */
+        /* Right info */
         .pcard-info {
+          flex: 1;
           display: flex;
           flex-direction: column;
-          gap: 5px;
-          padding: 10px 12px 12px;
-          flex: 1;
+          gap: 4px;
+          min-width: 0;
         }
         .pcard-name {
           font-size: 13px;
-          color: #222;
-          text-decoration: none;
+          color: #1a1a1a;
+          font-weight: 500;
           line-height: 1.4;
           display: -webkit-box;
           -webkit-line-clamp: 2;
           -webkit-box-orient: vertical;
           overflow: hidden;
-          font-weight: 500;
-          min-height: 36px;
         }
-        .pcard-name:hover { color: #CC0000; }
         .pcard-weight {
           font-size: 11px;
-          color: #999;
+          color: #888;
         }
 
-        /* Bottom row: price + button */
-        .pcard-bottom {
+        /* Price row */
+        .pcard-price-row {
           display: flex;
-          align-items: center;
-          justify-content: space-between;
-          margin-top: auto;
-          padding-top: 6px;
-          gap: 8px;
-        }
-        .pcard-pricing {
-          display: flex;
-          flex-direction: column;
-          gap: 1px;
+          align-items: baseline;
+          gap: 6px;
+          flex-wrap: wrap;
+          margin-top: 2px;
         }
         .pcard-price {
           font-size: 15px;
           font-weight: 800;
-          color: #CC0000;
+          color: #1a1a1a;
         }
         .pcard-original {
           font-size: 11px;
@@ -179,12 +178,18 @@ export default function ProductCard({ product }) {
           text-decoration: line-through;
         }
 
-        /* ADD button — Carrefour round style */
+        /* Button row */
+        .pcard-btn-row {
+          display: flex;
+          justify-content: flex-end;
+          margin-top: 4px;
+        }
+
+        /* ADD button — square rounded, blue like Fresh Sixer */
         .pcard-add-btn {
-          width: 36px;
-          height: 36px;
-          min-width: 36px;
-          border-radius: 50%;
+          width: 34px;
+          height: 34px;
+          border-radius: 8px;
           background: #CC0000;
           border: none;
           color: #fff;
@@ -193,11 +198,11 @@ export default function ProductCard({ product }) {
           align-items: center;
           justify-content: center;
           transition: background 0.15s, transform 0.15s;
-          box-shadow: 0 2px 8px rgba(204,0,0,0.35);
+          box-shadow: 0 2px 8px rgba(204,0,0,0.3);
         }
         .pcard-add-btn:hover {
           background: #aa0000;
-          transform: scale(1.1);
+          transform: scale(1.08);
         }
         .pcard-add-btn:active { transform: scale(0.95); }
 
@@ -206,14 +211,13 @@ export default function ProductCard({ product }) {
           display: flex;
           align-items: center;
           background: #CC0000;
-          border-radius: 20px;
+          border-radius: 8px;
           overflow: hidden;
-          gap: 0;
-          height: 36px;
+          height: 34px;
         }
         .qty-minus, .qty-plus {
-          width: 32px;
-          height: 36px;
+          width: 30px;
+          height: 34px;
           background: none;
           border: none;
           color: #fff;
@@ -224,15 +228,13 @@ export default function ProductCard({ product }) {
           transition: background 0.15s;
           flex-shrink: 0;
         }
-        .qty-minus:hover { background: rgba(0,0,0,0.15); }
-        .qty-plus:hover { background: rgba(0,0,0,0.15); }
+        .qty-minus:hover, .qty-plus:hover { background: rgba(0,0,0,0.15); }
         .qty-num {
-          min-width: 24px;
+          min-width: 22px;
           text-align: center;
-          font-size: 14px;
+          font-size: 13px;
           font-weight: 700;
           color: #fff;
-          padding: 0 2px;
         }
       `}</style>
     </>
