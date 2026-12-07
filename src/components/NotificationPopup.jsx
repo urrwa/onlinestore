@@ -60,7 +60,6 @@ export default function NotificationPopup() {
           display: flex;
           align-items: center;
           justify-content: center;
-          box-shadow: 0 0 0 3px #CC0000, 0 0 0 5px #ffffff, 0 0 0 7.5px #CC0000;
           padding: 0;
           flex-shrink: 0;
           overflow: hidden;
