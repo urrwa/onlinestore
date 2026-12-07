@@ -156,18 +156,19 @@ img {
   z-index: 1;
 }
 
-/* Discount badge */
+/* Discount badge — sits on top-left of image wrap, never overlaps product name */
 .metro-discount-badge {
   position: absolute;
-  top: 8px;
-  left: 8px;
+  top: 0;
+  left: 0;
   background: #CC0000;
   color: #fff;
   font-size: 10px;
   font-weight: 700;
-  padding: 2px 6px;
-  border-radius: 3px;
+  padding: 2px 5px;
+  border-radius: 3px 0 4px 0;
   z-index: 2;
+  letter-spacing: 0.3px;
 }
 
 /* Left: info */
@@ -241,6 +242,7 @@ img {
   align-items: center;
   justify-content: center;
   aspect-ratio: 1;
+  position: relative;
 }
 
 .metro-product-img {

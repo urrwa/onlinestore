@@ -45,8 +45,6 @@ export function ProductCard({ product }) {
 
   return (
     <div className="metro-product-card">
-      {discount && <span className="metro-discount-badge">-{discount}%</span>}
-
       {/* Left: info */}
       <div className="metro-product-info">
         <p className="metro-product-name">{product.name}</p>
@@ -71,8 +69,9 @@ export function ProductCard({ product }) {
         </div>
       </div>
 
-      {/* Right: image */}
+      {/* Right: image with optional discount badge */}
       <div className="metro-product-img-wrap">
+        {discount && <span className="metro-discount-badge">-{discount}%</span>}
         <img src={product.imageURL || product.image} alt={product.name} className="metro-product-img" loading="lazy" />
       </div>
     </div>
