@@ -92,7 +92,7 @@ export default function Header() {
 
       <style>{`
         .header {
-          background: #CC0000;
+          background: #1A1A1A;
           position: sticky;
           top: 0;
           z-index: 1000;
@@ -116,7 +116,7 @@ export default function Header() {
           height: 40px;
           object-fit: contain;
           flex-shrink: 0;
-          filter: brightness(0);
+          filter: brightness(0) invert(1);
         }
         .logo-text-wrap {
           display: flex;
@@ -268,7 +268,7 @@ export default function Header() {
         .mobile-menu {
           display: flex;
           flex-direction: column;
-          background: #aa0000;
+          background: #111111;
           padding: 4px 0;
         }
         .mobile-menu a {
