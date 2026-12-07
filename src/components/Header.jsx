@@ -129,12 +129,14 @@ export default function Header() {
           color: #CC0000;
           letter-spacing: 1.5px;
           font-family: Arial Black, Arial, sans-serif;
+          text-shadow: none;
         }
         .logo-sub {
           font-size: 10px;
           font-weight: 700;
           color: #fff;
           background: #1A1A1A;
+          border: 1px solid #fff;
           padding: 2px 5px;
           border-radius: 2px;
           margin-top: 3px;
