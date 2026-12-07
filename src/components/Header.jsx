@@ -116,7 +116,7 @@ export default function Header() {
           height: 40px;
           object-fit: contain;
           flex-shrink: 0;
-          filter: brightness(0) invert(1);
+          filter: brightness(0);
         }
         .logo-text-wrap {
           display: flex;
