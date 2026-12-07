@@ -1,5 +1,6 @@
 // Fluent Emoji Flat icons — Microsoft style flat illustrated (same as Walmart/Amazon)
 // Using Iconify API CDN — loads in browser, no server fetch needed
+// v2 — force rebuild
 
 const categories = [
   {
