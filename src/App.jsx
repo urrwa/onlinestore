@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react';
 import TopBar from './components/TopBar';
 import Header from './components/Header';
 import HeroBanner from './components/HeroBanner';
+import CategoryRow from './components/CategoryRow';
 import ProductSection from './components/ProductSection';
 import PopularCategories from './components/PopularCategories';
 import PulsesSection from './components/PulsesSection';
@@ -62,6 +63,7 @@ function App() {
         <Header />
         <main>
           <HeroBanner />
+          <CategoryRow />
           <ProductSection />
           <PopularCategories />
           <PulsesSection />

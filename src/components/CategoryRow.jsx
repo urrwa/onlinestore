@@ -1,16 +1,6 @@
 export default function CategoryRow() {
   const categories = [
     {
-      name: 'Fruits & Vegetables',
-      href: '#fresh-food',
-      img: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=200&h=200&fit=crop',
-    },
-    {
-      name: 'Meat',
-      href: '#meat',
-      img: 'https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop',
-    },
-    {
       name: 'Dairy & Eggs',
       href: '#dairy',
       img: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=200&h=200&fit=crop',
