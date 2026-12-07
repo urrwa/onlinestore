@@ -126,10 +126,10 @@ export default function Header() {
           border-radius: 2px;
         }
         .logo-link { text-decoration: none; flex-shrink: 0; }
-        .logo-wrap { display: flex; align-items: center; gap: 4px; }
+        .logo-wrap { display: flex; align-items: center; gap: 6px; }
         .logo-img {
-          width: 28px;
-          height: 28px;
+          width: 36px;
+          height: 36px;
           object-fit: contain;
           flex-shrink: 0;
           border-radius: 0;
