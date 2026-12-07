@@ -6,39 +6,44 @@ export default function CategoryRow() {
       img: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=200&h=200&fit=crop',
     },
     {
-      name: 'Beverages',
-      href: '#beverages',
-      img: 'https://images.unsplash.com/photo-1543253687-c931c8e01820?w=200&h=200&fit=crop',
-    },
-    {
-      name: 'Snacks',
-      href: '#snacks',
-      img: 'https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=200&h=200&fit=crop',
-    },
-    {
-      name: 'Tea & Coffee',
-      href: '#tea',
-      img: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=200&h=200&fit=crop',
-    },
-    {
-      name: 'Frozen Food',
-      href: '#frozen',
-      img: 'https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=200&h=200&fit=crop',
-    },
-    {
-      name: 'Health & Beauty',
-      href: '#health',
-      img: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=200&h=200&fit=crop',
-    },
-    {
-      name: 'House Cleaning',
+      name: 'Home Cleaning',
       href: '#cleaning',
       img: 'https://images.unsplash.com/photo-1563453392212-326f5e854473?w=200&h=200&fit=crop',
     },
     {
-      name: 'Women Care',
-      href: '#women',
-      img: 'https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=200&h=200&fit=crop',
+      name: 'Personal Care',
+      href: '#personal-care',
+      img: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=200&h=200&fit=crop',
+    },
+    {
+      name: 'Frozen Items',
+      href: '#frozen',
+      img: 'https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=200&h=200&fit=crop',
+    },
+    {
+      name: 'Skin Care',
+      href: '#skin-care',
+      img: 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=200&h=200&fit=crop',
+    },
+    {
+      name: 'Grocery Essentials',
+      href: '#grocery',
+      img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=200&h=200&fit=crop',
+    },
+    {
+      name: 'Oral Care',
+      href: '#oral-care',
+      img: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=200&h=200&fit=crop',
+    },
+    {
+      name: 'Baby Care',
+      href: '#baby-care',
+      img: 'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=200&h=200&fit=crop',
+    },
+    {
+      name: 'Snacks & Beverages',
+      href: '#snacks',
+      img: 'https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=200&h=200&fit=crop',
     },
   ];
 
