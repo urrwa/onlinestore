@@ -17,7 +17,6 @@ import SnacksSection from './components/SnacksSection';
 import DairySection from './components/DairySection';
 import ExploreMoreSection from './components/ExploreMoreSection';
 import Footer from './components/Footer';
-import NotificationPopup from './components/NotificationPopup';
 import ScrollToTop from './components/ScrollToTop';
 
 function App() {
@@ -78,7 +77,6 @@ function App() {
         </main>
       </div>
 
-      <NotificationPopup />
       <ScrollToTop />
     </CartProvider>
   );
