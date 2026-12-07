@@ -5,7 +5,6 @@ import TopBar from './components/TopBar';
 import Header from './components/Header';
 import HeroBanner from './components/HeroBanner';
 import CategoryRow from './components/CategoryRow';
-import ProductSection from './components/ProductSection';
 import PopularCategories from './components/PopularCategories';
 import PulsesSection from './components/PulsesSection';
 import HealthBeautySection from './components/HealthBeautySection';
@@ -63,7 +62,6 @@ function App() {
         <main>
           <HeroBanner />
           <CategoryRow />
-          <ProductSection />
           <PopularCategories />
           <PulsesSection />
           <HealthBeautySection />
