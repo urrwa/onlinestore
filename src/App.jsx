@@ -22,17 +22,21 @@ import ScrollToTop from './components/ScrollToTop';
 
 function App() {
   const footerRef = useRef(null);
-  const [footerHeight, setFooterHeight] = useState(500);
+  const [footerHeight, setFooterHeight] = useState(0);
 
   useEffect(() => {
-    const measure = () => {
-      if (footerRef.current) {
-        setFooterHeight(footerRef.current.offsetHeight);
+    if (!footerRef.current) return;
+
+    const observer = new ResizeObserver((entries) => {
+      for (const entry of entries) {
+        setFooterHeight(entry.contentRect.height);
       }
-    };
-    measure();
-    window.addEventListener('resize', measure);
-    return () => window.removeEventListener('resize', measure);
+    });
+
+    observer.observe(footerRef.current);
+    setFooterHeight(footerRef.current.offsetHeight);
+
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -49,7 +53,12 @@ function App() {
       </div>
 
       {/* Main content on top — scrolls up revealing footer underneath */}
-      <div style={{ position: 'relative', zIndex: 1, background: '#fff', marginBottom: footerHeight }}>
+      <div style={{
+        position: 'relative',
+        zIndex: 1,
+        background: '#fff',
+        paddingBottom: footerHeight > 0 ? `${footerHeight}px` : '400px',
+      }}>
         <TopBar />
         <Header />
         <main>
