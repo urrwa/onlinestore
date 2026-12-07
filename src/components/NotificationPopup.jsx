@@ -11,7 +11,7 @@ export default function NotificationPopup() {
         <div className="notif-popup" onClick={e => e.stopPropagation()}>
           <div className="notif-icon-wrap">
             <div className="notif-logo-box">
-              <img src="/logo.png" alt="Imran Super Mart" style={{ width: 60, height: 60, borderRadius: '50%', objectFit: 'contain', background: '#fff', padding: '4px', boxShadow: '0 0 0 3px #CC0000' }} />
+              <img src="/logo.png" alt="Imran Super Mart" className="notif-logo-img" />
             </div>
           </div>
           <div className="notif-brand">Imran Super Mart</div>
@@ -53,12 +53,24 @@ export default function NotificationPopup() {
           margin-bottom: 12px;
         }
         .notif-logo-box {
-          background: transparent;
+          width: 90px;
+          height: 90px;
           border-radius: 50%;
-          padding: 0;
+          background: #ffffff;
           display: flex;
           align-items: center;
           justify-content: center;
+          box-shadow: 0 0 0 3.5px #CC0000, 0 0 0 5.5px #ffffff, 0 0 0 7px #CC0000;
+          padding: 0;
+          flex-shrink: 0;
+        }
+        .notif-logo-img {
+          width: 72px;
+          height: 72px;
+          border-radius: 50%;
+          object-fit: contain;
+          background: #ffffff;
+          display: block;
         }
         .notif-brand { font-size: 16px; font-weight: 700; color: #333; margin-bottom: 6px; }
         .notif-msg { font-size: 14px; color: #555; margin-bottom: 20px; }
