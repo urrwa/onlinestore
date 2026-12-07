@@ -116,7 +116,7 @@ export default function Header() {
           height: 40px;
           object-fit: contain;
           flex-shrink: 0;
-          filter: brightness(0) invert(1);
+          filter: none;
         }
         .logo-text-wrap {
           display: flex;
@@ -126,7 +126,7 @@ export default function Header() {
         .logo-name {
           font-size: 20px;
           font-weight: 900;
-          color: #fff;
+          color: #CC0000;
           letter-spacing: 1.5px;
           font-family: Arial Black, Arial, sans-serif;
         }
