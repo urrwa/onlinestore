@@ -3,47 +3,74 @@ export default function CategoryRow() {
     {
       name: 'Dairy & Eggs',
       href: '#dairy',
-      img: 'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=200&h=200&fit=crop',
+      emoji: '🥛',
+      bg: '#E8F4FD',
     },
     {
       name: 'Home Cleaning',
       href: '#cleaning',
-      img: 'https://images.unsplash.com/photo-1563453392212-326f5e854473?w=200&h=200&fit=crop',
+      emoji: '🧹',
+      bg: '#FFF3E0',
     },
     {
       name: 'Personal Care',
       href: '#personal-care',
-      img: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=200&h=200&fit=crop',
+      emoji: '🧴',
+      bg: '#FCE4EC',
     },
     {
       name: 'Frozen Items',
       href: '#frozen',
-      img: 'https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=200&h=200&fit=crop',
+      emoji: '🧊',
+      bg: '#E3F2FD',
     },
     {
       name: 'Skin Care',
       href: '#skin-care',
-      img: 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=200&h=200&fit=crop',
+      emoji: '✨',
+      bg: '#FFF8E1',
     },
     {
-      name: 'Grocery Essentials',
+      name: 'Grocery',
       href: '#grocery',
-      img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=200&h=200&fit=crop',
+      emoji: '🛒',
+      bg: '#E8F5E9',
     },
     {
       name: 'Oral Care',
       href: '#oral-care',
-      img: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=200&h=200&fit=crop',
+      emoji: '🦷',
+      bg: '#F3E5F5',
     },
     {
       name: 'Baby Care',
       href: '#baby-care',
-      img: 'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=200&h=200&fit=crop',
+      emoji: '🍼',
+      bg: '#FFF3E0',
     },
     {
-      name: 'Snacks & Beverages',
+      name: 'Snacks',
       href: '#snacks',
-      img: 'https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=200&h=200&fit=crop',
+      emoji: '🍿',
+      bg: '#FFF8E1',
+    },
+    {
+      name: 'Beverages',
+      href: '#beverages',
+      emoji: '🥤',
+      bg: '#E0F7FA',
+    },
+    {
+      name: 'Tea & Coffee',
+      href: '#tea-coffee',
+      emoji: '☕',
+      bg: '#EFEBE9',
+    },
+    {
+      name: 'Health',
+      href: '#health',
+      emoji: '💊',
+      bg: '#E8F5E9',
     },
   ];
 
@@ -54,8 +81,8 @@ export default function CategoryRow() {
           <div className="cat-scroll">
             {categories.map((cat) => (
               <a key={cat.name} href={cat.href} className="cat-item">
-                <div className="cat-circle">
-                  <img src={cat.img} alt={cat.name} className="cat-img" loading="lazy" />
+                <div className="cat-circle" style={{ background: cat.bg }}>
+                  <span className="cat-emoji">{cat.emoji}</span>
                 </div>
                 <span className="cat-name">{cat.name}</span>
               </a>
@@ -77,7 +104,7 @@ export default function CategoryRow() {
         }
         .cat-scroll {
           display: flex;
-          gap: 12px;
+          gap: 8px;
           overflow-x: auto;
           padding-bottom: 8px;
           scrollbar-width: none;
@@ -93,33 +120,33 @@ export default function CategoryRow() {
           text-decoration: none;
           flex-shrink: 0;
           flex: 1;
-          min-width: 90px;
-          max-width: 120px;
+          min-width: 80px;
+          max-width: 110px;
           cursor: pointer;
         }
         .cat-circle {
-          width: 100px;
-          height: 100px;
+          width: 90px;
+          height: 90px;
           border-radius: 50%;
-          overflow: hidden;
-          background: #f0f0f0;
-          border: 3px solid transparent;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border: 2px solid transparent;
           transition: border-color 0.2s, transform 0.2s;
           flex-shrink: 0;
         }
-        .cat-item:hover .cat-circle {
-          border-color: #CC0000;
-          transform: scale(1.05);
-        }
-        .cat-img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
+        .cat-emoji {
+          font-size: 42px;
+          line-height: 1;
           display: block;
         }
+        .cat-item:hover .cat-circle {
+          border-color: #CC0000;
+          transform: scale(1.07);
+        }
         .cat-name {
-          font-size: 13px;
-          font-weight: 600;
+          font-size: 12px;
+          font-weight: 700;
           color: #1A1A1A;
           text-align: center;
           line-height: 1.3;
@@ -129,14 +156,16 @@ export default function CategoryRow() {
           color: #CC0000;
         }
         @media (max-width: 900px) {
-          .cat-circle { width: 80px; height: 80px; }
+          .cat-circle { width: 75px; height: 75px; }
+          .cat-emoji { font-size: 34px; }
           .cat-scroll { justify-content: flex-start; }
-          .cat-item { min-width: 75px; max-width: 90px; }
+          .cat-item { min-width: 70px; max-width: 90px; }
         }
         @media (max-width: 600px) {
-          .cat-circle { width: 70px; height: 70px; }
+          .cat-circle { width: 65px; height: 65px; }
+          .cat-emoji { font-size: 28px; }
           .cat-name { font-size: 11px; }
-          .cat-item { min-width: 68px; max-width: 80px; }
+          .cat-item { min-width: 60px; max-width: 75px; }
         }
       `}</style>
     </>
