@@ -136,20 +136,23 @@ img {
 }
 
 /* ===== Metro Product Card — Carrefour vertical style ===== */
+/* ===== Metro Product Card — horizontal style (image right, info left) ===== */
 .metro-product-card {
   background: #fff;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: stretch;
   overflow: hidden;
-  transition: box-shadow 0.2s, transform 0.2s;
+  transition: box-shadow 0.2s;
   position: relative;
-  padding: 12px 12px 10px;
-  border: 1px solid #efefef;
-  border-radius: 2px;
+  padding: 14px 14px 14px 16px;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  gap: 10px;
+  min-height: 110px;
 }
 .metro-product-card:hover {
-  box-shadow: 0 4px 18px rgba(0,0,0,0.11);
-  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
   z-index: 1;
 }
 
@@ -167,33 +170,14 @@ img {
   z-index: 2;
 }
 
-/* Top: image box */
-.metro-product-img-wrap {
-  width: 100%;
-  height: 140px;
-  background: #f9f9f9;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  margin-bottom: 10px;
-  border-radius: 4px;
-}
-
-.metro-product-img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  transition: transform 0.2s;
-}
-.metro-product-card:hover .metro-product-img { transform: scale(1.04); }
-
-/* Bottom: info */
+/* Left: info */
 .metro-product-info {
+  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 4px;
-  flex: 1;
+  min-width: 0;
+  justify-content: space-between;
 }
 
 .metro-product-name {
@@ -206,7 +190,6 @@ img {
   overflow: hidden;
   font-weight: 500;
   margin: 0;
-  min-height: 36px;
 }
 
 .metro-product-weight {
@@ -214,23 +197,15 @@ img {
   color: #999;
 }
 
-/* Price row + add button on same line */
-.metro-product-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: auto;
-  padding-top: 6px;
-}
-
 .metro-product-pricing {
   display: flex;
   flex-direction: column;
   gap: 1px;
+  margin-top: auto;
 }
 
 .metro-product-price {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 800;
   color: #1a1a1a;
 }
@@ -245,12 +220,35 @@ img {
   display: flex;
   align-items: center;
   gap: 0;
+  margin-top: 8px;
 }
+
+/* Right: image */
+.metro-product-img-wrap {
+  width: 100px;
+  min-width: 100px;
+  align-self: center;
+  background: #f8f8f8;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+}
+
+.metro-product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+.metro-product-card:hover .metro-product-img { transform: scale(1.04); }
 
 .metro-qty-btn {
   width: 30px;
   height: 32px;
-  background: #CC0000;
+  background: #1565C0;
   border: none;
   color: #fff;
   font-size: 18px;
@@ -262,7 +260,7 @@ img {
 }
 .metro-qty-btn:first-child { border-radius: 8px 0 0 8px; }
 .metro-qty-btn:last-child { border-radius: 0 8px 8px 0; }
-.metro-qty-btn:hover { background: #aa0000; }
+.metro-qty-btn:hover { background: #1251a3; }
 
 .metro-qty-count {
   min-width: 24px;
@@ -270,7 +268,7 @@ img {
   font-size: 13px;
   font-weight: 700;
   color: #fff;
-  background: #CC0000;
+  background: #1565C0;
   height: 32px;
   display: flex;
   align-items: center;
@@ -278,10 +276,10 @@ img {
 }
 
 .metro-add-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
-  background: #CC0000;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #1565C0;
   color: #fff;
   font-size: 22px;
   line-height: 1;
@@ -292,9 +290,8 @@ img {
   cursor: pointer;
   border: none;
   transition: background 0.15s, transform 0.15s;
-  box-shadow: 0 2px 8px rgba(204,0,0,0.3);
 }
-.metro-add-btn:hover { background: #aa0000; transform: scale(1.08); }
+.metro-add-btn:hover { background: #1251a3; transform: scale(1.07); }
 .metro-add-btn:active { transform: scale(0.95); }
 
 /* ===== SEO Text Sections ===== */
