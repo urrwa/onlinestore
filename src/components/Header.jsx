@@ -130,14 +130,14 @@ export default function Header() {
         .logo-link { text-decoration: none; flex-shrink: 0; }
         .logo-wrap { display: flex; align-items: center; gap: 8px; }
         .logo-img {
-          width: 44px;
-          height: 44px;
+          width: 56px;
+          height: 56px;
           object-fit: contain;
           flex-shrink: 0;
           border-radius: 50%;
           background: #fff;
-          padding: 4px;
-          box-shadow: 0 0 0 2.5px #CC0000;
+          padding: 3px;
+          box-shadow: 0 0 0 3px #CC0000;
         }
         .logo-text-wrap {
           display: flex;
