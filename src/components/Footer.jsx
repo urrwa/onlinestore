@@ -29,7 +29,7 @@ export default function Footer() {
                 <span className="fb-sub">Super Mart</span>
               </div>
             </div>
-            <p className="footer-tagline">Madina Town, Faisalabad<br/>Quality aur trust ka naam</p>
+            <p className="footer-tagline">21-Z-SSR Block Z, Madina Town<br/>Faisalabad — Quality aur trust ka naam</p>
             <div className="footer-contact-info">
               <a href="tel:03227979588" className="footer-phone-link">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -89,7 +89,14 @@ export default function Footer() {
 
           {/* Payment & Timing */}
           <div className="footer-col">
-            <h4 className="footer-col-title">Payment Methods</h4>
+            <h4 className="footer-col-title">Store Timing</h4>
+            <div className="store-timing">
+              <div className="timing-row">
+                <span>Mon – Sun</span>
+                <span>7:30 AM – 12:30 AM</span>
+              </div>
+            </div>
+            <h4 className="footer-col-title" style={{marginTop: '20px'}}>Payment Methods</h4>
             <div className="payment-methods">
               <span className="pay-tag">Cash</span>
               <span className="pay-tag">JazzCash</span>
