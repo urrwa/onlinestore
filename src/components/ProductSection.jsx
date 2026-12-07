@@ -55,7 +55,11 @@ export function ProductCard({ product }) {
             <span className="metro-product-original">PKR {product.originalPrice.toLocaleString()}</span>
           )}
         </div>
-        {product.stock && <p className="metro-product-stock">≡ {product.stock}</p>}
+        {product.stock && (
+          <p className={`metro-product-stock${product.stock.toLowerCase().includes('out') ? ' out-of-stock' : ''}`}>
+            {product.stock.toLowerCase().includes('out') ? '✕ Out of Stock' : `✓ ${product.stock}`}
+          </p>
+        )}
         <div className="metro-product-actions">
           {qty > 0 ? (
             <>
