@@ -16,19 +16,16 @@ export default function Header() {
           {/* Logo */}
           <a href="/" className="logo-link">
             <div className="logo-wrap">
-              <svg className="logo-img" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-                {/* Speed lines */}
-                <line x1="6" y1="52" x2="22" y2="46" stroke="#1A1A1A" strokeWidth="5" strokeLinecap="round"/>
-                <line x1="2" y1="62" x2="20" y2="58" stroke="#1A1A1A" strokeWidth="4" strokeLinecap="round"/>
-                <line x1="6" y1="72" x2="22" y2="70" stroke="#1A1A1A" strokeWidth="3" strokeLinecap="round"/>
-                {/* Star */}
+              <svg className="logo-img" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                {/* Star centered-right */}
                 <polygon
-                  points="45,8 52,30 76,30 57,44 64,66 45,52 26,66 33,44 14,30 38,30"
+                  points="62,10 70,36 98,36 76,52 84,78 62,62 40,78 48,52 26,36 54,36"
                   fill="#CC0000"
-                  stroke="#CC0000"
-                  strokeWidth="1"
-                  strokeLinejoin="round"
                 />
+                {/* 3 speed lines bottom-left, tapering */}
+                <line x1="2" y1="48" x2="28" y2="42" stroke="#1A1A1A" strokeWidth="7" strokeLinecap="round"/>
+                <line x1="2" y1="62" x2="24" y2="58" stroke="#1A1A1A" strokeWidth="5" strokeLinecap="round"/>
+                <line x1="2" y1="74" x2="20" y2="72" stroke="#1A1A1A" strokeWidth="3" strokeLinecap="round"/>
               </svg>
               <div className="logo-text-wrap">
                 <span className="logo-name">IMRAN</span>
