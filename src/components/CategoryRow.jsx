@@ -1,69 +1,85 @@
-// Fluent Emoji Flat icons — Microsoft style flat illustrated (same as Walmart/Amazon)
-// Using Iconify API CDN — loads in browser, no server fetch needed
-// v2 — force rebuild
+// Twemoji flat illustrated icons — Twitter's open source emoji (same flat style as Walmart/Amazon/Flipkart)
+// Hosted on jsDelivr CDN (reliable, no CORS issues)
+// Unicode code points → Twemoji SVG URLs
 
 const categories = [
   {
     name: 'Dairy & Eggs',
     href: '#dairy',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/glass-of-milk.svg',
+    emoji: '🥛',           // glass of milk — U+1F95B
+    twemoji: '1f95b',
   },
   {
     name: 'Home Cleaning',
     href: '#cleaning',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/soap.svg',
+    emoji: '🧴',           // lotion bottle — U+1F9F4
+    twemoji: '1f9f4',
   },
   {
     name: 'Personal Care',
     href: '#personal-care',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/lotion-bottle.svg',
+    emoji: '🪥',           // toothbrush — U+1FAA5
+    twemoji: '1faa5',
   },
   {
     name: 'Frozen Items',
     href: '#frozen',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/snowflake.svg',
+    emoji: '❄️',           // snowflake — U+2744
+    twemoji: '2744',
   },
   {
     name: 'Skin Care',
     href: '#skin-care',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/woman-getting-massage.svg',
+    emoji: '💆',           // person getting massage — U+1F486
+    twemoji: '1f486',
   },
   {
     name: 'Grocery',
     href: '#grocery',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/shopping-basket.svg',
+    emoji: '🛒',           // shopping cart — U+1F6D2
+    twemoji: '1f6d2',
   },
   {
     name: 'Oral Care',
     href: '#oral-care',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/toothbrush.svg',
+    emoji: '🦷',           // tooth — U+1F9B7
+    twemoji: '1f9b7',
   },
   {
     name: 'Baby Care',
     href: '#baby-care',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/baby-bottle.svg',
+    emoji: '🍼',           // baby bottle — U+1F37C
+    twemoji: '1f37c',
   },
   {
     name: 'Snacks',
     href: '#snacks',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/popcorn.svg',
+    emoji: '🍿',           // popcorn — U+1F37F
+    twemoji: '1f37f',
   },
   {
     name: 'Beverages',
     href: '#beverages',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/beverage-box.svg',
+    emoji: '🧃',           // beverage box — U+1F9C3
+    twemoji: '1f9c3',
   },
   {
     name: 'Tea & Coffee',
     href: '#tea-coffee',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/teacup-without-handle.svg',
+    emoji: '☕',           // hot beverage — U+2615
+    twemoji: '2615',
   },
   {
     name: 'Health',
     href: '#health',
-    icon: 'https://api.iconify.design/fluent-emoji-flat/pill.svg',
+    emoji: '💊',           // pill — U+1F48A
+    twemoji: '1f48a',
   },
 ];
+
+// Twemoji SVG via jsDelivr — flat illustrated, no background needed
+const twemojiUrl = (code) =>
+  `https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/${code}.svg`;
 
 export default function CategoryRow() {
   return (
@@ -75,11 +91,15 @@ export default function CategoryRow() {
               <a key={cat.name} href={cat.href} className="cat-item">
                 <div className="cat-icon-wrap">
                   <img
-                    src={cat.icon}
+                    src={twemojiUrl(cat.twemoji)}
                     alt={cat.name}
                     className="cat-icon-img"
                     loading="lazy"
-                    onError={(e) => { e.target.style.opacity = '0.3'; }}
+                    onError={(e) => {
+                      // Fallback to native emoji if Twemoji fails
+                      e.target.style.display = 'none';
+                      e.target.parentNode.innerHTML = `<span class="cat-emoji-fallback">${cat.emoji}</span>`;
+                    }}
                   />
                 </div>
                 <span className="cat-name">{cat.name}</span>
@@ -92,7 +112,7 @@ export default function CategoryRow() {
       <style>{`
         .cat-section {
           background: #fff;
-          padding: 24px 0 18px;
+          padding: 20px 0 16px;
           border-bottom: 1px solid #f0f0f0;
         }
         .cat-inner {
@@ -104,7 +124,7 @@ export default function CategoryRow() {
           display: flex;
           gap: 4px;
           overflow-x: auto;
-          padding-bottom: 8px;
+          padding-bottom: 6px;
           scrollbar-width: none;
           -ms-overflow-style: none;
           justify-content: space-between;
@@ -121,12 +141,13 @@ export default function CategoryRow() {
           min-width: 76px;
           max-width: 110px;
           cursor: pointer;
-          padding: 6px 4px;
-          border-radius: 8px;
-          transition: background 0.18s;
+          padding: 8px 4px 6px;
+          border-radius: 10px;
+          transition: background 0.18s, transform 0.18s;
         }
         .cat-item:hover {
-          background: #fafafa;
+          background: #fff5f5;
+          transform: translateY(-2px);
         }
         .cat-icon-wrap {
           width: 72px;
@@ -134,15 +155,16 @@ export default function CategoryRow() {
           display: flex;
           align-items: center;
           justify-content: center;
-          transition: transform 0.2s;
         }
         .cat-icon-img {
-          width: 64px;
-          height: 64px;
+          width: 60px;
+          height: 60px;
           object-fit: contain;
+          filter: drop-shadow(0 2px 4px rgba(0,0,0,0.08));
         }
-        .cat-item:hover .cat-icon-wrap {
-          transform: scale(1.1);
+        .cat-emoji-fallback {
+          font-size: 48px;
+          line-height: 1;
         }
         .cat-name {
           font-size: 12px;
@@ -157,19 +179,19 @@ export default function CategoryRow() {
         }
         @media (max-width: 1100px) {
           .cat-icon-wrap { width: 62px; height: 62px; }
-          .cat-icon-img { width: 54px; height: 54px; }
+          .cat-icon-img { width: 52px; height: 52px; }
           .cat-item { min-width: 68px; max-width: 95px; }
         }
         @media (max-width: 800px) {
           .cat-icon-wrap { width: 54px; height: 54px; }
-          .cat-icon-img { width: 46px; height: 46px; }
+          .cat-icon-img { width: 44px; height: 44px; }
           .cat-scroll { justify-content: flex-start; gap: 2px; }
           .cat-item { min-width: 60px; max-width: 80px; }
           .cat-name { font-size: 11px; }
         }
         @media (max-width: 500px) {
           .cat-icon-wrap { width: 46px; height: 46px; }
-          .cat-icon-img { width: 40px; height: 40px; }
+          .cat-icon-img { width: 38px; height: 38px; }
           .cat-name { font-size: 10px; }
           .cat-item { min-width: 54px; max-width: 70px; }
         }
