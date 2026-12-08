@@ -1,24 +1,43 @@
 import { useMemo, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getCategoryBySlug, siteCategories } from '../data/siteCategories';
+import { realProducts } from '../data/realProducts';
 import ProductCard from '../components/ProductCard';
 
-// Rough placeholder products — to be replaced with real per-subcategory
-// product data later. Each product is tagged with one of the category's
-// real subcategories so the subcategory filter below has something to show.
-const placeholderProducts = (category) => {
+// Builds the product grid for a category: real sourced products (name,
+// price, photo) where we have them for a subcategory, falling back to the
+// placeholder generator only for subcategories with no real data yet.
+const placeholderItem = (category, sub, i) => {
+  const price = 150 + i * 65;
+  return {
+    id: `${category.slug}-${sub.slug}-ph-${i}`,
+    name: `${sub.name} Item ${i + 1}`,
+    price,
+    originalPrice: i % 3 === 0 ? price + 50 : null,
+    weight: 'Standard pack',
+    subcategorySlug: sub.slug,
+  };
+};
+
+const categoryProducts = (category) => {
   const subs = category.subcategories.length ? category.subcategories : [{ slug: 'general', name: category.name }];
-  return Array.from({ length: subs.length * 4 }, (_, i) => {
-    const sub = subs[i % subs.length];
-    const price = 150 + i * 65;
-    return {
-      id: `${category.slug}-${i + 1}`,
-      name: `${sub.name} Item ${Math.floor(i / subs.length) + 1}`,
-      price,
-      originalPrice: i % 3 === 0 ? price + 50 : null,
-      weight: 'Standard pack',
-      subcategorySlug: sub.slug,
-    };
+  const realForCategory = realProducts[category.slug] || {};
+
+  return subs.flatMap((sub) => {
+    const real = realForCategory[sub.slug];
+    if (real && real.length) {
+      return real.map((p, i) => ({
+        id: `${category.slug}-${sub.slug}-${i}`,
+        name: p.name,
+        price: p.price,
+        originalPrice: null,
+        weight: null,
+        image: p.image,
+        subcategorySlug: sub.slug,
+      }));
+    }
+    // No real data for this subcategory yet — fall back to 4 placeholders.
+    return Array.from({ length: 4 }, (_, i) => placeholderItem(category, sub, i));
   });
 };
 
@@ -46,7 +65,7 @@ export default function CategoryPage() {
   const [dealsOnly, setDealsOnly] = useState(false);
   const [maxPrice, setMaxPrice] = useState(null);
 
-  const allProducts = useMemo(() => (category ? placeholderProducts(category) : []), [category]);
+  const allProducts = useMemo(() => (category ? categoryProducts(category) : []), [category]);
   const priceCeiling = useMemo(
     () => (allProducts.length ? Math.max(...allProducts.map((p) => p.price)) : 1000),
     [allProducts]
