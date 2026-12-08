@@ -32,7 +32,7 @@ const categories = [
     image: '/icons/frozen-items.png', // custom frozen food illustration
   },
   {
-    name: 'Grocery',
+    name: 'Grocery & Food',
     href: '#grocery',
     emoji: '🛒',           // shopping cart — U+1F6D2
     twemoji: '1f6d2',
