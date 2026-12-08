@@ -29,6 +29,7 @@ const categories = [
     href: '#frozen',
     emoji: '❄️',           // snowflake — U+2744
     twemoji: '2744',
+    image: '/icons/frozen-items.png', // custom frozen food illustration
   },
   {
     name: 'Skin Care',
