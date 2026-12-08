@@ -32,12 +32,6 @@ const categories = [
     image: '/icons/frozen-items.png', // custom frozen food illustration
   },
   {
-    name: 'Skin Care',
-    href: '#skin-care',
-    emoji: '💆',           // person getting massage — U+1F486
-    twemoji: '1f486',
-  },
-  {
     name: 'Grocery',
     href: '#grocery',
     emoji: '🛒',           // shopping cart — U+1F6D2
