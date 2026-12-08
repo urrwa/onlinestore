@@ -72,6 +72,13 @@ const categories = [
     emoji: '☕',           // hot beverage — U+2615
     twemoji: '2615',
   },
+  {
+    name: 'Home & Kitchen',
+    href: '#home-kitchen',
+    emoji: '🍳',           // cooking — U+1F373
+    twemoji: '1f373',
+    image: '/icons/home-kitchen.png', // custom kitchen utensils illustration
+  },
 ];
 
 // Twemoji SVG via jsDelivr — flat illustrated, no background needed
