@@ -93,6 +93,13 @@ const categories = [
     twemoji: '1f43e',
     image: '/icons/pet-supplies.png', // custom pet food bag and bowl illustration
   },
+  {
+    name: 'Tech Essentials',
+    href: '#tech-essentials',
+    emoji: '🎧',           // headphone — U+1F3A7
+    twemoji: '1f3a7',
+    image: '/icons/tech-essentials.png', // custom headphones/camera/phone/controller illustration
+  },
 ];
 
 // Twemoji SVG via jsDelivr — flat illustrated, no background needed
