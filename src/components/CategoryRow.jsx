@@ -52,10 +52,11 @@ const categories = [
     twemoji: '1f37c',
   },
   {
-    name: 'Snacks',
+    name: 'Snacks & Confectionery',
     href: '#snacks',
     emoji: '🍿',           // popcorn — U+1F37F
     twemoji: '1f37f',
+    image: '/icons/snacks-confectionery.png', // custom popcorn bucket illustration
   },
   {
     name: 'Beverages',
