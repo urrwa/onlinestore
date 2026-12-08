@@ -20,7 +20,7 @@ export default function PulsesSection() {
     <BigSection
       title="Commodities"
       sideImage="https://v2.metro-online.pk/CMS/acc1f3f2-4490-4959-8080-13297f946dff.jpeg"
-      seeMoreLink="/category/cooking-essentials/commodities"
+      seeMoreLink="/category/grocery-food"
       products={products}
     />
   );

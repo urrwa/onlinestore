@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useCart } from '../CartContext';
 
 const products = [
@@ -64,9 +65,9 @@ export default function ExploreMoreSection() {
       <div className="explore-more-section">
         <div className="explore-more-header">
           <h2 className="explore-more-title">Explore More</h2>
-          <a href="/category/all" className="explore-more-see-all">
+          <Link to="/" className="explore-more-see-all">
             See All ›
-          </a>
+          </Link>
         </div>
         <div className="explore-more-grid">
           {products.map((p) => (

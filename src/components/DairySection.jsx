@@ -20,7 +20,7 @@ export default function DairySection() {
     <BigSection
       title="Dairy"
       sideImage="https://v2.metro-online.pk/CMS/f8f63bd7-398a-4922-be57-ec1d4d063d50.jpeg"
-      seeMoreLink="/category/dairy"
+      seeMoreLink="/category/dairy-eggs"
       products={products}
     />
   );

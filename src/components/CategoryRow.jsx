@@ -1,109 +1,8 @@
+import { Link } from 'react-router-dom';
+import { siteCategories } from '../data/siteCategories';
+
 // Twemoji flat illustrated icons — Twitter's open source emoji (same flat style as Walmart/Amazon/Flipkart)
-// Hosted on jsDelivr CDN (reliable, no CORS issues)
-// Unicode code points → Twemoji SVG URLs
-
-const categories = [
-  {
-    name: 'Dairy & Eggs',
-    href: '#dairy',
-    emoji: '🥛',           // glass of milk — U+1F95B
-    twemoji: '1f95b',
-    image: '/icons/dairy-eggs.png', // custom grocery-bag illustration
-  },
-  {
-    name: 'Household & Cleaning',
-    href: '#cleaning',
-    emoji: '🧴',           // lotion bottle — U+1F9F4
-    twemoji: '1f9f4',
-    image: '/icons/home-cleaning.png', // custom cleaning bucket illustration
-  },
-  {
-    name: 'Health and Beauty',
-    href: '#personal-care',
-    emoji: '🪥',           // toothbrush — U+1FAA5
-    twemoji: '1faa5',
-    image: '/icons/personal-care.png', // custom soap/lotion illustration
-  },
-  {
-    name: 'Frozen Items',
-    href: '#frozen',
-    emoji: '❄️',           // snowflake — U+2744
-    twemoji: '2744',
-    image: '/icons/frozen-items.png', // custom frozen food illustration
-  },
-  {
-    name: 'Grocery & Food',
-    href: '#grocery',
-    emoji: '🛒',           // shopping cart — U+1F6D2
-    twemoji: '1f6d2',
-    image: '/icons/grocery-food.png', // custom grocery-bag illustration
-  },
-  {
-    name: 'Bakery',
-    href: '#bakery',
-    emoji: '🍞',           // bread — U+1F35E
-    twemoji: '1f35e',
-    image: '/icons/bakery.png', // custom bread/croissant illustration
-  },
-  {
-    name: 'Baby Care',
-    href: '#baby-care',
-    emoji: '🍼',           // baby bottle — U+1F37C
-    twemoji: '1f37c',
-    image: '/icons/baby-care.png', // custom baby bottle and feeding spoon illustration
-  },
-  {
-    name: 'Snacks & Confectionery',
-    href: '#snacks',
-    emoji: '🍿',           // popcorn — U+1F37F
-    twemoji: '1f37f',
-    image: '/icons/snacks-confectionery.png', // custom popcorn bucket illustration
-  },
-  {
-    name: 'Beverages',
-    href: '#beverages',
-    emoji: '🧃',           // beverage box — U+1F9C3
-    twemoji: '1f9c3',
-    image: '/icons/beverages.png', // custom soda bottles illustration
-  },
-  {
-    name: 'Home & Kitchen',
-    href: '#home-kitchen',
-    emoji: '🍳',           // cooking — U+1F373
-    twemoji: '1f373',
-    image: '/icons/home-kitchen.png', // custom kitchen utensils illustration
-  },
-  {
-    name: 'Stationery & School Supplies',
-    href: '#stationery',
-    emoji: '✏️',           // pencil — U+270F
-    twemoji: '270f',
-    image: '/icons/stationery-school-supplies.png', // custom pens/notebook/ruler illustration
-  },
-  {
-    name: 'Pet Supplies',
-    href: '#pet-supplies',
-    emoji: '🐾',           // paw prints — U+1F43E
-    twemoji: '1f43e',
-    image: '/icons/pet-supplies.png', // custom pet food bag and bowl illustration
-  },
-  {
-    name: 'Tech Essentials',
-    href: '#tech-essentials',
-    emoji: '🎧',           // headphone — U+1F3A7
-    twemoji: '1f3a7',
-    image: '/icons/tech-essentials.png', // custom headphones/camera/phone/controller illustration
-  },
-  {
-    name: 'Accessories & Lifestyle',
-    href: '#accessories-lifestyle',
-    emoji: '👜',           // handbag — U+1F45C
-    twemoji: '1f45c',
-    image: '/icons/accessories-lifestyle.png', // custom shopping bag illustration
-  },
-];
-
-// Twemoji SVG via jsDelivr — flat illustrated, no background needed
+// Hosted on jsDelivr CDN (reliable, no CORS issues) — used as a fallback when no custom image is set
 const twemojiUrl = (code) =>
   `https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/${code}.svg`;
 
@@ -113,8 +12,8 @@ export default function CategoryRow() {
       <section className="cat-section">
         <div className="cat-inner">
           <div className="cat-scroll">
-            {categories.map((cat) => (
-              <a key={cat.name} href={cat.href} className="cat-item">
+            {siteCategories.map((cat) => (
+              <Link key={cat.slug} to={`/category/${cat.slug}`} className="cat-item">
                 <div className="cat-icon-wrap">
                   <img
                     src={cat.image || twemojiUrl(cat.twemoji)}
@@ -129,7 +28,7 @@ export default function CategoryRow() {
                   />
                 </div>
                 <span className="cat-name">{cat.name}</span>
-              </a>
+              </Link>
             ))}
           </div>
         </div>

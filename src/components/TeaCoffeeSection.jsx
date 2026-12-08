@@ -20,7 +20,7 @@ export default function TeaCoffeeSection() {
     <BigSection
       title="Tea and Coffee"
       sideImage="https://v2.metro-online.pk/CMS/f320b58d-1b1e-41b9-8d63-09525783a5f0.jpeg"
-      seeMoreLink="/category/grocery/tea-and-coffee"
+      seeMoreLink="/category/beverages"
       products={products}
     />
   );

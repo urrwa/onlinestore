@@ -20,7 +20,7 @@ export default function HealthBeautySection() {
     <BigSection
       title="Health and Beauty"
       sideImage="https://v2.metro-online.pk/CMS/a85c483c-30d4-400a-b4ac-3bf227a59a13.jpeg"
-      seeMoreLink="/category/health-and-beauty"
+      seeMoreLink="/category/health-beauty"
       products={products}
     />
   );

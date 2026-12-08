@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useCart } from '../CartContext';
 
 // Fresh Food — from Metro API (store=10)
@@ -11,7 +12,7 @@ const products = [
 ];
 const sideImage = 'https://v2.metro-online.pk/CMS/a6be8b0b-125d-4493-a332-4959bfc101a9.webp';
 const sectionTitle = 'Fresh Food';
-const seeMoreLink = '/category/fresh-food';
+const seeMoreLink = '/category/grocery-food';
 
 export default function ProductSection() {
   return <BigSection title={sectionTitle} sideImage={sideImage} seeMoreLink={seeMoreLink} products={products} />;
@@ -21,16 +22,16 @@ export function BigSection({ title, sideImage, seeMoreLink, products }) {
   return (
     <div className="big-section">
       <div className="big-section-grid">
-        <a href={`#${seeMoreLink}`} className="big-section-banner">
+        <Link to={seeMoreLink} className="big-section-banner">
           <img src={sideImage} alt={title} className="big-section-banner-img" loading="lazy" />
-        </a>
+        </Link>
         {products.map((p) => (
           <ProductCard key={p.id} product={p} />
         ))}
       </div>
-      <a href={`#${seeMoreLink}`} className="big-section-see-more">
+      <Link to={seeMoreLink} className="big-section-see-more">
         See More {title} ›
-      </a>
+      </Link>
     </div>
   );
 }

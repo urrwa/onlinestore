@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useCart } from '../CartContext';
 import CartSidebar from './CartSidebar';
 
@@ -14,7 +15,7 @@ export default function Header() {
         <div className="header-inner">
 
           {/* Logo */}
-          <a href="/" className="logo-link">
+          <Link to="/" className="logo-link">
             <div className="logo-wrap">
               <svg className="logo-img" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                 {/* Star centered-right */}
@@ -32,7 +33,7 @@ export default function Header() {
                 <span className="logo-sub">Super Mart</span>
               </div>
             </div>
-          </a>
+          </Link>
 
           {/* Search — takes up all middle space */}
           <form className="search-form" onSubmit={e => e.preventDefault()}>
@@ -89,10 +90,10 @@ export default function Header() {
         {/* Mobile Menu */}
         {menuOpen && (
           <div className="mobile-menu">
-            <a href="#beverages">Beverages</a>
-            <a href="#dairy">Dairy & Eggs</a>
-            <a href="#snacks">Snacks</a>
-            <a href="#frozen">Frozen Items</a>
+            <Link to="/category/beverages">Beverages</Link>
+            <Link to="/category/dairy-eggs">Dairy & Eggs</Link>
+            <Link to="/category/snacks-confectionery">Snacks & Confectionery</Link>
+            <Link to="/category/frozen-items">Frozen Items</Link>
             <a href="#contact">Contact Us</a>
           </div>
         )}

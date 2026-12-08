@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export default function Footer() {
   return (
     <>
@@ -65,10 +67,10 @@ export default function Footer() {
           <div className="footer-col">
             <h4 className="footer-col-title">Quick Links</h4>
             <ul className="footer-list">
-              <li><a href="#beverages">Beverages</a></li>
-              <li><a href="#dairy">Dairy &amp; Eggs</a></li>
-              <li><a href="#snacks">Snacks</a></li>
-              <li><a href="#frozen">Frozen Food</a></li>
+              <li><Link to="/category/beverages">Beverages</Link></li>
+              <li><Link to="/category/dairy-eggs">Dairy &amp; Eggs</Link></li>
+              <li><Link to="/category/snacks-confectionery">Snacks</Link></li>
+              <li><Link to="/category/frozen-items">Frozen Food</Link></li>
             </ul>
           </div>
 
