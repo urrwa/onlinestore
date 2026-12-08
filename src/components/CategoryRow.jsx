@@ -71,12 +71,6 @@ const categories = [
     emoji: '☕',           // hot beverage — U+2615
     twemoji: '2615',
   },
-  {
-    name: 'Health',
-    href: '#health',
-    emoji: '💊',           // pill — U+1F48A
-    twemoji: '1f48a',
-  },
 ];
 
 // Twemoji SVG via jsDelivr — flat illustrated, no background needed
