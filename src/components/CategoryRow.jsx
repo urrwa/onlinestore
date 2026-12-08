@@ -18,7 +18,7 @@ const categories = [
     image: '/icons/home-cleaning.png', // custom cleaning bucket illustration
   },
   {
-    name: 'Personal Care',
+    name: 'Health and Beauty',
     href: '#personal-care',
     emoji: '🪥',           // toothbrush — U+1FAA5
     twemoji: '1faa5',
