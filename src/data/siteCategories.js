@@ -294,13 +294,6 @@ export const siteCategories = [
     emoji: '🐾',
     twemoji: '1f43e',
     image: '/icons/pet-supplies.png',
-    heroImages: {
-      left: 'https://prodimages.metro-online.pk/products_images_new/12633372-0-M.jpg',
-      right: [
-        'https://prodimages.metro-online.pk/products_images_new/12641608-0-M.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/12641607-0-M.jpg',
-      ],
-    },
     subcategories: [
       { slug: 'cat-food', name: 'Cat Food' },
       { slug: 'dog-food', name: 'Dog Food' },
@@ -338,13 +331,6 @@ export const siteCategories = [
     emoji: '👜',
     twemoji: '1f45c',
     image: '/icons/accessories-lifestyle.png',
-    heroImages: {
-      left: 'https://prodimages.metro-online.pk/products_images_new/12641184-0-M.jpg',
-      right: [
-        'https://prodimages.metro-online.pk/products_images_new/12639031-0-M.jpg',
-        'https://prodimages.metro-online.pk/Products/315583.jpg',
-      ],
-    },
     subcategories: [
       { slug: 'socks-hosiery', name: 'Socks & Hosiery' },
       { slug: 'fashion-accessories', name: 'Fashion Accessories' },
