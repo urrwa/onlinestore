@@ -100,6 +100,13 @@ const categories = [
     twemoji: '1f3a7',
     image: '/icons/tech-essentials.png', // custom headphones/camera/phone/controller illustration
   },
+  {
+    name: 'Accessories & Lifestyle',
+    href: '#accessories-lifestyle',
+    emoji: '👜',           // handbag — U+1F45C
+    twemoji: '1f45c',
+    image: '/icons/accessories-lifestyle.png', // custom shopping bag illustration
+  },
 ];
 
 // Twemoji SVG via jsDelivr — flat illustrated, no background needed
