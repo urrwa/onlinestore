@@ -12,7 +12,7 @@ const products = [
 ];
 const sideImage = 'https://v2.metro-online.pk/CMS/a6be8b0b-125d-4493-a332-4959bfc101a9.webp';
 const sectionTitle = 'Fresh Food';
-const seeMoreLink = '/category/grocery-food';
+const seeMoreLink = '/category/food-grocery';
 
 export default function ProductSection() {
   return <BigSection title={sectionTitle} sideImage={sideImage} seeMoreLink={seeMoreLink} products={products} />;

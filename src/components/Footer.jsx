@@ -70,7 +70,7 @@ export default function Footer() {
               <li><Link to="/category/beverages">Beverages</Link></li>
               <li><Link to="/category/dairy-eggs">Dairy &amp; Eggs</Link></li>
               <li><Link to="/category/snacks-confectionery">Snacks</Link></li>
-              <li><Link to="/category/frozen-items">Frozen Food</Link></li>
+              <li><Link to="/category/frozen-foods">Frozen Food</Link></li>
             </ul>
           </div>
 

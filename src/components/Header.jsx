@@ -93,7 +93,7 @@ export default function Header() {
             <Link to="/category/beverages">Beverages</Link>
             <Link to="/category/dairy-eggs">Dairy & Eggs</Link>
             <Link to="/category/snacks-confectionery">Snacks & Confectionery</Link>
-            <Link to="/category/frozen-items">Frozen Items</Link>
+            <Link to="/category/frozen-foods">Frozen Items</Link>
             <a href="#contact">Contact Us</a>
           </div>
         )}

@@ -1,22 +1,30 @@
+import { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getCategoryBySlug, siteCategories } from '../data/siteCategories';
 import ProductCard from '../components/ProductCard';
 
-// Rough placeholder products — to be replaced with real per-category product
-// data later. Each category page currently shows a generic set so every
-// category has a working page while real catalogs are defined.
-const placeholderProducts = (slug, name) =>
-  Array.from({ length: 8 }, (_, i) => ({
-    id: `${slug}-${i + 1}`,
-    name: `${name} Item ${i + 1}`,
-    price: 150 + i * 75,
-    originalPrice: i % 3 === 0 ? 150 + i * 75 + 50 : null,
-    weight: 'Standard pack',
-  }));
+// Rough placeholder products — to be replaced with real per-subcategory
+// product data later. Each product is tagged with one of the category's
+// real subcategories so the subcategory filter below has something to show.
+const placeholderProducts = (category) => {
+  const subs = category.subcategories.length ? category.subcategories : [{ slug: 'general', name: category.name }];
+  return Array.from({ length: subs.length * 4 }, (_, i) => {
+    const sub = subs[i % subs.length];
+    return {
+      id: `${category.slug}-${i + 1}`,
+      name: `${sub.name} Item ${Math.floor(i / subs.length) + 1}`,
+      price: 150 + i * 65,
+      originalPrice: i % 3 === 0 ? 150 + i * 65 + 50 : null,
+      weight: 'Standard pack',
+      subcategorySlug: sub.slug,
+    };
+  });
+};
 
 export default function CategoryPage() {
   const { slug } = useParams();
   const category = getCategoryBySlug(slug);
+  const [activeSub, setActiveSub] = useState('all');
 
   if (!category) {
     return (
@@ -41,7 +49,10 @@ export default function CategoryPage() {
     );
   }
 
-  const products = placeholderProducts(category.slug, category.name);
+  const allProducts = placeholderProducts(category);
+  const products = activeSub === 'all'
+    ? allProducts
+    : allProducts.filter((p) => p.subcategorySlug === activeSub);
 
   return (
     <div className="catpage">
@@ -56,6 +67,26 @@ export default function CategoryPage() {
           <img src={category.image} alt={category.name} className="catpage-icon" />
           <h1 className="catpage-title">{category.name}</h1>
         </div>
+
+        {category.subcategories.length > 0 && (
+          <div className="catpage-subnav">
+            <button
+              className={`catpage-subnav-chip${activeSub === 'all' ? ' catpage-subnav-chip--active' : ''}`}
+              onClick={() => setActiveSub('all')}
+            >
+              All {category.name}
+            </button>
+            {category.subcategories.map((sub) => (
+              <button
+                key={sub.slug}
+                className={`catpage-subnav-chip${activeSub === sub.slug ? ' catpage-subnav-chip--active' : ''}`}
+                onClick={() => setActiveSub(sub.slug)}
+              >
+                {sub.name}
+              </button>
+            ))}
+          </div>
+        )}
 
         <div className="catpage-grid">
           {products.map((p) => (
@@ -100,7 +131,7 @@ export default function CategoryPage() {
           display: flex;
           align-items: center;
           gap: 16px;
-          margin-bottom: 28px;
+          margin-bottom: 18px;
         }
         .catpage-icon {
           width: 56px;
@@ -112,6 +143,34 @@ export default function CategoryPage() {
           font-weight: 800;
           color: #1A1A1A;
           margin: 0;
+        }
+        .catpage-subnav {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          margin-bottom: 24px;
+          padding-bottom: 20px;
+          border-bottom: 1px solid #eee;
+        }
+        .catpage-subnav-chip {
+          font-size: 12px;
+          font-weight: 600;
+          color: #1A1A1A;
+          background: #f5f5f5;
+          border: 1px solid #eee;
+          padding: 7px 14px;
+          border-radius: 20px;
+          cursor: pointer;
+          transition: background 0.15s, color 0.15s, border-color 0.15s;
+        }
+        .catpage-subnav-chip:hover {
+          border-color: #CC0000;
+          color: #CC0000;
+        }
+        .catpage-subnav-chip--active {
+          background: #CC0000;
+          border-color: #CC0000;
+          color: #fff;
         }
         .catpage-grid {
           display: grid;
