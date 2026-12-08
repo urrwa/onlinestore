@@ -8,6 +8,7 @@ const categories = [
     href: '#dairy',
     emoji: '🥛',           // glass of milk — U+1F95B
     twemoji: '1f95b',
+    image: '/icons/dairy-eggs.png', // custom grocery-bag illustration
   },
   {
     name: 'Home Cleaning',
@@ -91,12 +92,12 @@ export default function CategoryRow() {
               <a key={cat.name} href={cat.href} className="cat-item">
                 <div className="cat-icon-wrap">
                   <img
-                    src={twemojiUrl(cat.twemoji)}
+                    src={cat.image || twemojiUrl(cat.twemoji)}
                     alt={cat.name}
                     className="cat-icon-img"
                     loading="lazy"
                     onError={(e) => {
-                      // Fallback to native emoji if Twemoji fails
+                      // Fallback to native emoji if the image/Twemoji fails
                       e.target.style.display = 'none';
                       e.target.parentNode.innerHTML = `<span class="cat-emoji-fallback">${cat.emoji}</span>`;
                     }}
