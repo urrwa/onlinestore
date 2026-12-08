@@ -91,46 +91,51 @@ export default function CategoryPage() {
           <span>{category.name}</span>
         </nav>
 
-        <div className="catpage-header">
-          <div className="catpage-header-left">
-            <img src={category.image} alt={category.name} className="catpage-icon" />
-            <div>
-              <h1 className="catpage-title">{category.name}</h1>
-              <p className="catpage-count">{products.length} products</p>
-            </div>
+        <div className="catpage-hero">
+          <div className="catpage-hero-text">
+            <span className="catpage-hero-kicker">
+              {category.subcategories.slice(0, 3).map((s) => s.name).join(', ')}{category.subcategories.length > 3 ? ' & more' : ''}
+            </span>
+            <h1 className="catpage-title">{category.name}</h1>
+            <p className="catpage-count">{products.length} products available</p>
           </div>
-
-          <label className="catpage-sort">
-            Sort by
-            <select value={sort} onChange={(e) => setSort(e.target.value)}>
-              {Object.entries(SORTS).map(([key, { label }]) => (
-                <option key={key} value={key}>{label}</option>
-              ))}
-            </select>
-          </label>
+          <img src={category.image} alt={category.name} className="catpage-hero-icon" />
         </div>
 
         {category.subcategories.length > 0 && (
-          <div className="catpage-subnav">
-            <button
-              className={`catpage-sub-tile${activeSub === 'all' ? ' catpage-sub-tile--active' : ''}`}
-              onClick={() => setActiveSub('all')}
-            >
-              <span className="catpage-sub-circle catpage-sub-circle--all">
-                <img src={category.image} alt="" />
-              </span>
-              <span className="catpage-sub-label">All</span>
-            </button>
-            {category.subcategories.map((sub) => (
+          <div className="catpage-shopby">
+            <div className="catpage-shopby-head">
+              <h2>Shop by category</h2>
+              <label className="catpage-sort">
+                Sort by
+                <select value={sort} onChange={(e) => setSort(e.target.value)}>
+                  {Object.entries(SORTS).map(([key, { label }]) => (
+                    <option key={key} value={key}>{label}</option>
+                  ))}
+                </select>
+              </label>
+            </div>
+            <div className="catpage-subnav">
               <button
-                key={sub.slug}
-                className={`catpage-sub-tile${activeSub === sub.slug ? ' catpage-sub-tile--active' : ''}`}
-                onClick={() => setActiveSub(sub.slug)}
+                className={`catpage-sub-tile${activeSub === 'all' ? ' catpage-sub-tile--active' : ''}`}
+                onClick={() => setActiveSub('all')}
               >
-                <span className="catpage-sub-circle">{initials(sub.name)}</span>
-                <span className="catpage-sub-label">{sub.name}</span>
+                <span className="catpage-sub-square catpage-sub-square--all">
+                  <img src={category.image} alt="" />
+                </span>
+                <span className="catpage-sub-label">All</span>
               </button>
-            ))}
+              {category.subcategories.map((sub) => (
+                <button
+                  key={sub.slug}
+                  className={`catpage-sub-tile${activeSub === sub.slug ? ' catpage-sub-tile--active' : ''}`}
+                  onClick={() => setActiveSub(sub.slug)}
+                >
+                  <span className="catpage-sub-square">{initials(sub.name)}</span>
+                  <span className="catpage-sub-label">{sub.name}</span>
+                </button>
+              ))}
+            </div>
           </div>
         )}
 
@@ -217,23 +222,34 @@ export default function CategoryPage() {
         }
         .catpage-breadcrumb a:hover { color: #CC0000; }
 
-        .catpage-header {
-          display: flex;
-          align-items: flex-end;
-          justify-content: space-between;
-          gap: 16px;
-          margin-bottom: 22px;
-          flex-wrap: wrap;
-        }
-        .catpage-header-left {
+        .catpage-hero {
           display: flex;
           align-items: center;
-          gap: 16px;
+          justify-content: space-between;
+          gap: 24px;
+          background: linear-gradient(135deg, #FFF5F5 0%, #FFEAEA 100%);
+          border-radius: 18px;
+          padding: 28px 32px;
+          margin-bottom: 28px;
         }
-        .catpage-icon {
-          width: 56px;
-          height: 56px;
+        .catpage-hero-text {
+          display: flex;
+          flex-direction: column;
+          gap: 4px;
+        }
+        .catpage-hero-kicker {
+          font-size: 12px;
+          font-weight: 700;
+          color: #CC0000;
+          text-transform: uppercase;
+          letter-spacing: 0.4px;
+        }
+        .catpage-hero-icon {
+          width: 84px;
+          height: 84px;
           object-fit: contain;
+          flex-shrink: 0;
+          filter: drop-shadow(0 6px 14px rgba(204,0,0,0.18));
         }
         .catpage-title {
           font-size: 28px;
@@ -265,9 +281,26 @@ export default function CategoryPage() {
           cursor: pointer;
         }
 
+        .catpage-shopby {
+          margin-bottom: 8px;
+        }
+        .catpage-shopby-head {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 16px;
+          margin-bottom: 16px;
+          flex-wrap: wrap;
+        }
+        .catpage-shopby-head h2 {
+          font-size: 18px;
+          font-weight: 800;
+          color: #1A1A1A;
+          margin: 0;
+        }
         .catpage-subnav {
           display: flex;
-          gap: 18px;
+          gap: 14px;
           overflow-x: auto;
           padding-bottom: 20px;
           margin-bottom: 24px;
@@ -284,42 +317,44 @@ export default function CategoryPage() {
           border: none;
           cursor: pointer;
           flex-shrink: 0;
-          width: 78px;
+          width: 92px;
           padding: 0;
         }
-        .catpage-sub-circle {
-          width: 60px;
-          height: 60px;
-          border-radius: 50%;
-          background: #f5f5f5;
+        .catpage-sub-square {
+          width: 92px;
+          height: 92px;
+          border-radius: 14px;
+          background: #f7f7f7;
           border: 2px solid transparent;
           display: flex;
           align-items: center;
           justify-content: center;
-          font-size: 13px;
+          font-size: 14px;
           font-weight: 800;
-          color: #777;
-          transition: border-color 0.15s, color 0.15s, background 0.15s;
+          color: #888;
+          transition: border-color 0.15s, color 0.15s, background 0.15s, box-shadow 0.15s;
         }
-        .catpage-sub-circle--all {
+        .catpage-sub-square--all {
           background: #fff;
+          border: 2px solid #f0f0f0;
         }
-        .catpage-sub-circle img {
-          width: 32px;
-          height: 32px;
+        .catpage-sub-square img {
+          width: 40px;
+          height: 40px;
           object-fit: contain;
         }
         .catpage-sub-label {
-          font-size: 11px;
+          font-size: 11.5px;
           font-weight: 600;
           color: #555;
           text-align: center;
           line-height: 1.25;
         }
-        .catpage-sub-tile:hover .catpage-sub-circle {
+        .catpage-sub-tile:hover .catpage-sub-square {
           border-color: #CC0000;
+          box-shadow: 0 4px 12px rgba(204,0,0,0.12);
         }
-        .catpage-sub-tile--active .catpage-sub-circle {
+        .catpage-sub-tile--active .catpage-sub-square {
           border-color: #CC0000;
           background: #fff5f5;
           color: #CC0000;
@@ -451,6 +486,8 @@ export default function CategoryPage() {
         @media (max-width: 560px) {
           .catpage-grid { grid-template-columns: 1fr; }
           .catpage-title { font-size: 22px; }
+          .catpage-hero { padding: 20px; }
+          .catpage-hero-icon { width: 56px; height: 56px; }
         }
       `}</style>
     </div>
