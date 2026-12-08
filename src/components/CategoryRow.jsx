@@ -15,12 +15,14 @@ const categories = [
     href: '#cleaning',
     emoji: '🧴',           // lotion bottle — U+1F9F4
     twemoji: '1f9f4',
+    image: '/icons/home-cleaning.png', // custom cleaning bucket illustration
   },
   {
     name: 'Personal Care',
     href: '#personal-care',
     emoji: '🪥',           // toothbrush — U+1FAA5
     twemoji: '1faa5',
+    image: '/icons/personal-care.png', // custom soap/lotion illustration
   },
   {
     name: 'Frozen Items',
