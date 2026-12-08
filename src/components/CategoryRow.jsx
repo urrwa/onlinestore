@@ -36,6 +36,7 @@ const categories = [
     href: '#grocery',
     emoji: '🛒',           // shopping cart — U+1F6D2
     twemoji: '1f6d2',
+    image: '/icons/grocery-food.png', // custom grocery-bag illustration
   },
   {
     name: 'Oral Care',
