@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getCategoryBySlug, siteCategories } from '../data/siteCategories';
 import ProductCard from '../components/ProductCard';
@@ -10,21 +10,48 @@ const placeholderProducts = (category) => {
   const subs = category.subcategories.length ? category.subcategories : [{ slug: 'general', name: category.name }];
   return Array.from({ length: subs.length * 4 }, (_, i) => {
     const sub = subs[i % subs.length];
+    const price = 150 + i * 65;
     return {
       id: `${category.slug}-${i + 1}`,
       name: `${sub.name} Item ${Math.floor(i / subs.length) + 1}`,
-      price: 150 + i * 65,
-      originalPrice: i % 3 === 0 ? 150 + i * 65 + 50 : null,
+      price,
+      originalPrice: i % 3 === 0 ? price + 50 : null,
       weight: 'Standard pack',
       subcategorySlug: sub.slug,
     };
   });
 };
 
+const initials = (name) =>
+  name
+    .split(' ')
+    .filter((w) => !['&', 'and'].includes(w.toLowerCase()))
+    .slice(0, 2)
+    .map((w) => w[0])
+    .join('')
+    .toUpperCase();
+
+const SORTS = {
+  relevance: { label: 'Relevance', fn: () => 0 },
+  'price-asc': { label: 'Price: Low to High', fn: (a, b) => a.price - b.price },
+  'price-desc': { label: 'Price: High to Low', fn: (a, b) => b.price - a.price },
+  name: { label: 'Name: A to Z', fn: (a, b) => a.name.localeCompare(b.name) },
+};
+
 export default function CategoryPage() {
   const { slug } = useParams();
   const category = getCategoryBySlug(slug);
   const [activeSub, setActiveSub] = useState('all');
+  const [sort, setSort] = useState('relevance');
+  const [dealsOnly, setDealsOnly] = useState(false);
+  const [maxPrice, setMaxPrice] = useState(null);
+
+  const allProducts = useMemo(() => (category ? placeholderProducts(category) : []), [category]);
+  const priceCeiling = useMemo(
+    () => (allProducts.length ? Math.max(...allProducts.map((p) => p.price)) : 1000),
+    [allProducts]
+  );
+  const effectiveMax = maxPrice ?? priceCeiling;
 
   if (!category) {
     return (
@@ -49,10 +76,11 @@ export default function CategoryPage() {
     );
   }
 
-  const allProducts = placeholderProducts(category);
-  const products = activeSub === 'all'
-    ? allProducts
-    : allProducts.filter((p) => p.subcategorySlug === activeSub);
+  const products = allProducts
+    .filter((p) => activeSub === 'all' || p.subcategorySlug === activeSub)
+    .filter((p) => !dealsOnly || p.originalPrice)
+    .filter((p) => p.price <= effectiveMax)
+    .sort(SORTS[sort].fn);
 
   return (
     <div className="catpage">
@@ -64,34 +92,95 @@ export default function CategoryPage() {
         </nav>
 
         <div className="catpage-header">
-          <img src={category.image} alt={category.name} className="catpage-icon" />
-          <h1 className="catpage-title">{category.name}</h1>
+          <div className="catpage-header-left">
+            <img src={category.image} alt={category.name} className="catpage-icon" />
+            <div>
+              <h1 className="catpage-title">{category.name}</h1>
+              <p className="catpage-count">{products.length} products</p>
+            </div>
+          </div>
+
+          <label className="catpage-sort">
+            Sort by
+            <select value={sort} onChange={(e) => setSort(e.target.value)}>
+              {Object.entries(SORTS).map(([key, { label }]) => (
+                <option key={key} value={key}>{label}</option>
+              ))}
+            </select>
+          </label>
         </div>
 
         {category.subcategories.length > 0 && (
           <div className="catpage-subnav">
             <button
-              className={`catpage-subnav-chip${activeSub === 'all' ? ' catpage-subnav-chip--active' : ''}`}
+              className={`catpage-sub-tile${activeSub === 'all' ? ' catpage-sub-tile--active' : ''}`}
               onClick={() => setActiveSub('all')}
             >
-              All {category.name}
+              <span className="catpage-sub-circle catpage-sub-circle--all">
+                <img src={category.image} alt="" />
+              </span>
+              <span className="catpage-sub-label">All</span>
             </button>
             {category.subcategories.map((sub) => (
               <button
                 key={sub.slug}
-                className={`catpage-subnav-chip${activeSub === sub.slug ? ' catpage-subnav-chip--active' : ''}`}
+                className={`catpage-sub-tile${activeSub === sub.slug ? ' catpage-sub-tile--active' : ''}`}
                 onClick={() => setActiveSub(sub.slug)}
               >
-                {sub.name}
+                <span className="catpage-sub-circle">{initials(sub.name)}</span>
+                <span className="catpage-sub-label">{sub.name}</span>
               </button>
             ))}
           </div>
         )}
 
-        <div className="catpage-grid">
-          {products.map((p) => (
-            <ProductCard key={p.id} product={p} />
-          ))}
+        <div className="catpage-layout">
+          <aside className="catpage-filters">
+            <h2>Filters</h2>
+
+            <div className="catpage-filter-group">
+              <span className="catpage-filter-label">Deals</span>
+              <label className="catpage-checkbox">
+                <input
+                  type="checkbox"
+                  checked={dealsOnly}
+                  onChange={(e) => setDealsOnly(e.target.checked)}
+                />
+                On sale
+              </label>
+            </div>
+
+            <div className="catpage-filter-group">
+              <span className="catpage-filter-label">
+                Price <strong>PKR {0} – {effectiveMax.toLocaleString()}</strong>
+              </span>
+              <input
+                type="range"
+                min={0}
+                max={priceCeiling}
+                step={25}
+                value={effectiveMax}
+                onChange={(e) => setMaxPrice(Number(e.target.value))}
+                className="catpage-price-slider"
+              />
+            </div>
+
+            <div className="catpage-filter-group">
+              <span className="catpage-filter-label">Availability</span>
+              <label className="catpage-checkbox">
+                <input type="checkbox" checked readOnly />
+                In Stock
+              </label>
+            </div>
+          </aside>
+
+          <div className="catpage-grid">
+            {products.length ? (
+              products.map((p) => <ProductCard key={p.id} product={p} />)
+            ) : (
+              <p className="catpage-empty">No products match these filters.</p>
+            )}
+          </div>
         </div>
 
         <div className="catpage-other">
@@ -127,11 +216,19 @@ export default function CategoryPage() {
           text-decoration: none;
         }
         .catpage-breadcrumb a:hover { color: #CC0000; }
+
         .catpage-header {
+          display: flex;
+          align-items: flex-end;
+          justify-content: space-between;
+          gap: 16px;
+          margin-bottom: 22px;
+          flex-wrap: wrap;
+        }
+        .catpage-header-left {
           display: flex;
           align-items: center;
           gap: 16px;
-          margin-bottom: 18px;
         }
         .catpage-icon {
           width: 56px;
@@ -144,40 +241,167 @@ export default function CategoryPage() {
           color: #1A1A1A;
           margin: 0;
         }
+        .catpage-count {
+          font-size: 13px;
+          color: #888;
+          margin: 2px 0 0;
+        }
+        .catpage-sort {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 13px;
+          font-weight: 600;
+          color: #555;
+        }
+        .catpage-sort select {
+          font-size: 13px;
+          font-weight: 700;
+          color: #1A1A1A;
+          padding: 8px 10px;
+          border-radius: 8px;
+          border: 1px solid #ddd;
+          background: #fff;
+          cursor: pointer;
+        }
+
         .catpage-subnav {
           display: flex;
-          flex-wrap: wrap;
-          gap: 8px;
-          margin-bottom: 24px;
+          gap: 18px;
+          overflow-x: auto;
           padding-bottom: 20px;
+          margin-bottom: 24px;
           border-bottom: 1px solid #eee;
+          scrollbar-width: none;
         }
-        .catpage-subnav-chip {
-          font-size: 12px;
-          font-weight: 600;
-          color: #1A1A1A;
-          background: #f5f5f5;
-          border: 1px solid #eee;
-          padding: 7px 14px;
-          border-radius: 20px;
+        .catpage-subnav::-webkit-scrollbar { display: none; }
+        .catpage-sub-tile {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 8px;
+          background: none;
+          border: none;
           cursor: pointer;
-          transition: background 0.15s, color 0.15s, border-color 0.15s;
+          flex-shrink: 0;
+          width: 78px;
+          padding: 0;
         }
-        .catpage-subnav-chip:hover {
+        .catpage-sub-circle {
+          width: 60px;
+          height: 60px;
+          border-radius: 50%;
+          background: #f5f5f5;
+          border: 2px solid transparent;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 13px;
+          font-weight: 800;
+          color: #777;
+          transition: border-color 0.15s, color 0.15s, background 0.15s;
+        }
+        .catpage-sub-circle--all {
+          background: #fff;
+        }
+        .catpage-sub-circle img {
+          width: 32px;
+          height: 32px;
+          object-fit: contain;
+        }
+        .catpage-sub-label {
+          font-size: 11px;
+          font-weight: 600;
+          color: #555;
+          text-align: center;
+          line-height: 1.25;
+        }
+        .catpage-sub-tile:hover .catpage-sub-circle {
           border-color: #CC0000;
+        }
+        .catpage-sub-tile--active .catpage-sub-circle {
+          border-color: #CC0000;
+          background: #fff5f5;
           color: #CC0000;
         }
-        .catpage-subnav-chip--active {
-          background: #CC0000;
-          border-color: #CC0000;
-          color: #fff;
+        .catpage-sub-tile--active .catpage-sub-label {
+          color: #CC0000;
         }
-        .catpage-grid {
+
+        .catpage-layout {
           display: grid;
-          grid-template-columns: repeat(4, 1fr);
-          gap: 16px;
+          grid-template-columns: 220px 1fr;
+          gap: 28px;
           margin-bottom: 40px;
         }
+        .catpage-filters {
+          border: 1px solid #eee;
+          border-radius: 12px;
+          padding: 18px;
+          align-self: start;
+          position: sticky;
+          top: 16px;
+        }
+        .catpage-filters h2 {
+          font-size: 15px;
+          font-weight: 800;
+          margin: 0 0 16px;
+        }
+        .catpage-filter-group {
+          display: flex;
+          flex-direction: column;
+          gap: 8px;
+          padding-bottom: 16px;
+          margin-bottom: 16px;
+          border-bottom: 1px solid #f2f2f2;
+        }
+        .catpage-filter-group:last-child {
+          border-bottom: none;
+          margin-bottom: 0;
+          padding-bottom: 0;
+        }
+        .catpage-filter-label {
+          font-size: 12px;
+          font-weight: 700;
+          color: #1A1A1A;
+          text-transform: uppercase;
+          letter-spacing: 0.3px;
+        }
+        .catpage-filter-label strong {
+          text-transform: none;
+          letter-spacing: 0;
+          color: #CC0000;
+          display: block;
+          margin-top: 2px;
+          font-size: 13px;
+        }
+        .catpage-checkbox {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 13px;
+          color: #444;
+          cursor: pointer;
+        }
+        .catpage-price-slider {
+          width: 100%;
+          accent-color: #CC0000;
+        }
+
+        .catpage-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 16px;
+          align-content: start;
+        }
+        .catpage-empty {
+          grid-column: 1 / -1;
+          color: #888;
+          font-size: 14px;
+          padding: 40px 0;
+          text-align: center;
+        }
+
         .catpage-other {
           border-top: 1px solid #eee;
           padding-top: 24px;
@@ -206,15 +430,27 @@ export default function CategoryPage() {
           background: #CC0000;
           color: #fff;
         }
-        @media (max-width: 1000px) {
-          .catpage-grid { grid-template-columns: repeat(3, 1fr); }
-        }
-        @media (max-width: 700px) {
+
+        @media (max-width: 900px) {
+          .catpage-layout { grid-template-columns: 1fr; }
+          .catpage-filters {
+            position: static;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+          }
+          .catpage-filter-group {
+            flex: 1;
+            min-width: 160px;
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+          }
           .catpage-grid { grid-template-columns: repeat(2, 1fr); }
-          .catpage-title { font-size: 22px; }
         }
-        @media (max-width: 460px) {
+        @media (max-width: 560px) {
           .catpage-grid { grid-template-columns: 1fr; }
+          .catpage-title { font-size: 22px; }
         }
       `}</style>
     </div>
