@@ -50,6 +50,7 @@ const categories = [
     href: '#baby-care',
     emoji: '🍼',           // baby bottle — U+1F37C
     twemoji: '1f37c',
+    image: '/icons/baby-care.png', // custom baby bottle and feeding spoon illustration
   },
   {
     name: 'Snacks & Confectionery',
