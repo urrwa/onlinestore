@@ -67,12 +67,6 @@ const categories = [
     image: '/icons/beverages.png', // custom soda bottles illustration
   },
   {
-    name: 'Tea & Coffee',
-    href: '#tea-coffee',
-    emoji: '☕',           // hot beverage — U+2615
-    twemoji: '2615',
-  },
-  {
     name: 'Home & Kitchen',
     href: '#home-kitchen',
     emoji: '🍳',           // cooking — U+1F373
