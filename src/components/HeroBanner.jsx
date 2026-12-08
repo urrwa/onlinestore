@@ -2,12 +2,6 @@ import { useState, useEffect } from 'react';
 
 const slides = [
   {
-    id: 1,
-    href: 'https://www.metro-online.pk/nf_shopping/campaign/category/electronics-gala',
-    img: 'https://prodimages.metro-online.pk/Misc/51569270-5164-4a3a-a539-15de763864e9.jpeg',
-    alt: 'Electronics Gala',
-  },
-  {
     id: 2,
     href: 'https://www.metro-online.pk/brand/coca-cola',
     img: 'https://prodimages.metro-online.pk/Misc/a16d45ac-2afb-4f4a-9080-bcde7a3d1a22.jpeg',
