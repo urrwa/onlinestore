@@ -79,6 +79,13 @@ const categories = [
     twemoji: '1f373',
     image: '/icons/home-kitchen.png', // custom kitchen utensils illustration
   },
+  {
+    name: 'Stationery & School Supplies',
+    href: '#stationery',
+    emoji: '✏️',           // pencil — U+270F
+    twemoji: '270f',
+    image: '/icons/stationery-school-supplies.png', // custom pens/notebook/ruler illustration
+  },
 ];
 
 // Twemoji SVG via jsDelivr — flat illustrated, no background needed
