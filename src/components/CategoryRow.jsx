@@ -86,6 +86,13 @@ const categories = [
     twemoji: '270f',
     image: '/icons/stationery-school-supplies.png', // custom pens/notebook/ruler illustration
   },
+  {
+    name: 'Pet Supplies',
+    href: '#pet-supplies',
+    emoji: '🐾',           // paw prints — U+1F43E
+    twemoji: '1f43e',
+    image: '/icons/pet-supplies.png', // custom pet food bag and bowl illustration
+  },
 ];
 
 // Twemoji SVG via jsDelivr — flat illustrated, no background needed
