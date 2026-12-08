@@ -39,12 +39,6 @@ const categories = [
     image: '/icons/grocery-food.png', // custom grocery-bag illustration
   },
   {
-    name: 'Oral Care',
-    href: '#oral-care',
-    emoji: '🦷',           // tooth — U+1F9B7
-    twemoji: '1f9b7',
-  },
-  {
     name: 'Baby Care',
     href: '#baby-care',
     emoji: '🍼',           // baby bottle — U+1F37C
