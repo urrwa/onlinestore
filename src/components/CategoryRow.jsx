@@ -11,7 +11,7 @@ const categories = [
     image: '/icons/dairy-eggs.png', // custom grocery-bag illustration
   },
   {
-    name: 'Home Cleaning',
+    name: 'Household & Cleaning',
     href: '#cleaning',
     emoji: '🧴',           // lotion bottle — U+1F9F4
     twemoji: '1f9f4',
