@@ -92,6 +92,15 @@ export default function CategoryPage() {
         </nav>
 
         <div className="catpage-hero">
+          {category.heroImages && (
+            <img
+              src={category.heroImages.left}
+              alt=""
+              className="catpage-hero-photo catpage-hero-photo--left"
+              loading="lazy"
+            />
+          )}
+
           <div className="catpage-hero-text">
             <span className="catpage-hero-kicker">
               {category.subcategories.slice(0, 3).map((s) => s.name).join(', ')}{category.subcategories.length > 3 ? ' & more' : ''}
@@ -99,7 +108,16 @@ export default function CategoryPage() {
             <h1 className="catpage-title">{category.name}</h1>
             <p className="catpage-count">{products.length} products available</p>
           </div>
-          <img src={category.image} alt={category.name} className="catpage-hero-icon" />
+
+          {category.heroImages ? (
+            <div className="catpage-hero-photo-pair">
+              {category.heroImages.right.map((src) => (
+                <img key={src} src={src} alt="" className="catpage-hero-photo catpage-hero-photo--small" loading="lazy" />
+              ))}
+            </div>
+          ) : (
+            <img src={category.image} alt={category.name} className="catpage-hero-icon" />
+          )}
         </div>
 
         {category.subcategories.length > 0 && (
@@ -229,13 +247,17 @@ export default function CategoryPage() {
           gap: 24px;
           background: linear-gradient(135deg, #FFF5F5 0%, #FFEAEA 100%);
           border-radius: 18px;
-          padding: 28px 32px;
+          padding: 20px 32px;
           margin-bottom: 28px;
+          overflow: hidden;
         }
         .catpage-hero-text {
           display: flex;
           flex-direction: column;
+          align-items: center;
+          text-align: center;
           gap: 4px;
+          flex: 1;
         }
         .catpage-hero-kicker {
           font-size: 12px;
@@ -250,6 +272,26 @@ export default function CategoryPage() {
           object-fit: contain;
           flex-shrink: 0;
           filter: drop-shadow(0 6px 14px rgba(204,0,0,0.18));
+        }
+        .catpage-hero-photo {
+          border-radius: 14px;
+          object-fit: cover;
+          background: #fff;
+          box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+          flex-shrink: 0;
+        }
+        .catpage-hero-photo--left {
+          width: 150px;
+          height: 150px;
+        }
+        .catpage-hero-photo-pair {
+          display: flex;
+          gap: 10px;
+          flex-shrink: 0;
+        }
+        .catpage-hero-photo--small {
+          width: 90px;
+          height: 150px;
         }
         .catpage-title {
           font-size: 28px;
@@ -486,8 +528,11 @@ export default function CategoryPage() {
         @media (max-width: 560px) {
           .catpage-grid { grid-template-columns: 1fr; }
           .catpage-title { font-size: 22px; }
-          .catpage-hero { padding: 20px; }
+          .catpage-hero { padding: 16px; flex-wrap: wrap; justify-content: center; }
           .catpage-hero-icon { width: 56px; height: 56px; }
+          .catpage-hero-photo--left { width: 80px; height: 80px; }
+          .catpage-hero-photo--small { width: 50px; height: 80px; }
+          .catpage-hero-text { order: -1; flex-basis: 100%; }
         }
       `}</style>
     </div>
