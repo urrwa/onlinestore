@@ -39,6 +39,13 @@ const categories = [
     image: '/icons/grocery-food.png', // custom grocery-bag illustration
   },
   {
+    name: 'Bakery',
+    href: '#bakery',
+    emoji: '🍞',           // bread — U+1F35E
+    twemoji: '1f35e',
+    image: '/icons/bakery.png', // custom bread/croissant illustration
+  },
+  {
     name: 'Baby Care',
     href: '#baby-care',
     emoji: '🍼',           // baby bottle — U+1F37C
