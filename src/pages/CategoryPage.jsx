@@ -51,6 +51,14 @@ const initials = (name) =>
     .join('')
     .toUpperCase();
 
+// A real photo for a subcategory tile — reuses the first real sourced
+// product image for that subcategory so every tile is a genuine photo
+// instead of a generic icon or plain initials.
+const subImage = (categorySlug, subSlug) => {
+  const list = realProducts[categorySlug]?.[subSlug];
+  return list && list.length ? list[0].image : null;
+};
+
 const SORTS = {
   relevance: { label: 'Relevance', fn: () => 0 },
   'price-asc': { label: 'Price: Low to High', fn: (a, b) => a.price - b.price },
@@ -209,16 +217,21 @@ export default function CategoryPage() {
                 </span>
                 <span className="catpage-sub-label">All</span>
               </button>
-              {category.subcategories.map((sub) => (
-                <button
-                  key={sub.slug}
-                  className={`catpage-sub-tile${activeSub === sub.slug ? ' catpage-sub-tile--active' : ''}`}
-                  onClick={() => setActiveSub(sub.slug)}
-                >
-                  <span className="catpage-sub-square">{initials(sub.name)}</span>
-                  <span className="catpage-sub-label">{sub.name}</span>
-                </button>
-              ))}
+              {category.subcategories.map((sub) => {
+                const photo = subImage(category.slug, sub.slug);
+                return (
+                  <button
+                    key={sub.slug}
+                    className={`catpage-sub-tile${activeSub === sub.slug ? ' catpage-sub-tile--active' : ''}`}
+                    onClick={() => setActiveSub(sub.slug)}
+                  >
+                    <span className={`catpage-sub-square${photo ? ' catpage-sub-square--photo' : ''}`}>
+                      {photo ? <img src={photo} alt="" loading="lazy" /> : initials(sub.name)}
+                    </span>
+                    <span className="catpage-sub-label">{sub.name}</span>
+                  </button>
+                );
+              })}
             </div>
           </div>
         )}
@@ -579,6 +592,17 @@ export default function CategoryPage() {
         .catpage-sub-square img {
           width: 40px;
           height: 40px;
+          object-fit: contain;
+        }
+        .catpage-sub-square--photo {
+          background: #fff;
+          border: 2px solid #f0f0f0;
+          overflow: hidden;
+          padding: 6px;
+        }
+        .catpage-sub-square--photo img {
+          width: 100%;
+          height: 100%;
           object-fit: contain;
         }
         .catpage-sub-label {
