@@ -428,4 +428,60 @@ export const realProducts = {
       { name: 'Osaka 12W LED Bulb B22 DL', price: 174, image: 'https://prodimages.metro-online.pk/products_images_new/12626926-0-M.jpg' },
     ],
   },
+
+  // The two blocks below are sourced from naheed.pk instead of Metro — Metro's
+  // catalog has no pet or fashion-accessory stock at all (confirmed by
+  // exhaustive brand/term searches), while Naheed carries both.
+  'pet-supplies': {
+    'cat-food': [
+      { name: 'Zimbo Cat Food Beef Flavour, For All Stages, 1KG', price: 1099, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373156-1.webp' },
+    ],
+    'dog-food': [
+      { name: 'Target Adult Dog Beef & Milk Dog Food, 1KG', price: 1750, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1283852-1.jpg' },
+      { name: 'Target Adult Dog Chicken & Egg Dog Food, 1KG', price: 1750, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1283850-1.jpg' },
+      { name: 'Target Adult Dog Smoked Liver Dog Food, 1KG', price: 1750, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1283848-1.jpg' },
+    ],
+    'pet-treats': [
+      { name: 'Faenbie Pet Snack Tuna Fresh Meat Jelly Cat Food, 85g', price: 350, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373960-1.webp' },
+      { name: 'Faenbie Tuna & Fish Roe Creamy Bar Cat Food, 15g', price: 450, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373959-1.webp' },
+    ],
+    'pet-hygiene': [
+      { name: 'Pet King Cat Premium Steel Brush, For Cats & Dogs, Large', price: 1199, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1307433-1.jpg' },
+      { name: 'Linten Pet Hair Lint Roller with Extra Sticky Sheets', price: 750, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1288795-1.jpg' },
+      { name: 'Scotch Brite Pet Hair Roller', price: 1750, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1036739-1.jpg' },
+    ],
+    'pet-accessories': [
+      { name: 'Pet King Cat Playing Stick Spring, For Cats & Dogs', price: 525, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1292778-1.jpg' },
+    ],
+    'cat-litter': [
+      { name: 'Royalist Activated Carbon Cat Litter, 5 Liters', price: 1280, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1081279-1.jpg' },
+      { name: 'Mano Bentonite Cat Litter Rose, For All Cats Breeds, 10 Liters', price: 1950, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1309266-1.jpg' },
+      { name: 'Paw & Tail Cat Litter Lemon Scented Granules, 5 Liters', price: 950, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1303604-1.jpg' },
+    ],
+  },
+
+  'accessories-more': {
+    'socks-hosiery': [
+      { name: "HM Men's Fashion Short Length Socks, Light Grey", price: 300, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1374702-1.webp' },
+      { name: "HM Men's Fashion Short Length Socks, Grey", price: 300, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1374700-1.webp' },
+      { name: "HM Men's Unforgetable Socks, Grey", price: 200, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1374698-1.webp' },
+    ],
+    'fashion-accessories': [
+      { name: "SJ Women's Earring Jewellery, Golden Ruby, ER 00861", price: 1836, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1344202-1.jpg' },
+      { name: "SJ Women's Earring Jewellery, Golden Blue, ER 00860", price: 1836, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1344201-1.jpg' },
+      { name: 'TG Kids Center Cap, Blue Turtle, 5-Pack', price: 1600, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1365196-1.jpg' },
+    ],
+    'keychains-charms': [
+      { name: 'Cufflinks For Men, Golden, CZ-6', price: 2916, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1252953-1.jpg' },
+    ],
+    'small-everyday-accessories': [
+      { name: "Walkeaze Women's Bracelet Jewelry, 004396J Silver, Small", price: 3680, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1349702-1.jpg' },
+      { name: "Walkeaze Women's Bracelet Jewelry, 004395J Silver, Small", price: 3280, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1349701-1.jpg' },
+      { name: "SJ Women's Bracelet Jewellery, Golden White, BR00582", price: 4476, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1337175-1.jpg' },
+    ],
+    'gift-novelty-items': [
+      { name: 'AJF Portable Jewelry Storage Organizer Box, Grey, BA-3', price: 1550, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1348685-1.jpg' },
+      { name: 'AJF Portable Jewelry Storage Organizer Box, Aqua Blue, BA-3', price: 1240, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1309333-1.jpg' },
+    ],
+  },
 };

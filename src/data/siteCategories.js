@@ -294,6 +294,13 @@ export const siteCategories = [
     emoji: '🐾',
     twemoji: '1f43e',
     image: '/icons/pet-supplies.png',
+    heroImages: {
+      left: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1081279-1.jpg',
+      right: [
+        'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1283852-1.jpg',
+        'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373156-1.webp',
+      ],
+    },
     subcategories: [
       { slug: 'cat-food', name: 'Cat Food' },
       { slug: 'dog-food', name: 'Dog Food' },
@@ -331,6 +338,13 @@ export const siteCategories = [
     emoji: '👜',
     twemoji: '1f45c',
     image: '/icons/accessories-lifestyle.png',
+    heroImages: {
+      left: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1344202-1.jpg',
+      right: [
+        'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1374702-1.webp',
+        'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1348685-1.jpg',
+      ],
+    },
     subcategories: [
       { slug: 'socks-hosiery', name: 'Socks & Hosiery' },
       { slug: 'fashion-accessories', name: 'Fashion Accessories' },
