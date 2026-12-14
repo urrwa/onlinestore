@@ -7,7 +7,7 @@ export default function Header() {
   const [search, setSearch] = useState('');
   const [menuOpen, setMenuOpen] = useState(false);
   const [cartOpen, setCartOpen] = useState(false);
-  const { totalItems } = useCart();
+  const { totalItems, totalPrice } = useCart();
 
   return (
     <>
@@ -76,7 +76,7 @@ export default function Header() {
               </div>
               <div className="hdr-btn-text">
                 <span className="hdr-btn-top">&nbsp;</span>
-                <span className="hdr-btn-bot hdr-cart-amt">Rs. 0</span>
+                <span className="hdr-btn-bot hdr-cart-amt">Rs. {totalPrice.toLocaleString()}</span>
               </div>
             </button>
 

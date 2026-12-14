@@ -1,7 +1,16 @@
+import { useNavigate } from 'react-router-dom';
 import { useCart } from '../CartContext';
+import { useInventory } from '../InventoryContext';
 
 export default function CartSidebar({ open, onClose }) {
   const { cart, addToCart, removeFromCart, totalItems, totalPrice } = useCart();
+  const { getStock } = useInventory();
+  const navigate = useNavigate();
+
+  const goToCheckout = () => {
+    onClose();
+    navigate('/checkout');
+  };
 
   return (
     <>
@@ -21,21 +30,36 @@ export default function CartSidebar({ open, onClose }) {
         ) : (
           <>
             <div className="cart-items">
-              {cart.map(item => (
-                <div key={item.id} className="cart-item">
-                  <img src={item.imageURL} alt={item.name} className="cart-item-img" />
-                  <div className="cart-item-info">
-                    <p className="cart-item-name">{item.name}</p>
-                    <p className="cart-item-price">Rs. {item.price.toLocaleString()}</p>
-                    <div className="cart-item-qty">
-                      <button onClick={() => removeFromCart(item.id)} className="cart-qty-btn">−</button>
-                      <span>{item.qty}</span>
-                      <button onClick={() => addToCart(item)} className="cart-qty-btn">+</button>
+              {cart.map(item => {
+                const stock = getStock(item.id);
+                const atLimit = item.qty >= stock;
+                return (
+                  <div key={item.id} className="cart-item">
+                    {item.image ? (
+                      <img src={item.image} alt={item.name} className="cart-item-img" />
+                    ) : (
+                      <div className="cart-item-img cart-item-img--placeholder" aria-hidden="true" />
+                    )}
+                    <div className="cart-item-info">
+                      <p className="cart-item-name">{item.name}</p>
+                      <p className="cart-item-price">Rs. {item.price.toLocaleString()}</p>
+                      <div className="cart-item-qty">
+                        <button onClick={() => removeFromCart(item.id)} className="cart-qty-btn">−</button>
+                        <span>{item.qty}</span>
+                        <button
+                          onClick={() => !atLimit && addToCart(item)}
+                          className="cart-qty-btn"
+                          disabled={atLimit}
+                          style={atLimit ? { opacity: 0.4, cursor: 'not-allowed' } : undefined}
+                        >
+                          +
+                        </button>
+                      </div>
                     </div>
+                    <p className="cart-item-total">Rs. {(item.price * item.qty).toLocaleString()}</p>
                   </div>
-                  <p className="cart-item-total">Rs. {(item.price * item.qty).toLocaleString()}</p>
-                </div>
-              ))}
+                );
+              })}
             </div>
 
             <div className="cart-footer">
@@ -43,7 +67,7 @@ export default function CartSidebar({ open, onClose }) {
                 <span>Total ({totalItems} items)</span>
                 <span className="cart-total-price">Rs. {totalPrice.toLocaleString()}</span>
               </div>
-              <button className="cart-checkout-btn">Proceed to Checkout</button>
+              <button className="cart-checkout-btn" onClick={goToCheckout}>Proceed to Checkout</button>
             </div>
           </>
         )}
@@ -126,6 +150,10 @@ export default function CartSidebar({ open, onClose }) {
           border-radius: 4px;
           background: #fff;
           flex-shrink: 0;
+        }
+        .cart-item-img--placeholder {
+          background: #f0f0f0;
+          border: 1px dashed #ddd;
         }
         .cart-item-info { flex: 1; min-width: 0; }
         .cart-item-name {

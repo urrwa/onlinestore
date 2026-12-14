@@ -1,20 +1,26 @@
 import { useCart } from '../CartContext';
+import { useInventory } from '../InventoryContext';
 
 export default function ProductCard({ product }) {
   const { cart, addToCart, removeFromCart } = useCart();
+  const { getStock } = useInventory();
   const cartItem = cart.find(i => i.id === product.id);
   const qty = cartItem ? cartItem.qty : 0;
+  const stock = getStock(product.id);
+  const outOfStock = stock <= 0;
+  const atStockLimit = qty >= stock;
   const discount = product.originalPrice
     ? Math.round(100 - (product.price / product.originalPrice) * 100)
     : null;
 
   return (
     <>
-      <div className="pcard">
+      <div className={`pcard${outOfStock ? ' pcard--oos' : ''}`}>
         {/* Discount badge */}
-        {discount && (
+        {discount && !outOfStock && (
           <span className="pcard-discount-badge">-{discount}%</span>
         )}
+        {outOfStock && <span className="pcard-oos-badge">Out of Stock</span>}
 
         {/* Left: Info */}
         <div className="pcard-info">
@@ -28,9 +34,19 @@ export default function ProductCard({ product }) {
               <span className="pcard-original">PKR {product.originalPrice?.toLocaleString()}</span>
             )}
           </div>
+          {!outOfStock && stock <= 5 && (
+            <span className="pcard-low-stock">Only {stock} left</span>
+          )}
           {/* Cart controls — bottom left */}
           <div className="pcard-btn-row">
-            {qty === 0 ? (
+            {outOfStock ? (
+              <button className="pcard-add-btn pcard-add-btn--disabled" disabled aria-label="Out of stock">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+              </button>
+            ) : qty === 0 ? (
               <button className="pcard-add-btn" onClick={() => addToCart(product)} aria-label="Add to cart">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8">
                   <line x1="12" y1="5" x2="12" y2="19"/>
@@ -45,7 +61,11 @@ export default function ProductCard({ product }) {
                   </svg>
                 </button>
                 <span className="qty-num">{qty}</span>
-                <button className="qty-plus" onClick={() => addToCart(product)}>
+                <button
+                  className={`qty-plus${atStockLimit ? ' qty-plus--disabled' : ''}`}
+                  onClick={() => !atStockLimit && addToCart(product)}
+                  disabled={atStockLimit}
+                >
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8">
                     <line x1="12" y1="5" x2="12" y2="19"/>
                     <line x1="5" y1="12" x2="19" y2="12"/>
@@ -90,6 +110,9 @@ export default function ProductCard({ product }) {
         .pcard:hover {
           box-shadow: 0 4px 16px rgba(0,0,0,0.10);
         }
+        .pcard--oos {
+          opacity: 0.65;
+        }
 
         /* Discount badge */
         .pcard-discount-badge {
@@ -103,6 +126,23 @@ export default function ProductCard({ product }) {
           padding: 2px 6px;
           border-radius: 3px;
           z-index: 2;
+        }
+        .pcard-oos-badge {
+          position: absolute;
+          top: 8px;
+          left: 8px;
+          background: #666;
+          color: #fff;
+          font-size: 10px;
+          font-weight: 700;
+          padding: 2px 6px;
+          border-radius: 3px;
+          z-index: 2;
+        }
+        .pcard-low-stock {
+          font-size: 11px;
+          font-weight: 700;
+          color: #CC6600;
         }
 
         /* Left: info */
@@ -196,6 +236,16 @@ export default function ProductCard({ product }) {
         }
         .pcard-add-btn:hover { background: #1251a3; transform: scale(1.07); }
         .pcard-add-btn:active { transform: scale(0.95); }
+        .pcard-add-btn--disabled {
+          background: #ccc;
+          cursor: not-allowed;
+        }
+        .pcard-add-btn--disabled:hover { background: #ccc; transform: none; }
+        .qty-plus--disabled {
+          opacity: 0.4;
+          cursor: not-allowed;
+        }
+        .qty-plus--disabled:hover { background: none; }
 
         /* Quantity selector */
         .pcard-qty {
