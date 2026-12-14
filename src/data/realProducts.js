@@ -289,6 +289,12 @@ export const realProducts = {
       { name: 'Butterfly Maxi Cotton XL', price: 290, image: 'https://prodimages.metro-online.pk/products_images_new/12639852-0-M.jpg' },
       { name: 'Butterfly Ultra Thin Cottony Sanitary Pads Extra Long 10Pcs', price: 375, image: 'https://prodimages.metro-online.pk/products_images_new/12639858-0-M.jpg' },
     ],
+    'mens-grooming': [
+      { name: 'BIC Metal Disposable Razor For Men, 5-Pack', price: 575, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1374721-1.webp' },
+      { name: 'Nivea Men Hydro Care 3X Care Effect Shaving Gel 200ml', price: 1800, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1372041-1.webp' },
+      { name: 'Gillette Mach3 Turbo 3D Razor 1 + 1 Cartridge', price: 3300, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373775-1.webp' },
+      { name: 'Nivea Men Sensitive Instant Comfort Shaving Cream 100ml', price: 1400, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1365982-1.jpg' },
+    ],
   },
 
   'household-cleaning': {
