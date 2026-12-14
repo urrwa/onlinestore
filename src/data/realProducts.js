@@ -278,6 +278,18 @@ export const realProducts = {
       { name: 'Colgate Herbal 200G', price: 410, image: 'https://prodimages.metro-online.pk/products_images_new/12620488-0-M.jpg' },
       { name: 'Colgate GRF 100G', price: 236, image: 'https://prodimages.metro-online.pk/products_images_new/12620960-0-M.jpg' },
     ],
+    'makeup-cosmetics': [
+      { name: 'Golden Rose Longstay Liquid Matte Lipstick 18', price: 2250, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1182008-1.jpg' },
+      { name: 'SJ Kimocco Unicorn Topper Lipstick Ferozi', price: 396, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1377856-1.webp' },
+      { name: 'Luscious Icon Blurred Matte Lipstick 10 Cosmic Pop', price: 1820, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1375306-1.webp' },
+      { name: 'Maybelline New York Lifter Glaze Oil Balm 005 Peach Quench', price: 2499, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/p/e/peach-quench.jpg' },
+    ],
+    'nail-care': [
+      { name: 'Rimmel Super Gel Nail Polish 052 Blue Base 12ml', price: 803, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373648-1.webp' },
+      { name: 'Rivaj UK Fashion Fit Nail Color 45', price: 207, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1364361-1.jpg' },
+      { name: 'Flormar Maxi Brush Nail Enamel 412 Sea Foam 11ml', price: 524, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1361086-1.jpg' },
+      { name: 'Sweet Face Quick Dry Nail Polish 819 9ml', price: 240, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1357049-1.jpg' },
+    ],
     'fragrances-deodorants': [
       { name: 'Nivea Roll-on Deodorant Cool Kick 50ML', price: 1475, image: 'https://prodimages.metro-online.pk/products_images_new/12624830-0-M.jpg' },
       { name: 'Krone Noir Deodorant 120ML', price: 640, image: 'https://prodimages.metro-online.pk/Products/1708671376120.jpg' },

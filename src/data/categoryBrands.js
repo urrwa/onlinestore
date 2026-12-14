@@ -51,6 +51,8 @@ export const categoryBrands = {
     { name: 'Colgate', image: 'https://prodimages.metro-online.pk/products_images_new/12632278-0-M.jpg' },
     { name: 'Lux', image: 'https://prodimages.metro-online.pk/Products/1717481144317.jpg' },
     { name: 'Gillette', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373775-1.webp' },
+    { name: 'Golden Rose', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1182008-1.jpg' },
+    { name: 'Rimmel', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373648-1.webp' },
   ],
   'household-cleaning': [
     { name: 'Harpic', image: 'https://prodimages.metro-online.pk/products_images_new/12626668-0-M.jpg' },
