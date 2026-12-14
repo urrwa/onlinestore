@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getCategoryBySlug, siteCategories } from '../data/siteCategories';
 import { realProducts } from '../data/realProducts';
+import { categoryBrands } from '../data/categoryBrands';
 import ProductCard from '../components/ProductCard';
 
 // Builds the product grid for a category: real sourced products (name,
@@ -101,6 +102,9 @@ export default function CategoryPage() {
     .filter((p) => p.price <= effectiveMax)
     .sort(SORTS[sort].fn);
 
+  const brands = categoryBrands[category.slug] || [];
+  const topPicks = allProducts.filter((p) => p.image).slice(0, 8);
+
   return (
     <div className="catpage">
       <div className="catpage-inner">
@@ -138,6 +142,49 @@ export default function CategoryPage() {
             <img src={category.image} alt={category.name} className="catpage-hero-icon" />
           )}
         </div>
+
+        {/* Promotional ad banner — store-wide messaging, not fake discounts */}
+        <div className="catpage-ad-banner">
+          <div className="catpage-ad-text">
+            <span className="catpage-ad-kicker">Imran Super Mart Promise</span>
+            <h2>Fresh Stock, Fair Prices, Delivered to Your Door</h2>
+            <p>Shop {category.name} and more — same-day delivery across Faisalabad on orders over PKR 2,500.</p>
+          </div>
+          <div className="catpage-ad-badges">
+            <span className="catpage-ad-badge">🚚 Fast Delivery</span>
+            <span className="catpage-ad-badge">💵 Cash on Delivery</span>
+            <span className="catpage-ad-badge">✅ Quality Checked</span>
+          </div>
+        </div>
+
+        {brands.length > 0 && (
+          <div className="catpage-brands">
+            <h2>Shop by Brand</h2>
+            <div className="catpage-brands-row">
+              {brands.map((brand) => (
+                <div key={brand.name} className="catpage-brand-tile">
+                  <span className="catpage-brand-circle">
+                    <img src={brand.image} alt={brand.name} loading="lazy" />
+                  </span>
+                  <span className="catpage-brand-name">{brand.name}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {topPicks.length > 0 && (
+          <div className="catpage-top-picks">
+            <h2>Top Picks in {category.name}</h2>
+            <div className="catpage-top-picks-row">
+              {topPicks.map((p) => (
+                <div key={`pick-${p.id}`} className="catpage-pick-card">
+                  <ProductCard product={p} />
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {category.subcategories.length > 0 && (
           <div className="catpage-shopby">
@@ -340,6 +387,136 @@ export default function CategoryPage() {
           border: 1px solid #ddd;
           background: #fff;
           cursor: pointer;
+        }
+
+        /* Promotional ad banner */
+        .catpage-ad-banner {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 20px;
+          flex-wrap: wrap;
+          background: linear-gradient(120deg, #1A1A1A 0%, #332222 100%);
+          color: #fff;
+          border-radius: 14px;
+          padding: 22px 28px;
+          margin-bottom: 28px;
+        }
+        .catpage-ad-text { max-width: 560px; }
+        .catpage-ad-kicker {
+          font-size: 11px;
+          font-weight: 800;
+          color: #FFD700;
+          text-transform: uppercase;
+          letter-spacing: 0.6px;
+        }
+        .catpage-ad-text h2 {
+          font-size: 19px;
+          font-weight: 800;
+          margin: 4px 0 6px;
+          color: #fff;
+        }
+        .catpage-ad-text p {
+          font-size: 13px;
+          color: rgba(255,255,255,0.8);
+          margin: 0;
+        }
+        .catpage-ad-badges {
+          display: flex;
+          gap: 10px;
+          flex-wrap: wrap;
+        }
+        .catpage-ad-badge {
+          background: rgba(255,255,255,0.1);
+          border: 1px solid rgba(255,255,255,0.2);
+          padding: 8px 14px;
+          border-radius: 20px;
+          font-size: 12.5px;
+          font-weight: 600;
+          white-space: nowrap;
+        }
+
+        /* Shop by brand */
+        .catpage-brands { margin-bottom: 28px; }
+        .catpage-brands h2 {
+          font-size: 18px;
+          font-weight: 800;
+          color: #1A1A1A;
+          margin: 0 0 14px;
+        }
+        .catpage-brands-row {
+          display: flex;
+          gap: 20px;
+          overflow-x: auto;
+          padding-bottom: 4px;
+          scrollbar-width: none;
+        }
+        .catpage-brands-row::-webkit-scrollbar { display: none; }
+        .catpage-brand-tile {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 8px;
+          flex-shrink: 0;
+          width: 84px;
+        }
+        .catpage-brand-circle {
+          width: 72px;
+          height: 72px;
+          border-radius: 50%;
+          background: #fff;
+          border: 1.5px solid #eee;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+          transition: border-color 0.15s, box-shadow 0.15s;
+        }
+        .catpage-brand-tile:hover .catpage-brand-circle {
+          border-color: #CC0000;
+          box-shadow: 0 4px 14px rgba(204,0,0,0.15);
+        }
+        .catpage-brand-circle img {
+          width: 85%;
+          height: 85%;
+          object-fit: contain;
+        }
+        .catpage-brand-name {
+          font-size: 11.5px;
+          font-weight: 700;
+          color: #444;
+          text-align: center;
+        }
+
+        /* Top picks carousel */
+        .catpage-top-picks { margin-bottom: 28px; }
+        .catpage-top-picks h2 {
+          font-size: 18px;
+          font-weight: 800;
+          color: #1A1A1A;
+          margin: 0 0 14px;
+        }
+        .catpage-top-picks-row {
+          display: flex;
+          gap: 14px;
+          overflow-x: auto;
+          padding-bottom: 8px;
+          scrollbar-width: none;
+        }
+        .catpage-top-picks-row::-webkit-scrollbar { display: none; }
+        .catpage-pick-card {
+          flex-shrink: 0;
+          width: 230px;
+        }
+        .catpage-pick-card .pcard {
+          flex-direction: column;
+          min-height: unset;
+        }
+        .catpage-pick-card .pcard-img-wrap {
+          width: 100%;
+          order: -1;
+          aspect-ratio: 1.3;
         }
 
         .catpage-shopby {
@@ -552,6 +729,9 @@ export default function CategoryPage() {
           .catpage-hero-photo--left { width: 80px; height: 80px; }
           .catpage-hero-photo--small { width: 50px; height: 80px; }
           .catpage-hero-text { order: -1; flex-basis: 100%; }
+          .catpage-ad-banner { padding: 18px; }
+          .catpage-ad-text h2 { font-size: 16px; }
+          .catpage-pick-card { width: 180px; }
         }
       `}</style>
     </div>
