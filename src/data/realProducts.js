@@ -100,6 +100,11 @@ export const realProducts = {
       { name: 'Wahdat Protein White Eggs 12', price: 396, image: 'https://prodimages.metro-online.pk/products_images_new/12620543-0-M.jpg' },
       { name: 'Menu Eggs 12', price: 396, image: 'https://prodimages.metro-online.pk/products_images_new/12625075-0-M.jpg' },
     ],
+    'dairy-alternatives': [
+      { name: 'V.Natural Soy Milk Chocolate 300ml', price: 950, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1281553-1.jpg' },
+      { name: 'V.Natural Soy Milk Vanilla 300ml', price: 950, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1281549-1.jpg' },
+      { name: 'V.Natural Soy Milk Banana 300ml', price: 950, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1281551-1.jpg' },
+    ],
   },
 
   bakery: {
@@ -240,6 +245,11 @@ export const realProducts = {
       { name: 'Almonds American 250GM', price: 1328, image: 'https://prodimages.metro-online.pk/products_images_new/12623371-0-M.jpg' },
       { name: 'Fine Life American Roasted Almonds 500GM', price: 2831, image: 'https://prodimages.metro-online.pk/products_images_new/12623352-0-M.jpg' },
     ],
+    'snack-bars': [
+      { name: 'Reload Honey Cardamom & Almond Granola Bar 40g', price: 225, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1292251-1.jpg' },
+      { name: 'Reload Cranberry & Almond Granola Bar 40g', price: 225, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1224393-rpl-1.jpg' },
+      { name: 'Reload Salted Caramel & Almond Granola Bar 40g', price: 225, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1237185-rpl-1.jpg' },
+    ],
     crackers: [
       { name: 'Fish Cracker 80 GM', price: 125, image: 'https://prodimages.metro-online.pk/products_images_new/12625569-0-M.jpg' },
       { name: 'Ok Chana Mix Nimko 500GM', price: 525, image: 'https://prodimages.metro-online.pk/products_images_new/12622718-0-M.jpg' },
@@ -343,6 +353,16 @@ export const realProducts = {
       { name: 'Refill Mop Fibre Spontex Flat x1', price: 2099, image: 'https://prodimages.metro-online.pk/products_images_new/12639417-0-M.jpg' },
       { name: 'Mop Set Microfiber', price: 4099, image: 'https://prodimages.metro-online.pk/products_images_new/12639415-0-M.jpg' },
     ],
+    'garbage-bags': [
+      { name: 'Tid Eaz Garbage Bags No. 28 Medium 24x30 Inches', price: 750, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1241362-1.jpg' },
+      { name: 'Wipes Trash Bags Medium 20x30 50L 30-Pack', price: 375, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/1/1144528-1_1.jpg' },
+      { name: 'Wipes Trash Bags Large 24x36 Inches 20-Pack', price: 375, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/0/1038546-1_1.jpg' },
+    ],
+    'air-fresheners': [
+      { name: 'Air Way Oud Spray Refill Air Freshener 250ml', price: 875, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1365937-1.jpg' },
+      { name: 'Air Way Blue De World Spray Refill Air Freshener 250ml', price: 875, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1365936-1.jpg' },
+      { name: 'Air Way VIP Spray Refill Air Freshener 250ml', price: 875, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1365940-1.jpg' },
+    ],
   },
 
   'baby-care': {
@@ -372,6 +392,11 @@ export const realProducts = {
     'baby-bath-products': [
       { name: 'Nexton Baby Soap 100GM', price: 295, image: 'https://prodimages.metro-online.pk/Products/1693994725124.jpg' },
       { name: 'Nexton Baby Shampoo 250ML', price: 785, image: 'https://prodimages.metro-online.pk/Products/1732600300548.jpg' },
+    ],
+    'baby-accessories': [
+      { name: 'Camera New-Safe Decorated Feeding Bottle 250ml Red', price: 625, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/1/1177738-1.webp' },
+      { name: 'Camera New-Safe Decorated Feeding Bottle 250ml Blue', price: 625, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/1/1159502-1.webp' },
+      { name: 'Baby World Contra Colic Wide Neck Feeding Bottle 240ml Pink', price: 1100, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1307488-1.jpg' },
     ],
   },
 
@@ -413,11 +438,29 @@ export const realProducts = {
   },
 
   'stationery-school-supplies': {
+    'notebooks-diaries': [
+      { name: 'Deli Sticky Notes 3x2 Inches Yellow', price: 140, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1304270-1.jpg' },
+      { name: 'D Diary Fairy Theme Butterfly', price: 1295, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/0/1028234-1.jpg' },
+    ],
     'pens-pencils': [
       { name: 'Piano Crystal Ballpoint Pen Blue 10', price: 199, image: 'https://prodimages.metro-online.pk/products_images_new/12628238-0-M.jpg' },
       { name: 'Piano Crystal Ballpoint Pen Black 10', price: 199, image: 'https://prodimages.metro-online.pk/products_images_new/12628237-0-M.jpg' },
       { name: 'Piano Ballpoint Pen Blue 10', price: 199, image: 'https://prodimages.metro-online.pk/products_images_new/12628241-0-M.jpg' },
       { name: 'Piano Ballpoint Pen Black 10', price: 199, image: 'https://prodimages.metro-online.pk/products_images_new/12628240-0-M.jpg' },
+    ],
+    'art-craft-supplies': [
+      { name: 'Dollar My Pencil Metallic Body Colours 12-Pack', price: 220, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1374677-1.webp' },
+      { name: 'Dollar My Pencil With Eraser Assorted Colors 12-Pack', price: 235, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1289208-1.jpg' },
+    ],
+    'office-supplies': [
+      { name: 'Deli Lineum Gel Bullet Tip Pen 0.7mm Black', price: 65, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1355140-1.jpg' },
+      { name: 'Deli Lineum Gel Bullet Tip Pen 0.7mm Blue', price: 65, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1355139-1.jpg' },
+      { name: 'Dollar Correction Pen', price: 50, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1346389-1.jpg' },
+    ],
+    'school-essentials': [
+      { name: 'Walkeaze Kids Iron Man School Bag Navy Blue', price: 4280, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1313884-1.webp' },
+      { name: 'SJ Kids Bag Purple KBP-208', price: 3160, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1348855-1.jpg' },
+      { name: 'SJ Kids Bag Blue 777-6FB', price: 4140, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1348850-1.jpg' },
     ],
   },
 
@@ -444,6 +487,11 @@ export const realProducts = {
       { name: 'Osaka 18W LED Bulb Eco B22 DL', price: 314, image: 'https://prodimages.metro-online.pk/products_images_new/12626961-0-M.jpg' },
       { name: 'Osaka 18W LED Bulb Eco E27 WW', price: 314, image: 'https://prodimages.metro-online.pk/products_images_new/12626947-0-M.jpg' },
       { name: 'Osaka 12W LED Bulb B22 DL', price: 174, image: 'https://prodimages.metro-online.pk/products_images_new/12626926-0-M.jpg' },
+    ],
+    'power-banks': [
+      { name: 'Joyroom 22.5W Fast Charging 10000mAh Power Bank White', price: 5700, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1266787-1.jpg' },
+      { name: 'Pisen Power Bank 10000mAh 22.5W QC3.0', price: 7800, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1243405-1.jpg' },
+      { name: 'Zero Core-X Fast Charging Wireless Power Bank 10000mAh Titanium Silver', price: 8648, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1373955-1.webp' },
     ],
   },
 
@@ -500,6 +548,11 @@ export const realProducts = {
     'gift-novelty-items': [
       { name: 'AJF Portable Jewelry Storage Organizer Box, Grey, BA-3', price: 1550, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1348685-1.jpg' },
       { name: 'AJF Portable Jewelry Storage Organizer Box, Aqua Blue, BA-3', price: 1240, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1309333-1.jpg' },
+    ],
+    'hair-accessories': [
+      { name: "SJ Women's Hair Clip, Blue, SC-00658", price: 344, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1348112-1.jpg' },
+      { name: "SJ Women's Hair Clip, Pink, SC-00677", price: 292, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1348128-1.jpg' },
+      { name: "SJ Women's Hair Clip, Lite Brown, SC-00630", price: 368, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1348091-1.jpg' },
     ],
   },
 };
