@@ -8,7 +8,7 @@ export default function TopBar() {
   return (
     <div className="topbar">
       <span className="topbar-text">
-        Imran Super Mart — Madina Town, Faisalabad | We are Focused on your needs. 📞 0322-7979588
+        Imran Super Mart — Madina Town, Faisalabad | We are Focused on your needs. 📞 +92 322 7979588
       </span>
       <button className="topbar-close" onClick={() => setVisible(false)} aria-label="Close">×</button>
       <style>{`
