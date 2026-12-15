@@ -91,6 +91,9 @@ export default function HeroBanner() {
           overflow: hidden;
           background: #000;
           line-height: 0;
+          max-width: 1300px;
+          margin: 12px auto 0;
+          border-radius: 8px;
         }
         .hero-slide {
           display: block;
@@ -109,7 +112,7 @@ export default function HeroBanner() {
           width: 100%;
           height: auto;
           display: block;
-          max-height: 420px;
+          aspect-ratio: 5 / 2;
           object-fit: cover;
         }
         .hero-dots {
