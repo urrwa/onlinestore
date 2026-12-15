@@ -1,11 +1,13 @@
+import { Link } from 'react-router-dom';
+
 export default function PopularCategories() {
   const categories = [
-    { name: 'Milk', href: 'https://www.metro-online.pk/category/dairy/milk', img: 'https://v2.metro-online.pk/CMS/dbc3e219-7caa-4228-9d6b-9a63961467ab.jpeg' },
-    { name: 'Bakery', href: 'https://www.metro-online.pk/category/bakery/breads-and-buns', img: 'https://v2.metro-online.pk/CMS/82fb0d7c-deca-4182-a362-d5178eccc186.jpeg' },
-    { name: 'Hair Care', href: 'https://www.metro-online.pk/category/health-and-beauty/hair-care', img: 'https://v2.metro-online.pk/CMS/0f5fc4d2-1c5c-4a59-a14b-a65d25764ca4.jpeg' },
-    { name: 'Frozen Snacks', href: 'https://www.metro-online.pk/category/frozen-food/frozen-ready-to-cook', img: 'https://v2.metro-online.pk/CMS/65bc79e9-c821-4f48-b135-864feeb07593.jpeg' },
-    { name: 'Noodles and Pasta', href: 'https://www.metro-online.pk/category/grocery/packaged-food', img: 'https://v2.metro-online.pk/CMS/4987af13-11f1-45e5-af9b-b1d7abd91d59.jpeg' },
-    { name: 'Oil and Ghee', href: 'https://www.metro-online.pk/category/cooking-essentials/commodities/oil-and-ghee', img: 'https://v2.metro-online.pk/CMS/ddabf77d-cb4b-4da3-9362-269c5842e000.jpeg' },
+    { name: 'Milk', href: '/category/dairy-eggs?sub=milk', img: 'https://v2.metro-online.pk/CMS/dbc3e219-7caa-4228-9d6b-9a63961467ab.jpeg' },
+    { name: 'Bakery', href: '/category/bakery?sub=bread', img: 'https://v2.metro-online.pk/CMS/82fb0d7c-deca-4182-a362-d5178eccc186.jpeg' },
+    { name: 'Hair Care', href: '/category/beauty-personal-care?sub=haircare', img: 'https://v2.metro-online.pk/CMS/0f5fc4d2-1c5c-4a59-a14b-a65d25764ca4.jpeg' },
+    { name: 'Frozen Snacks', href: '/category/frozen-foods?sub=frozen-snacks', img: 'https://v2.metro-online.pk/CMS/65bc79e9-c821-4f48-b135-864feeb07593.jpeg' },
+    { name: 'Noodles and Pasta', href: '/category/food-grocery?sub=pasta-noodles', img: 'https://v2.metro-online.pk/CMS/4987af13-11f1-45e5-af9b-b1d7abd91d59.jpeg' },
+    { name: 'Oil and Ghee', href: '/category/food-grocery?sub=cooking-oil-ghee', img: 'https://v2.metro-online.pk/CMS/ddabf77d-cb4b-4da3-9362-269c5842e000.jpeg' },
   ];
 
   return (
@@ -14,12 +16,12 @@ export default function PopularCategories() {
         <h2 className="pop-cats-title">POPULAR CATEGORIES</h2>
         <div className="pop-cats-row">
           {categories.map((cat) => (
-            <a key={cat.name} href={cat.href} className="pop-cat-item">
+            <Link key={cat.name} to={cat.href} className="pop-cat-item">
               <div className="pop-cat-img-wrap">
                 <img src={cat.img} alt={cat.name} className="pop-cat-img" />
               </div>
               <span className="pop-cat-name">{cat.name}</span>
-            </a>
+            </Link>
           ))}
         </div>
       </div>

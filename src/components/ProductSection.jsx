@@ -45,39 +45,39 @@ export function ProductCard({ product }) {
     : null;
 
   return (
-    <div className="metro-product-card">
+    <div className="store-product-card">
       {/* Left: info */}
-      <div className="metro-product-info">
-        <p className="metro-product-name">{product.name}</p>
-        {product.weight && <span className="metro-product-weight">{product.weight}</span>}
-        <div className="metro-product-pricing">
-          <span className="metro-product-price">PKR {product.price.toLocaleString()}</span>
+      <div className="store-product-info">
+        <p className="store-product-name">{product.name}</p>
+        {product.weight && <span className="store-product-weight">{product.weight}</span>}
+        <div className="store-product-pricing">
+          <span className="store-product-price">PKR {product.price.toLocaleString()}</span>
           {product.originalPrice && (
-            <span className="metro-product-original">PKR {product.originalPrice.toLocaleString()}</span>
+            <span className="store-product-original">PKR {product.originalPrice.toLocaleString()}</span>
           )}
         </div>
         {product.stock && (
-          <p className={`metro-product-stock${product.stock.toLowerCase().includes('out') ? ' out-of-stock' : ''}`}>
+          <p className={`store-product-stock${product.stock.toLowerCase().includes('out') ? ' out-of-stock' : ''}`}>
             {product.stock.toLowerCase().includes('out') ? '✕ Out of Stock' : `✓ ${product.stock}`}
           </p>
         )}
-        <div className="metro-product-actions">
+        <div className="store-product-actions">
           {qty > 0 ? (
             <>
-              <button className="metro-qty-btn" onClick={() => removeFromCart(product.id)} aria-label="Decrease">−</button>
-              <span className="metro-qty-count">{qty}</span>
-              <button className="metro-qty-btn metro-qty-plus" onClick={() => addToCart(product)} aria-label="Increase">+</button>
+              <button className="store-qty-btn" onClick={() => removeFromCart(product.id)} aria-label="Decrease">−</button>
+              <span className="store-qty-count">{qty}</span>
+              <button className="store-qty-btn store-qty-plus" onClick={() => addToCart(product)} aria-label="Increase">+</button>
             </>
           ) : (
-            <button className="metro-add-btn" onClick={() => addToCart(product)} aria-label="Add to cart">+</button>
+            <button className="store-add-btn" onClick={() => addToCart(product)} aria-label="Add to cart">+</button>
           )}
         </div>
       </div>
 
       {/* Right: image with optional discount badge */}
-      <div className="metro-product-img-wrap">
-        {discount && <span className="metro-discount-badge">-{discount}%</span>}
-        <img src={product.imageURL || product.image} alt={product.name} className="metro-product-img" loading="lazy" />
+      <div className="store-product-img-wrap">
+        {discount && <span className="store-discount-badge">-{discount}%</span>}
+        <img src={product.imageURL || product.image} alt={product.name} className="store-product-img" loading="lazy" />
       </div>
     </div>
   );

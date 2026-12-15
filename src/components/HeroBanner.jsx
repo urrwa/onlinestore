@@ -1,45 +1,46 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const slides = [
   {
     id: 2,
-    href: 'https://www.metro-online.pk/brand/coca-cola',
+    href: '/category/beverages?sub=soft-drinks',
     img: 'https://prodimages.metro-online.pk/Misc/a16d45ac-2afb-4f4a-9080-bcde7a3d1a22.jpeg',
     alt: 'Coca Cola',
   },
   {
     id: 3,
-    href: 'https://www.metro-online.pk/category/beverages',
+    href: '/category/beverages',
     img: 'https://v2.metro-online.pk/CMS/cea246db-104f-4619-b642-b71a9be57d9b.jpeg',
     alt: 'Beverages',
   },
   {
     id: 4,
-    href: 'https://www.metro-online.pk/category/dairy',
+    href: '/category/dairy-eggs',
     img: 'https://v2.metro-online.pk/CMS/94de7ef7-0a53-491e-bd58-3a6a92bb8a6a.jpeg',
     alt: 'Dairy',
   },
   {
     id: 5,
-    href: 'https://www.metro-online.pk/category/frozen-food/frozen-ready-to-cook',
+    href: '/category/frozen-foods?sub=frozen-snacks',
     img: 'https://v2.metro-online.pk/CMS/cbdcd069-9a90-4b8b-b9da-58a1cb2c2f01.jpeg',
     alt: 'Frozen Food',
   },
   {
     id: 6,
-    href: 'https://www.metro-online.pk/category/cooking-essentials/commodities',
+    href: '/category/food-grocery',
     img: 'https://v2.metro-online.pk/CMS/e7a5d4d4-492d-4545-aa9f-8c805fadbbfb.jpeg',
     alt: 'Commodities',
   },
   {
     id: 7,
-    href: 'https://www.metro-online.pk/category/grocery/snacks',
+    href: '/category/snacks-confectionery',
     img: 'https://v2.metro-online.pk/CMS/7ec17693-22b6-4af7-b44e-ca33d9688c1e.jpeg',
     alt: 'Snacks',
   },
   {
     id: 8,
-    href: 'https://www.metro-online.pk/category/grocery/tea-and-coffee',
+    href: '/category/beverages?sub=tea',
     img: 'https://v2.metro-online.pk/CMS/af8f0f78-3312-4507-9e99-f1604f368756.jpeg',
     alt: 'Tea and Coffee',
   },
@@ -59,14 +60,14 @@ export default function HeroBanner() {
     <>
       <div className="hero">
         {slides.map((slide, i) => (
-          <a
+          <Link
             key={slide.id}
-            href={slide.href}
+            to={slide.href}
             className={`hero-slide${i === current ? ' hero-slide--active' : ''}`}
             tabIndex={i === current ? 0 : -1}
           >
             <img src={slide.img} alt={slide.alt} className="hero-img" />
-          </a>
+          </Link>
         ))}
 
         <div className="hero-dots">

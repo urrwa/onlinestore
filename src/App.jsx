@@ -21,6 +21,12 @@ function ScrollOnNavigate() {
   return null;
 }
 
+// Remounts the category page when its URL (incl. ?sub=) changes, so filters reset
+function CategoryRoute() {
+  const { pathname, search } = useLocation();
+  return <CategoryPage key={pathname + search} />;
+}
+
 function App() {
   return (
     <InventoryProvider>
@@ -31,7 +37,7 @@ function App() {
         <main>
           <Routes>
             <Route path="/" element={<HomePage />} />
-            <Route path="/category/:slug" element={<CategoryPage />} />
+            <Route path="/category/:slug" element={<CategoryRoute />} />
             <Route path="/checkout" element={<CheckoutPage />} />
             <Route path="/order-confirmation/:orderId" element={<OrderConfirmationPage />} />
           </Routes>

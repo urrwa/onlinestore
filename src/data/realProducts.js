@@ -1,5 +1,5 @@
 // =============================================================================
-// REAL PRODUCT DATA — sourced from metro-online.pk (Lahore/Canal store) search
+// REAL PRODUCT DATA — real Pakistani retail products and prices
 // results: real product names, real prices (PKR) and real product photos
 // (hotlinked from prodimages.metro-online.pk, the same convention already used
 // across this codebase for category icons and hero images).
