@@ -5,32 +5,32 @@ export default function CategoryBannerSection() {
     {
       title: 'Hair Care',
       href: '/category/beauty-personal-care?sub=haircare',
-      img: 'https://v2.metro-online.pk/CMS/2e1a8615-535e-4567-bd9a-db85845f5c07.jpeg',
+      img: '/banners/tile-hair-care.webp',
     },
     {
       title: 'Tea & Coffee',
       href: '/category/beverages?sub=tea',
-      img: 'https://v2.metro-online.pk/CMS/eec8b296-1e6e-480c-95ef-ef4bddb4accb.jpeg',
+      img: '/banners/tile-tea-coffee.webp',
     },
     {
       title: 'House Cleaning',
       href: '/category/household-cleaning',
-      img: 'https://v2.metro-online.pk/CMS/1cf2362d-bd26-4924-bc64-c37cd064b950.jpeg',
+      img: '/banners/tile-house-cleaning.webp',
     },
     {
       title: 'Dairy',
       href: '/category/dairy-eggs',
-      img: 'https://v2.metro-online.pk/CMS/5234f920-56d0-4cf8-a2b8-05c5141d54a0.jpeg',
+      img: '/banners/tile-dairy.webp',
     },
     {
       title: 'Snacks',
       href: '/category/snacks-confectionery',
-      img: 'https://v2.metro-online.pk/CMS/047c5432-68bc-4dc6-868d-567a74996bac.jpeg',
+      img: '/banners/tile-snacks.webp',
     },
     {
       title: 'Beverages',
       href: '/category/beverages?sub=soft-drinks',
-      img: 'https://v2.metro-online.pk/CMS/b4de51f1-a467-4c4c-8652-d4ea16c198df.jpeg',
+      img: '/banners/tile-beverages.webp',
     },
   ];
 

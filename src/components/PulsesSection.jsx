@@ -19,7 +19,7 @@ export default function PulsesSection() {
   return (
     <BigSection
       title="Commodities"
-      sideImage="https://v2.metro-online.pk/CMS/acc1f3f2-4490-4959-8080-13297f946dff.jpeg"
+      sideImage="/banners/side-pulses.webp"
       seeMoreLink="/category/food-grocery"
       products={products}
     />

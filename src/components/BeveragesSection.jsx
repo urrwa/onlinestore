@@ -19,7 +19,7 @@ export default function BeveragesSection() {
   return (
     <BigSection
       title="Beverages"
-      sideImage="https://v2.metro-online.pk/CMS/9580c189-6b40-4b05-8ca1-7f91e6e00463.jpeg"
+      sideImage="/banners/side-beverages.webp"
       seeMoreLink="/category/beverages"
       products={products}
     />

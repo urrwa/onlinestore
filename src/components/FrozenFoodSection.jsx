@@ -19,7 +19,7 @@ export default function FrozenFoodSection() {
   return (
     <BigSection
       title="Frozen Food"
-      sideImage="https://v2.metro-online.pk/CMS/a5080d0c-8fa7-47af-a054-094ec203c7cb.jpeg"
+      sideImage="/banners/side-frozen.webp"
       seeMoreLink="/category/frozen-foods"
       products={products}
     />

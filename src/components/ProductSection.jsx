@@ -10,7 +10,7 @@ const products = [
   { id: 'ff5', name: 'Queen Fish Per KG', price: 949, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12630965-0-M.jpg' },
   { id: 'ff6', name: 'Oranges (Fruiter) Per KG', price: 30, imageURL: 'https://prodimages.metro-online.pk/Products/1701951396755.jpg' },
 ];
-const sideImage = 'https://v2.metro-online.pk/CMS/a6be8b0b-125d-4493-a332-4959bfc101a9.webp';
+const sideImage = '/banners/side-fresh-food.webp';
 const sectionTitle = 'Fresh Food';
 const seeMoreLink = '/category/food-grocery';
 

@@ -19,7 +19,7 @@ export default function SnacksSection() {
   return (
     <BigSection
       title="Snacks"
-      sideImage="https://v2.metro-online.pk/CMS/f908dde2-7eaf-4279-aa66-98b4375b3fcd.jpeg"
+      sideImage="/banners/side-snacks.webp"
       seeMoreLink="/category/snacks-confectionery"
       products={products}
     />
