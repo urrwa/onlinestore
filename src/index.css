@@ -128,11 +128,10 @@ img {
 }
 @media (max-width: 768px) {
   .big-section-grid { grid-template-columns: 1fr 1fr; }
-  .big-section-banner { grid-row: 1; grid-column: 1 / -1; height: 160px; }
+  .big-section-banner { display: none; }
 }
 @media (max-width: 480px) {
   .big-section-grid { grid-template-columns: 1fr; }
-  .big-section-banner { height: 120px; }
 }
 
 /* ===== Store Product Card — Carrefour vertical style ===== */
