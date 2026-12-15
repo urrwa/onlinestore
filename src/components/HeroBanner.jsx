@@ -91,9 +91,6 @@ export default function HeroBanner() {
           overflow: hidden;
           background: #000;
           line-height: 0;
-          max-width: 1300px;
-          margin: 12px auto 0;
-          border-radius: 8px;
         }
         .hero-slide {
           display: block;
@@ -110,10 +107,13 @@ export default function HeroBanner() {
         }
         .hero-img {
           width: 100%;
-          height: auto;
+          /* Images are 3600x800: a 2000x800 banner in the middle plus soft
+             extended edges, so wide screens are covered edge to edge while
+             the middle banner (all text and products) is never cropped. */
+          height: min(40vw, 600px);
           display: block;
-          aspect-ratio: 5 / 2;
           object-fit: cover;
+          object-position: center;
         }
         .hero-dots {
           position: absolute;
