@@ -1,34 +1,36 @@
+import { Link } from 'react-router-dom';
+
 export default function CategoryBannerSection() {
   const tiles = [
     {
       title: 'Hair Care',
-      href: 'https://www.metro-online.pk/category/health-and-beauty/hair-care',
-      img: 'https://v2.metro-online.pk/CMS/2e1a8615-535e-4567-bd9a-db85845f5c07.jpeg',
+      href: '/category/beauty-personal-care?sub=haircare',
+      img: '/banners/tile-hair-care.webp',
     },
     {
       title: 'Tea & Coffee',
-      href: 'https://www.metro-online.pk/category/grocery/tea-and-coffee',
-      img: 'https://v2.metro-online.pk/CMS/eec8b296-1e6e-480c-95ef-ef4bddb4accb.jpeg',
+      href: '/category/beverages?sub=tea',
+      img: '/banners/tile-tea-coffee.webp',
     },
     {
       title: 'House Cleaning',
-      href: 'https://www.metro-online.pk/category/household/house-cleaning',
-      img: 'https://v2.metro-online.pk/CMS/1cf2362d-bd26-4924-bc64-c37cd064b950.jpeg',
+      href: '/category/household-cleaning',
+      img: '/banners/tile-house-cleaning.webp',
     },
     {
       title: 'Dairy',
-      href: 'https://www.metro-online.pk/category/dairy',
-      img: 'https://v2.metro-online.pk/CMS/5234f920-56d0-4cf8-a2b8-05c5141d54a0.jpeg',
+      href: '/category/dairy-eggs',
+      img: '/banners/tile-dairy.webp',
     },
     {
       title: 'Snacks',
-      href: 'https://www.metro-online.pk/category/grocery/snacks',
-      img: 'https://v2.metro-online.pk/CMS/047c5432-68bc-4dc6-868d-567a74996bac.jpeg',
+      href: '/category/snacks-confectionery',
+      img: '/banners/tile-snacks.webp',
     },
     {
       title: 'Beverages',
-      href: 'https://www.metro-online.pk/store/beverages/soft-drinks',
-      img: 'https://v2.metro-online.pk/CMS/b4de51f1-a467-4c4c-8652-d4ea16c198df.jpeg',
+      href: '/category/beverages?sub=soft-drinks',
+      img: '/banners/tile-beverages.webp',
     },
   ];
 
@@ -37,10 +39,10 @@ export default function CategoryBannerSection() {
       <div className="cat-banner-section">
         <div className="cat-banner-grid">
           {tiles.map((tile) => (
-            <a key={tile.title} href={tile.href} className="cat-banner-tile">
+            <Link key={tile.title} to={tile.href} className="cat-banner-tile">
               <img src={tile.img} alt={tile.title} className="cat-banner-img" loading="lazy" />
               <span className="cat-banner-label">{tile.title}</span>
-            </a>
+            </Link>
           ))}
         </div>
       </div>

@@ -1,46 +1,47 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const slides = [
   {
     id: 2,
-    href: 'https://www.metro-online.pk/brand/coca-cola',
-    img: 'https://prodimages.metro-online.pk/Misc/a16d45ac-2afb-4f4a-9080-bcde7a3d1a22.jpeg',
+    href: '/category/beverages?sub=soft-drinks',
+    img: '/banners/hero-soft-drinks.webp',
     alt: 'Coca Cola',
   },
   {
     id: 3,
-    href: 'https://www.metro-online.pk/category/beverages',
-    img: 'https://v2.metro-online.pk/CMS/cea246db-104f-4619-b642-b71a9be57d9b.jpeg',
+    href: '/category/beverages',
+    img: '/banners/hero-beverages.webp',
     alt: 'Beverages',
   },
   {
     id: 4,
-    href: 'https://www.metro-online.pk/category/dairy',
-    img: 'https://v2.metro-online.pk/CMS/94de7ef7-0a53-491e-bd58-3a6a92bb8a6a.jpeg',
+    href: '/category/dairy-eggs',
+    img: '/banners/hero-dairy.webp',
     alt: 'Dairy',
   },
   {
     id: 5,
-    href: 'https://www.metro-online.pk/category/frozen-food/frozen-ready-to-cook',
-    img: 'https://v2.metro-online.pk/CMS/cbdcd069-9a90-4b8b-b9da-58a1cb2c2f01.jpeg',
+    href: '/category/frozen-foods?sub=frozen-snacks',
+    img: '/banners/hero-frozen.webp',
     alt: 'Frozen Food',
   },
   {
     id: 6,
-    href: 'https://www.metro-online.pk/category/cooking-essentials/commodities',
-    img: 'https://v2.metro-online.pk/CMS/e7a5d4d4-492d-4545-aa9f-8c805fadbbfb.jpeg',
+    href: '/category/food-grocery',
+    img: '/banners/hero-grocery.webp',
     alt: 'Commodities',
   },
   {
     id: 7,
-    href: 'https://www.metro-online.pk/category/grocery/snacks',
-    img: 'https://v2.metro-online.pk/CMS/7ec17693-22b6-4af7-b44e-ca33d9688c1e.jpeg',
+    href: '/category/snacks-confectionery',
+    img: '/banners/hero-snacks.webp',
     alt: 'Snacks',
   },
   {
     id: 8,
-    href: 'https://www.metro-online.pk/category/grocery/tea-and-coffee',
-    img: 'https://v2.metro-online.pk/CMS/af8f0f78-3312-4507-9e99-f1604f368756.jpeg',
+    href: '/category/beverages?sub=tea',
+    img: '/banners/hero-tea.webp',
     alt: 'Tea and Coffee',
   },
 ];
@@ -59,14 +60,14 @@ export default function HeroBanner() {
     <>
       <div className="hero">
         {slides.map((slide, i) => (
-          <a
+          <Link
             key={slide.id}
-            href={slide.href}
+            to={slide.href}
             className={`hero-slide${i === current ? ' hero-slide--active' : ''}`}
             tabIndex={i === current ? 0 : -1}
           >
             <img src={slide.img} alt={slide.alt} className="hero-img" />
-          </a>
+          </Link>
         ))}
 
         <div className="hero-dots">

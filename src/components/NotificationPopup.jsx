@@ -82,13 +82,13 @@ export default function NotificationPopup() {
           border-radius: 5px;
           font-size: 14px;
           font-weight: 600;
-          color: var(--metro-blue);
+          color: var(--store-blue);
           background: #fff;
           cursor: pointer;
           font-family: inherit;
           transition: border-color 0.2s;
         }
-        .notif-no:hover { border-color: var(--metro-blue); }
+        .notif-no:hover { border-color: var(--store-blue); }
         .notif-yes {
           flex: 1;
           padding: 9px 0;
@@ -97,12 +97,12 @@ export default function NotificationPopup() {
           font-size: 14px;
           font-weight: 600;
           color: #fff;
-          background: var(--metro-blue);
+          background: var(--store-blue);
           cursor: pointer;
           font-family: inherit;
           transition: background 0.2s;
         }
-        .notif-yes:hover { background: var(--metro-dark-blue); }
+        .notif-yes:hover { background: var(--store-dark-blue); }
       `}</style>
     </>
   );

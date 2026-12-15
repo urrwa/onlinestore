@@ -219,19 +219,19 @@ export default function CartSidebar({ open, onClose }) {
           transition: background 0.2s;
         }
         .cart-checkout-btn:hover { background: #990000; }
-        .metro-qty-count {
+        .store-qty-count {
           font-size: 14px;
           font-weight: 700;
           color: #333;
           min-width: 20px;
           text-align: center;
         }
-        .metro-qty-plus {
+        .store-qty-plus {
           background: #CC0000;
           color: #fff;
           border-color: #CC0000;
         }
-        .metro-qty-plus:hover { background: #990000; border-color: #990000; }
+        .store-qty-plus:hover { background: #990000; border-color: #990000; }
       `}</style>
     </>
   );

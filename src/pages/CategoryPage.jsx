@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, useSearchParams, Link } from 'react-router-dom';
 import { getCategoryBySlug, siteCategories } from '../data/siteCategories';
 import { realProducts } from '../data/realProducts';
 import { categoryBrands } from '../data/categoryBrands';
@@ -69,7 +69,8 @@ const SORTS = {
 export default function CategoryPage() {
   const { slug } = useParams();
   const category = getCategoryBySlug(slug);
-  const [activeSub, setActiveSub] = useState('all');
+  const [searchParams] = useSearchParams();
+  const [activeSub, setActiveSub] = useState(searchParams.get('sub') || 'all');
   const [sort, setSort] = useState('relevance');
   const [dealsOnly, setDealsOnly] = useState(false);
   const [maxPrice, setMaxPrice] = useState(null);
