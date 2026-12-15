@@ -1,14 +1,14 @@
 import { Link } from 'react-router-dom';
 import { useCart } from '../CartContext';
 
-// Fresh Food — from Metro API (store=10)
+// Fresh Food
 const products = [
-  { id: 'ff1', name: 'Chicken Mince (Qeema) Per 250GM', price: 287, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620195-0-M.jpg' },
-  { id: 'ff2', name: 'Mutton Mince (Qeema) Per 250GM', price: 750, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12620063-0-M.jpg' },
-  { id: 'ff3', name: 'Mutton Mix Per 250GM', price: 675, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12621010-0-M.jpg' },
-  { id: 'ff4', name: 'Red Snapper Fish Piece (2-4 Kg Approx)', price: 1649, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12624598-0-M.jpg' },
-  { id: 'ff5', name: 'Queen Fish Per KG', price: 949, imageURL: 'https://prodimages.metro-online.pk/products_images_new/12630965-0-M.jpg' },
-  { id: 'ff6', name: 'Oranges (Fruiter) Per KG', price: 30, imageURL: 'https://prodimages.metro-online.pk/Products/1701951396755.jpg' },
+  { id: 'ff1', name: 'Chicken Mince (Qeema) Per 250GM', price: 287, imageURL: '/products/12620195-0-M.webp' },
+  { id: 'ff2', name: 'Mutton Mince (Qeema) Per 250GM', price: 750, imageURL: '/products/12620063-0-M.webp' },
+  { id: 'ff3', name: 'Mutton Mix Per 250GM', price: 675, imageURL: '/products/12621010-0-M.webp' },
+  { id: 'ff4', name: 'Red Snapper Fish Piece (2-4 Kg Approx)', price: 1649, imageURL: '/products/12624598-0-M.webp' },
+  { id: 'ff5', name: 'Queen Fish Per KG', price: 949, imageURL: '/products/12630965-0-M.webp' },
+  { id: 'ff6', name: 'Oranges (Fruiter) Per KG', price: 30, imageURL: '/products/1701951396755.webp' },
 ];
 const sideImage = '/banners/side-fresh-food.webp';
 const sectionTitle = 'Fresh Food';

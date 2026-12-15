@@ -41,10 +41,10 @@ export const siteCategories = [
     twemoji: '1f6d2',
     image: '/icons/grocery-food.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1759917691459.jpg',
+      left: '/products/1759917691459.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12635872-0-M.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/12641324-0-M.jpg',
+        '/products/12635872-0-M.webp',
+        '/products/12641324-0-M.webp',
       ],
     },
     subcategories: [
@@ -68,10 +68,10 @@ export const siteCategories = [
     twemoji: '1f95b',
     image: '/icons/dairy-eggs.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1745402441148.jpg',
+      left: '/products/1745402441148.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12620955-0-M.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/12622529-0-M.jpg',
+        '/products/12620955-0-M.webp',
+        '/products/12622529-0-M.webp',
       ],
     },
     subcategories: [
@@ -89,10 +89,10 @@ export const siteCategories = [
     twemoji: '1f35e',
     image: '/icons/bakery.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1759493297295.jpg',
+      left: '/products/1759493297295.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12620057-0-M.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/12620198-0-M.jpg',
+        '/products/12620057-0-M.webp',
+        '/products/12620198-0-M.webp',
       ],
     },
     subcategories: [
@@ -109,10 +109,10 @@ export const siteCategories = [
     twemoji: '2744',
     image: '/icons/frozen-items.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1705316160076.jpg',
+      left: '/products/1705316160076.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12628366-0-M.jpg',
-        'https://prodimages.metro-online.pk/Products/1739877608030.jpg',
+        '/products/12628366-0-M.webp',
+        '/products/1739877608030.webp',
       ],
     },
     subcategories: [
@@ -130,10 +130,10 @@ export const siteCategories = [
     twemoji: '1f9c3',
     image: '/icons/beverages.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1711519012118.jpg',
+      left: '/products/1711519012118.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12635520-0-M.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/12620540-0-M.jpg',
+        '/products/12635520-0-M.webp',
+        '/products/12620540-0-M.webp',
       ],
     },
     subcategories: [
@@ -156,10 +156,10 @@ export const siteCategories = [
     twemoji: '1f37f',
     image: '/icons/snacks-confectionery.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/324227.webp',
+      left: '/products/324227.webp',
       right: [
-        'https://prodimages.metro-online.pk/Products/339516.webp',
-        'https://prodimages.metro-online.pk/Products/1690903408045.jpg',
+        '/products/339516.webp',
+        '/products/1690903408045.webp',
       ],
     },
     subcategories: [
@@ -179,10 +179,10 @@ export const siteCategories = [
     twemoji: '1faa5',
     image: '/icons/personal-care.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/330121.webp',
+      left: '/products/330121.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12632491-0-M.jpg',
-        'https://prodimages.metro-online.pk/Products/1732173702762.jpg',
+        '/products/12632491-0-M.webp',
+        '/products/1732173702762.webp',
       ],
     },
     subcategories: [
@@ -205,10 +205,10 @@ export const siteCategories = [
     twemoji: '1f9f4',
     image: '/icons/home-cleaning.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1704709253773.jpg',
+      left: '/products/1704709253773.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12625283-0-M.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/12623821-0-M.jpg',
+        '/products/12625283-0-M.webp',
+        '/products/12623821-0-M.webp',
       ],
     },
     subcategories: [
@@ -229,10 +229,10 @@ export const siteCategories = [
     twemoji: '1f37c',
     image: '/icons/baby-care.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1713432707995.jpg',
+      left: '/products/1713432707995.webp',
       right: [
-        'https://prodimages.metro-online.pk/Products/333253.webp',
-        'https://prodimages.metro-online.pk/Products/325778.webp',
+        '/products/333253.webp',
+        '/products/325778.webp',
       ],
     },
     subcategories: [
@@ -251,10 +251,10 @@ export const siteCategories = [
     twemoji: '1f373',
     image: '/icons/home-kitchen.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1700561840887.jpg',
+      left: '/products/1700561840887.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12629276-0-M.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/12629346-0-M.jpg',
+        '/products/12629276-0-M.webp',
+        '/products/12629346-0-M.webp',
       ],
     },
     subcategories: [
@@ -274,10 +274,10 @@ export const siteCategories = [
     twemoji: '270f',
     image: '/icons/stationery-school-supplies.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/products_images_new/12640504-0-M.jpg',
+      left: '/products/12640504-0-M.webp',
       right: [
-        'https://prodimages.metro-online.pk/products_images_new/12640507-0-M.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/12634039-0-M.jpg',
+        '/products/12640507-0-M.webp',
+        '/products/12634039-0-M.webp',
       ],
     },
     subcategories: [
@@ -317,10 +317,10 @@ export const siteCategories = [
     twemoji: '1f3a7',
     image: '/icons/tech-essentials.png',
     heroImages: {
-      left: 'https://prodimages.metro-online.pk/Products/1717591703300.jpg',
+      left: '/products/1717591703300.webp',
       right: [
-        'https://prodimages.metro-online.pk/Products/331218.jpg',
-        'https://prodimages.metro-online.pk/products_images_new/336792.jpeg',
+        '/products/331218.webp',
+        '/products/336792.webp',
       ],
     },
     subcategories: [
