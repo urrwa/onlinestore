@@ -3,9 +3,13 @@
 
 const ORDERS_KEY = 'ism_orders_v1';
 
+// Same format the server uses: ISM-YYMMDD-NNNNN (date in Pakistan time).
+// Only used when the order could not be sent to the server.
 const generateOrderId = () => {
-  const n = Math.floor(100000 + Math.random() * 900000);
-  return `ISM-${n}`;
+  const d = new Date(Date.now() + 5 * 60 * 60 * 1000);
+  const date = d.toISOString().slice(2, 10).replace(/-/g, '');
+  const n = Math.floor(10000 + Math.random() * 90000);
+  return `ISM-${date}-${n}`;
 };
 
 export function saveOrder(order) {

@@ -6,6 +6,7 @@ import { saveOrder } from '../data/orders';
 
 const DELIVERY_FEE = 150;
 const FREE_DELIVERY_THRESHOLD = 2500;
+const STORE_PHONE = '0322 7979588';
 
 export default function CheckoutPage() {
   const { cart, addToCart, removeFromCart, totalItems, totalPrice, clearCart } = useCart();
@@ -15,12 +16,14 @@ export default function CheckoutPage() {
   const [form, setForm] = useState({
     fullName: '',
     phone: '',
+    email: '',
     address: '',
     city: 'Faisalabad',
     paymentMethod: 'cod',
   });
   const [errors, setErrors] = useState({});
   const [placing, setPlacing] = useState(false);
+  const [orderError, setOrderError] = useState('');
 
   const deliveryFee = totalPrice >= FREE_DELIVERY_THRESHOLD || totalPrice === 0 ? 0 : DELIVERY_FEE;
   const grandTotal = totalPrice + deliveryFee;
@@ -31,49 +34,85 @@ export default function CheckoutPage() {
     const next = {};
     if (!form.fullName.trim()) next.fullName = 'Full name is required';
     if (!/^0?3\d{9}$/.test(form.phone.replace(/[\s-]/g, ''))) next.phone = 'Enter a valid Pakistani mobile number (e.g. 03001234567)';
+    if (form.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) next.email = 'Enter a valid email address, or leave it empty';
     if (!form.address.trim() || form.address.trim().length < 10) next.address = 'Enter your complete delivery address';
     if (!form.city.trim()) next.city = 'City is required';
     setErrors(next);
     return Object.keys(next).length === 0;
   };
 
-  const handlePlaceOrder = (e) => {
+  // Saves the order in this browser (for the confirmation page), then clears
+  // the cart, lowers stock and opens the confirmation page.
+  const finishOrder = (order) => {
+    const saved = saveOrder(order);
+    decrementStock(cart.map((i) => ({ id: i.id, qty: i.qty })));
+    clearCart();
+    navigate(`/order-confirmation/${saved.id}`);
+  };
+
+  const handlePlaceOrder = async (e) => {
     e.preventDefault();
-    if (cart.length === 0) return;
+    if (cart.length === 0 || placing) return;
     if (!validate()) return;
 
     setPlacing(true);
+    setOrderError('');
 
-    const order = saveOrder({
-      items: cart.map((i) => ({
-        id: i.id,
-        name: i.name,
-        price: i.price,
-        qty: i.qty,
-        image: i.image || null,
-      })),
-      customer: {
-        fullName: form.fullName.trim(),
-        phone: form.phone.trim(),
-        address: form.address.trim(),
-        city: form.city.trim(),
-      },
-      paymentMethod: form.paymentMethod,
-      subtotal: totalPrice,
-      deliveryFee,
-      total: grandTotal,
-    });
+    const customer = {
+      fullName: form.fullName.trim(),
+      phone: form.phone.trim(),
+      email: form.email.trim(),
+      address: form.address.trim(),
+      city: form.city.trim(),
+    };
 
-    const itemsForStock = cart.map((i) => ({ id: i.id, qty: i.qty }));
+    // Send the order to the store: the server gives it its order number and
+    // emails the store (and the customer, if they gave an email).
+    let res = null;
+    let data = {};
+    try {
+      res = await fetch('/api/orders', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          items: cart.map((i) => ({ id: i.id, qty: i.qty })),
+          customer,
+          paymentMethod: form.paymentMethod,
+        }),
+      });
+      data = await res.json().catch(() => ({}));
+    } catch {
+      setOrderError(`Could not reach the store. Check your internet and try again, or call us on ${STORE_PHONE}.`);
+      setPlacing(false);
+      return;
+    }
 
-    // Tiny delay so "Placing Order…" is visible, then clear the cart and
-    // reduce inventory right before navigating away — this avoids a flash
-    // of an empty cart on this page while still on it.
-    setTimeout(() => {
-      decrementStock(itemsForStock);
-      clearCart();
-      navigate(`/order-confirmation/${order.id}`);
-    }, 400);
+    if (res.ok && data.order) {
+      const images = new Map(cart.map((i) => [String(i.id), i.image || i.imageURL || null]));
+      finishOrder({
+        ...data.order,
+        items: data.order.items.map((i) => ({ ...i, image: images.get(String(i.id)) || null })),
+        customerEmailSent: data.customerEmailSent,
+      });
+      return;
+    }
+
+    // Order email not set up on the server yet (or no server, e.g. when
+    // running the site locally): keep the order in this browser only, as before.
+    if (data.code === 'not_configured' || res.status === 404) {
+      finishOrder({
+        items: cart.map((i) => ({ id: i.id, name: i.name, price: i.price, qty: i.qty, image: i.image || i.imageURL || null })),
+        customer,
+        paymentMethod: form.paymentMethod,
+        subtotal: totalPrice,
+        deliveryFee,
+        total: grandTotal,
+      });
+      return;
+    }
+
+    setOrderError(data.error || `Could not place your order. Please try again, or call us on ${STORE_PHONE}.`);
+    setPlacing(false);
   };
 
   if (cart.length === 0 && !placing) {
@@ -125,6 +164,18 @@ export default function CheckoutPage() {
                   placeholder="03001234567"
                 />
                 {errors.phone && <span className="checkout-error">{errors.phone}</span>}
+              </div>
+              <div className="checkout-field">
+                <label htmlFor="email">Email (optional)</label>
+                <input
+                  id="email"
+                  type="email"
+                  value={form.email}
+                  onChange={updateField('email')}
+                  placeholder="you@example.com"
+                />
+                <span className="checkout-hint">We'll email your order confirmation here</span>
+                {errors.email && <span className="checkout-error">{errors.email}</span>}
               </div>
               <div className="checkout-field">
                 <label htmlFor="address">Complete Address</label>
@@ -224,6 +275,7 @@ export default function CheckoutPage() {
               <span>Total</span>
               <span>PKR {grandTotal.toLocaleString()}</span>
             </div>
+            {orderError && <p className="checkout-error checkout-order-error" role="alert">{orderError}</p>}
             <button type="submit" className="checkout-place-btn" disabled={placing}>
               {placing ? 'Placing Order…' : 'Place Order'}
             </button>
@@ -327,6 +379,15 @@ const pageStyles = `
     font-size: 11.5px;
     color: #CC0000;
     font-weight: 600;
+  }
+  .checkout-hint {
+    font-size: 11.5px;
+    color: #888;
+  }
+  .checkout-order-error {
+    display: block;
+    margin: 10px 0 0;
+    font-size: 13px;
   }
   .checkout-payment-option {
     display: flex;

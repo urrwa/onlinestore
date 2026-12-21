@@ -1,28 +1,8 @@
 import { Link } from 'react-router-dom';
 import { useCart } from '../CartContext';
+import { homeProducts } from '../data/homeProducts';
 
-const products = [
-  { id: 'exp1', name: 'Peek Freans Rio Strawberry And Vanilla Ticky Pack', price: 236, imageURL: '/products/12621709-0-M.webp' },
-  { id: 'exp2', name: 'Nexton Baby Jelly Mild Fragranced', price: 615, imageURL: '/products/333253.webp' },
-  { id: 'exp3', name: 'Ok Methi Khushak 50GM', price: 39, imageURL: '/products/12620793-0-M.webp' },
-  { id: 'exp4', name: 'Goodcare Nat Diaper Jumbo Medium', price: 2650, imageURL: '/products/1713432707995.webp' },
-  { id: 'exp5', name: 'Dasani Water 1.5L', price: 549, imageURL: '/products/12625463-0-M.webp' },
-  { id: 'exp6', name: 'Falak Easy Cook Sella Rice 25 Kg', price: 10465, imageURL: '/products/12639603-0-M.webp' },
-  { id: 'exp7', name: 'Nexton Baby Powder', price: 520, imageURL: '/products/325778.webp' },
-  { id: 'exp8', name: 'Peek Freans Lemon Sandwich', price: 393, imageURL: '/products/1724317402624.webp' },
-  { id: 'exp9', name: 'Dalda Cooking Oil 5LTR', price: 3130, imageURL: '/products/12621419-0-M.webp' },
-  { id: 'exp10', name: 'Garnier Hair Color 7.1 Ash Blond', price: 1080, imageURL: '/products/12622892-0-M.webp' },
-  { id: 'exp11', name: 'Tresemme Bond Plex & Repair Shampoo 360Ml', price: 980, imageURL: '/products/1733989771666.webp' },
-  { id: 'exp12', name: 'Cerelac Nature Pomegranate', price: 1280, imageURL: '/products/312877.webp' },
-  { id: 'exp13', name: 'Nana Smarty Diapers Megapack X-large', price: 2400, imageURL: '/products/product7.webp' },
-  { id: 'exp14', name: 'National Chilli Garlic 500 GM', price: 239, imageURL: '/products/12621084-0-M.webp' },
-  { id: 'exp15', name: 'Capri Soap White 120GM', price: 145, imageURL: '/products/12621655-0-M.webp' },
-  { id: 'exp16', name: "L'Oreal Color Protect Conditioner", price: 540, imageURL: '/products/12627619-0-M.webp' },
-  { id: 'exp17', name: 'Nexton Lotion White', price: 463, imageURL: '/products/327925.webp' },
-  { id: 'exp18', name: 'Sensodyne Complete Protection', price: 535, imageURL: '/products/pk_pim_331736001001_01.webp' },
-  { id: 'exp19', name: 'Brite Max Power Detergent Powder', price: 608, imageURL: '/products/1704709253773.webp' },
-  { id: 'exp20', name: 'Wah Potato Sticks Black Pepper', price: 247, imageURL: '/products/1752485555966.webp' },
-];
+const products = homeProducts['explore-more'];
 
 function ProductCard({ product }) {
   const { cart, addToCart, removeFromCart } = useCart();
