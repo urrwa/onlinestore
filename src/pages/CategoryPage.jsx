@@ -1,9 +1,20 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useParams, useSearchParams, Link } from 'react-router-dom';
 import { getCategoryBySlug, siteCategories } from '../data/siteCategories';
 import { realProducts } from '../data/realProducts';
 import { categoryBrands } from '../data/categoryBrands';
 import ProductCard from '../components/ProductCard';
+
+// Extra products from Alfatah's catalogue, one JSON file per category in
+// src/data/alfatah/. Each file is loaded only when its category is opened.
+const alfatahFiles = import.meta.glob('../data/alfatah/*.json');
+const loadAlfatah = (slug) => {
+  const loader = alfatahFiles[`../data/alfatah/${slug}.json`];
+  return loader ? loader().then((m) => m.default) : Promise.resolve({});
+};
+
+const PAGE_SIZE = 48;
+const nameKey = (n) => n.toLowerCase().replace(/[^a-z0-9]/g, '');
 
 // Builds the product grid for a category: real sourced products (name,
 // price, photo) where we have them for a subcategory, falling back to the
@@ -20,18 +31,21 @@ const placeholderItem = (category, sub, i) => {
   };
 };
 
-const categoryProducts = (category) => {
+const categoryProducts = (category, extra = {}) => {
   const subs = category.subcategories.length ? category.subcategories : [{ slug: 'general', name: category.name }];
   const realForCategory = realProducts[category.slug] || {};
 
   return subs.flatMap((sub) => {
-    const real = realForCategory[sub.slug];
-    if (real && real.length) {
-      return real.map((p, i) => ({
+    const real = realForCategory[sub.slug] || [];
+    const seen = new Set(real.map((p) => nameKey(p.name)));
+    const more = (extra[sub.slug] || []).filter((p) => !seen.has(nameKey(p.name)));
+    const list = [...real, ...more];
+    if (list.length) {
+      return list.map((p, i) => ({
         id: `${category.slug}-${sub.slug}-${i}`,
         name: p.name,
         price: p.price,
-        originalPrice: null,
+        originalPrice: p.originalPrice ?? null,
         weight: null,
         image: p.image,
         subcategorySlug: sub.slug,
@@ -74,8 +88,18 @@ export default function CategoryPage() {
   const [sort, setSort] = useState('relevance');
   const [dealsOnly, setDealsOnly] = useState(false);
   const [maxPrice, setMaxPrice] = useState(null);
+  const [extra, setExtra] = useState({});
+  const [shown, setShown] = useState(PAGE_SIZE);
 
-  const allProducts = useMemo(() => (category ? categoryProducts(category) : []), [category]);
+  useEffect(() => {
+    let alive = true;
+    if (category) loadAlfatah(category.slug).then((data) => alive && setExtra(data));
+    return () => { alive = false; };
+  }, [category]);
+
+  useEffect(() => setShown(PAGE_SIZE), [activeSub, sort, dealsOnly, maxPrice]);
+
+  const allProducts = useMemo(() => (category ? categoryProducts(category, extra) : []), [category, extra]);
   const priceCeiling = useMemo(
     () => (allProducts.length ? Math.max(...allProducts.map((p) => p.price)) : 1000),
     [allProducts]
@@ -271,9 +295,14 @@ export default function CategoryPage() {
 
           <div className="catpage-grid">
             {products.length ? (
-              products.map((p) => <ProductCard key={p.id} product={p} />)
+              products.slice(0, shown).map((p) => <ProductCard key={p.id} product={p} />)
             ) : (
               <p className="catpage-empty">No products match these filters.</p>
+            )}
+            {products.length > shown && (
+              <button type="button" className="catpage-more" onClick={() => setShown((n) => n + PAGE_SIZE)}>
+                Show more ({products.length - shown} more)
+              </button>
             )}
           </div>
         </div>
@@ -684,6 +713,20 @@ export default function CategoryPage() {
           gap: 16px;
           align-content: start;
         }
+        .catpage-more {
+          grid-column: 1 / -1;
+          justify-self: center;
+          margin: 12px 0 4px;
+          padding: 12px 28px;
+          border: 2px solid #CC0000;
+          border-radius: 999px;
+          background: #fff;
+          color: #CC0000;
+          font-weight: 700;
+          font-size: 14px;
+          cursor: pointer;
+        }
+        .catpage-more:hover { background: #CC0000; color: #fff; }
         .catpage-empty {
           grid-column: 1 / -1;
           color: #888;
