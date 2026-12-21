@@ -219,16 +219,6 @@ img {
   text-decoration: line-through;
 }
 
-.store-product-stock {
-  font-size: 11px;
-  color: #2e7d32;
-  margin: 2px 0 0 0;
-  font-weight: 500;
-}
-.store-product-stock.out-of-stock {
-  color: #CC0000;
-}
-
 .store-product-actions {
   display: flex;
   align-items: center;

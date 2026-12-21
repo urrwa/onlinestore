@@ -267,14 +267,6 @@ export default function CategoryPage() {
                 className="catpage-price-slider"
               />
             </div>
-
-            <div className="catpage-filter-group">
-              <span className="catpage-filter-label">Availability</span>
-              <label className="catpage-checkbox">
-                <input type="checkbox" checked readOnly />
-                In Stock
-              </label>
-            </div>
           </aside>
 
           <div className="catpage-grid">

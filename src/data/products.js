@@ -20,7 +20,6 @@ export const freshFoodProducts = [
     image: '/icons.svg',
     category: 'meat',
     unit: '250g',
-    inStock: true,
   },
   {
     id: 2,
@@ -30,7 +29,6 @@ export const freshFoodProducts = [
     image: '/icons.svg',
     category: 'meat',
     unit: '250g',
-    inStock: true,
   },
   {
     id: 3,
@@ -40,7 +38,6 @@ export const freshFoodProducts = [
     image: '/icons.svg',
     category: 'meat',
     unit: '250g',
-    inStock: true,
   },
   {
     id: 4,
@@ -50,7 +47,6 @@ export const freshFoodProducts = [
     image: '/icons.svg',
     category: 'meat',
     unit: 'per kg',
-    inStock: true,
   },
   {
     id: 5,
@@ -60,7 +56,6 @@ export const freshFoodProducts = [
     image: '/icons.svg',
     category: 'meat',
     unit: 'per kg',
-    inStock: true,
   },
   {
     id: 6,
@@ -70,7 +65,6 @@ export const freshFoodProducts = [
     image: '/icons.svg',
     category: 'fruits-vegetables',
     unit: '250g',
-    inStock: true,
   },
 ];
 

@@ -56,11 +56,6 @@ export function ProductCard({ product }) {
             <span className="store-product-original">PKR {product.originalPrice.toLocaleString()}</span>
           )}
         </div>
-        {product.stock && (
-          <p className={`store-product-stock${product.stock.toLowerCase().includes('out') ? ' out-of-stock' : ''}`}>
-            {product.stock.toLowerCase().includes('out') ? '✕ Out of Stock' : `✓ ${product.stock}`}
-          </p>
-        )}
         <div className="store-product-actions">
           {qty > 0 ? (
             <>
