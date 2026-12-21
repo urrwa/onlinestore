@@ -27,6 +27,9 @@ export default function OrderConfirmationPage() {
         <h1 className="oc-title">Order Placed Successfully!</h1>
         <p className="oc-sub">
           Thank you, {order.customer.fullName.split(' ')[0]}! Your order has been received and is being processed.
+          {order.customerEmailSent && order.customer.email && (
+            <> A confirmation has been sent to <strong>{order.customer.email}</strong>.</>
+          )}
         </p>
 
         <div className="oc-card">

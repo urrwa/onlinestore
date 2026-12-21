@@ -1,19 +1,7 @@
 import { BigSection } from './ProductSection';
+import { homeProducts } from '../data/homeProducts';
 
-const products = [
-  { id: 'dry1', name: 'Fine Life UHT Milk', price: 308, originalPrice: 355, weight: '1 Litre', stock: 'Many in stock', imageURL: '/products/1745402441148.webp' },
-  { id: 'dry2', name: 'Fine Life UHT Milk 12 Pack', price: 3699, weight: '1L x12', stock: 'In Stock', imageURL: '/products/1780646139430.webp' },
-  { id: 'dry3', name: 'Milkfields UHT Milk', price: 336, weight: '1 Litre', stock: 'Many in stock', imageURL: '/products/12639223-0-M.webp' },
-  { id: 'dry4', name: "Adam's Plain Yogurt", price: 250, weight: '400g', stock: 'In Stock', imageURL: '/products/12620955-0-M.webp' },
-  { id: 'dry5', name: 'Haleeb Cream', price: 220, originalPrice: 260, weight: '200ml', stock: 'In Stock', imageURL: '/products/12621241-0-M.webp' },
-  { id: 'dry6', name: 'Adam Cheddar Slices', price: 655, weight: '200g', stock: 'In Stock', imageURL: '/products/12622529-0-M.webp' },
-  { id: 'dry7', name: 'Nestle Nesquik Chocolate Milk', price: 419, weight: '1 Litre', stock: 'In Stock', imageURL: '/products/1745402441148.webp' },
-  { id: 'dry8', name: 'Haleeb Full Cream Milk', price: 325, originalPrice: 375, weight: '1 Litre', stock: 'Many in stock', imageURL: '/products/12639223-0-M.webp' },
-  { id: 'dry9', name: 'Blue Band Butter', price: 749, weight: '400g', stock: 'In Stock', imageURL: '/products/12621241-0-M.webp' },
-  { id: 'dry10', name: 'Olpers Cream x6', price: 749, weight: '200ml x6', stock: 'In Stock', imageURL: '/products/1780646139430.webp' },
-  { id: 'dry11', name: 'Britannia Cheese Slices', price: 585, weight: '200g', stock: 'In Stock', imageURL: '/products/12622529-0-M.webp' },
-  { id: 'dry12', name: 'Desi Dahi Plain Yogurt', price: 189, weight: '400g', stock: 'Many in stock', imageURL: '/products/12620955-0-M.webp' },
-];
+const products = homeProducts['dairy'];
 
 export default function DairySection() {
   return (
