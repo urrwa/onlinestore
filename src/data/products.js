@@ -15,8 +15,7 @@ export const freshFoodProducts = [
   {
     id: 1,
     name: 'Chicken Mince (Qeema) Per 250GM',
-    price: 287,
-    originalPrice: null,
+    price: 293,
     image: '/icons.svg',
     category: 'meat',
     unit: '250g',
@@ -24,8 +23,7 @@ export const freshFoodProducts = [
   {
     id: 2,
     name: 'Mutton Mince (Qeema) Per 250GM',
-    price: 750,
-    originalPrice: null,
+    price: 813,
     image: '/icons.svg',
     category: 'meat',
     unit: '250g',
@@ -33,8 +31,7 @@ export const freshFoodProducts = [
   {
     id: 3,
     name: 'Mutton Mix per 250GM',
-    price: 675,
-    originalPrice: null,
+    price: 813,
     image: '/icons.svg',
     category: 'meat',
     unit: '250g',
