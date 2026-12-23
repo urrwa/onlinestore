@@ -5,7 +5,7 @@ const products = [
   { id: 'exp1', name: 'Peek Freans Rio Strawberry And Vanilla Ticky Pack', price: 236, imageURL: '/products/12621709-0-M.webp' },
   { id: 'exp2', name: 'Nexton Baby Jelly Mild Fragranced', price: 495, imageURL: '/products/333253.webp' },
   { id: 'exp3', name: 'Ok Methi Khushak 50GM', price: 39, imageURL: '/products/12620793-0-M.webp' },
-  { id: 'exp4', name: 'Goodcare Nat Diaper Jumbo Medium', price: 2250, originalPrice: 2595, imageURL: '/products/1713432707995.webp' },
+  { id: 'exp4', name: 'Goodcare Nat Diaper Jumbo Medium', price: 2250, imageURL: '/products/1713432707995.webp' },
   { id: 'exp5', name: 'Dasani Water 1.5L', price: 450, imageURL: '/products/12625463-0-M.webp' },
   { id: 'exp6', name: 'Falak Easy Cook Sella Rice 25 Kg', price: 10465, imageURL: '/products/12639603-0-M.webp' },
   { id: 'exp7', name: 'Nexton Baby Powder', price: 520, imageURL: '/products/325778.webp' },
@@ -19,8 +19,8 @@ const products = [
   { id: 'exp15', name: 'Capri Soap White 120GM', price: 150, imageURL: '/products/12621655-0-M.webp' },
   { id: 'exp16', name: "L'Oreal Color Protect Conditioner", price: 465, imageURL: '/products/12627619-0-M.webp' },
   { id: 'exp17', name: 'Nexton Lotion White', price: 463, imageURL: '/products/327925.webp' },
-  { id: 'exp18', name: 'Sensodyne Complete Protection', price: 553, originalPrice: 595, imageURL: '/products/pk_pim_331736001001_01.webp' },
-  { id: 'exp19', name: 'Brite Max Power Detergent Powder', price: 570, originalPrice: 595, imageURL: '/products/1704709253773.webp' },
+  { id: 'exp18', name: 'Sensodyne Complete Protection', price: 553, imageURL: '/products/pk_pim_331736001001_01.webp' },
+  { id: 'exp19', name: 'Brite Max Power Detergent Powder', price: 570, imageURL: '/products/1704709253773.webp' },
   { id: 'exp20', name: 'Wah Potato Sticks Black Pepper', price: 247, imageURL: '/products/1752485555966.webp' },
 ];
 

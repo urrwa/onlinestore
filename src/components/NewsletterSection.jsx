@@ -17,7 +17,7 @@ export default function NewsletterSection() {
         <div className="newsletter-inner">
           <div className="newsletter-text">
             <h2 className="newsletter-title">SUBSCRIBE TO OUR NEWSLETTER!</h2>
-            <p className="newsletter-desc">Subscribe to stay updated with latest grocery and electronics offers.</p>
+            <p className="newsletter-desc">Subscribe to hear about new products in our store.</p>
           </div>
           {submitted ? (
             <div className="newsletter-thanks">Thank you for subscribing!</div>

@@ -14,7 +14,6 @@ const placeholderItem = (category, sub, i) => {
     id: `${category.slug}-${sub.slug}-ph-${i}`,
     name: `${sub.name} Item ${i + 1}`,
     price,
-    originalPrice: i % 3 === 0 ? price + 50 : null,
     weight: 'Standard pack',
     subcategorySlug: sub.slug,
   };
@@ -31,7 +30,6 @@ const categoryProducts = (category) => {
         id: `${category.slug}-${sub.slug}-${i}`,
         name: p.name,
         price: p.price,
-        originalPrice: null,
         weight: null,
         image: p.image,
         subcategorySlug: sub.slug,
@@ -72,7 +70,6 @@ export default function CategoryPage() {
   const [searchParams] = useSearchParams();
   const [activeSub, setActiveSub] = useState(searchParams.get('sub') || 'all');
   const [sort, setSort] = useState('relevance');
-  const [dealsOnly, setDealsOnly] = useState(false);
   const [maxPrice, setMaxPrice] = useState(null);
 
   const allProducts = useMemo(() => (category ? categoryProducts(category) : []), [category]);
@@ -107,7 +104,6 @@ export default function CategoryPage() {
 
   const products = allProducts
     .filter((p) => activeSub === 'all' || p.subcategorySlug === activeSub)
-    .filter((p) => !dealsOnly || p.originalPrice)
     .filter((p) => p.price <= effectiveMax)
     .sort(SORTS[sort].fn);
 
@@ -152,7 +148,7 @@ export default function CategoryPage() {
           )}
         </div>
 
-        {/* Promotional ad banner — store-wide messaging, not fake discounts */}
+        {/* Promotional ad banner — store-wide messaging */}
         <div className="catpage-ad-banner">
           <div className="catpage-ad-text">
             <span className="catpage-ad-kicker">Imran Super Mart Promise</span>
@@ -240,18 +236,6 @@ export default function CategoryPage() {
         <div className="catpage-layout">
           <aside className="catpage-filters">
             <h2>Filters</h2>
-
-            <div className="catpage-filter-group">
-              <span className="catpage-filter-label">Deals</span>
-              <label className="catpage-checkbox">
-                <input
-                  type="checkbox"
-                  checked={dealsOnly}
-                  onChange={(e) => setDealsOnly(e.target.checked)}
-                />
-                On sale
-              </label>
-            </div>
 
             <div className="catpage-filter-group">
               <span className="catpage-filter-label">
@@ -664,14 +648,6 @@ export default function CategoryPage() {
           display: block;
           margin-top: 2px;
           font-size: 13px;
-        }
-        .catpage-checkbox {
-          display: flex;
-          align-items: center;
-          gap: 8px;
-          font-size: 13px;
-          color: #444;
-          cursor: pointer;
         }
         .catpage-price-slider {
           width: 100%;

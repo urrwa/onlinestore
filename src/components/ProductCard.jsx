@@ -4,18 +4,10 @@ export default function ProductCard({ product }) {
   const { cart, addToCart, removeFromCart } = useCart();
   const cartItem = cart.find(i => i.id === product.id);
   const qty = cartItem ? cartItem.qty : 0;
-  const discount = product.originalPrice
-    ? Math.round(100 - (product.price / product.originalPrice) * 100)
-    : null;
 
   return (
     <>
       <div className="pcard">
-        {/* Discount badge */}
-        {discount && (
-          <span className="pcard-discount-badge">-{discount}%</span>
-        )}
-
         {/* Left: Info */}
         <div className="pcard-info">
           <span className="pcard-name">{product.name}</span>
@@ -24,9 +16,6 @@ export default function ProductCard({ product }) {
           )}
           <div className="pcard-price-col">
             <span className="pcard-price">PKR {product.price?.toLocaleString()}</span>
-            {product.originalPrice && (
-              <span className="pcard-original">PKR {product.originalPrice?.toLocaleString()}</span>
-            )}
           </div>
           {/* Cart controls — bottom left */}
           <div className="pcard-btn-row">
@@ -94,19 +83,6 @@ export default function ProductCard({ product }) {
           box-shadow: 0 4px 16px rgba(0,0,0,0.10);
         }
 
-        /* Discount badge */
-        .pcard-discount-badge {
-          position: absolute;
-          top: 8px;
-          left: 8px;
-          background: #CC0000;
-          color: #fff;
-          font-size: 10px;
-          font-weight: 700;
-          padding: 2px 6px;
-          border-radius: 3px;
-          z-index: 2;
-        }
 
         /* Left: info */
         .pcard-info {
@@ -141,11 +117,6 @@ export default function ProductCard({ product }) {
           font-size: 16px;
           font-weight: 800;
           color: #1a1a1a;
-        }
-        .pcard-original {
-          font-size: 11px;
-          color: #bbb;
-          text-decoration: line-through;
         }
 
         /* btn bottom of info col */

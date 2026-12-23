@@ -40,9 +40,6 @@ export function ProductCard({ product }) {
   const { cart, addToCart, removeFromCart } = useCart();
   const cartItem = cart.find(i => i.id === product.id);
   const qty = cartItem ? cartItem.qty : 0;
-  const discount = product.originalPrice
-    ? Math.round(100 - (product.price / product.originalPrice) * 100)
-    : null;
 
   return (
     <div className="store-product-card">
@@ -52,9 +49,6 @@ export function ProductCard({ product }) {
         {product.weight && <span className="store-product-weight">{product.weight}</span>}
         <div className="store-product-pricing">
           <span className="store-product-price">PKR {product.price.toLocaleString()}</span>
-          {product.originalPrice && (
-            <span className="store-product-original">PKR {product.originalPrice.toLocaleString()}</span>
-          )}
         </div>
         <div className="store-product-actions">
           {qty > 0 ? (
@@ -69,9 +63,8 @@ export function ProductCard({ product }) {
         </div>
       </div>
 
-      {/* Right: image with optional discount badge */}
+      {/* Right: image */}
       <div className="store-product-img-wrap">
-        {discount && <span className="store-discount-badge">-{discount}%</span>}
         <img src={product.imageURL || product.image} alt={product.name} className="store-product-img" loading="lazy" />
       </div>
     </div>

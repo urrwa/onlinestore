@@ -1,7 +1,7 @@
 import { BigSection } from './ProductSection';
 
 const products = [
-  { id: 'dry1', name: 'Fine Life UHT Milk', price: 308, originalPrice: 355, weight: '1 Litre', imageURL: '/products/1745402441148.webp' },
+  { id: 'dry1', name: 'Fine Life UHT Milk', price: 308, weight: '1 Litre', imageURL: '/products/1745402441148.webp' },
   { id: 'dry2', name: 'Fine Life UHT Milk 12 Pack', price: 3699, weight: '1L x12', imageURL: '/products/1780646139430.webp' },
   { id: 'dry3', name: 'Milkfields UHT Milk', price: 335, weight: '1 Litre', imageURL: '/products/12639223-0-M.webp' },
   { id: 'dry4', name: "Adam's Plain Yogurt", price: 250, weight: '400g', imageURL: '/products/12620955-0-M.webp' },

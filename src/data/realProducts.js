@@ -41,10 +41,10 @@ export const realProducts = {
       { name: 'Fine Life White Sugar 2KG', price: 325, image: '/products/12620079-0-M.webp' },
     ],
     'spices-seasonings': [
-      { name: 'National Biryani Masala 39GM', price: 120, originalPrice: 155, image: '/products/12620343-0-M.webp' },
+      { name: 'National Biryani Masala 39GM', price: 120, image: '/products/12620343-0-M.webp' },
       { name: 'Shan Shahi Haleem Mix 300 GM', price: 350, image: '/products/12621549-0-M.webp' },
       { name: 'National Chaat Masala 100 GM', price: 179, image: '/products/12620139-0-M.webp' },
-      { name: 'National Qorma Masala 43G', price: 120, originalPrice: 155, image: '/products/12620541-0-M.webp' },
+      { name: 'National Qorma Masala 43G', price: 120, image: '/products/12620541-0-M.webp' },
     ],
     'sauces-condiments': [
       { name: 'Shangrila Chinese Sauce Trio Pack 275ML', price: 395, image: '/products/12620527-0-M.webp' },
@@ -55,7 +55,7 @@ export const realProducts = {
     'pasta-noodles': [
       { name: 'Crispo Macaroni Twist 400 GM', price: 199, image: '/products/12621455-0-M.webp' },
       { name: 'Crispo Spaghetti 500 GM', price: 255, image: '/products/12620383-0-M.webp' },
-      { name: 'Arbella Fetuccine Pasta 500GM', price: 365, originalPrice: 395, image: '/products/12625811-0-M.webp' },
+      { name: 'Arbella Fetuccine Pasta 500GM', price: 365, image: '/products/12625811-0-M.webp' },
       { name: 'Crispo Macaroni Riggi 400 GM', price: 199, image: '/products/12621258-0-M.webp' },
     ],
     'canned-packaged-food': [
@@ -67,7 +67,7 @@ export const realProducts = {
     'breakfast-spreads': [
       { name: 'Qarshi Jam-e-Shireen 800ML', price: 499, image: '/products/12637641-0-M.webp' },
       { name: 'Shezan Jam Strawberry 440GM', price: 285, image: '/products/12621307-0-M.webp' },
-      { name: 'National Jam Mango 440 GM', price: 275, originalPrice: 330, image: '/products/12620840-0-M.webp' },
+      { name: 'National Jam Mango 440 GM', price: 275, image: '/products/12620840-0-M.webp' },
     ],
     'baking-essentials': [
       { name: 'Bakea Baking Soda 100g', price: 90, image: '/products/12639917-0-M.webp' },
@@ -143,9 +143,9 @@ export const realProducts = {
       { name: 'Dawn Aloo Samosa 480gm', price: 660, image: '/products/12635261-0-M.webp' },
     ],
     'nuggets-fries': [
-      { name: 'Menu Nuggets Polypack 1KG', price: 1260, originalPrice: 1360, image: '/products/12624766-0-M.webp' },
+      { name: 'Menu Nuggets Polypack 1KG', price: 1260, image: '/products/12624766-0-M.webp' },
       { name: 'Mack Frozen Fries 6*6MM 2.5Kg', price: 1450, image: '/products/1690788982587.webp' },
-      { name: 'Mack Fries 9*9 MM 2.5Kg', price: 1345, originalPrice: 1695, image: '/products/1690789002168.webp' },
+      { name: 'Mack Fries 9*9 MM 2.5Kg', price: 1345, image: '/products/1690789002168.webp' },
     ],
     'frozen-meals': [
       { name: "K&N's Wings 1 KG", price: 850, image: '/products/12624515-0-M.webp' },
@@ -161,7 +161,7 @@ export const realProducts = {
 
   beverages: {
     coffee: [
-      { name: 'Nescafe Classic Instant Coffee 50GM', price: 945, originalPrice: 1095, image: '/products/114779.webp' },
+      { name: 'Nescafe Classic Instant Coffee 50GM', price: 945, image: '/products/114779.webp' },
       { name: 'Nescafe Classic Instant Coffee 100GM', price: 1395, image: '/products/114781.webp' },
       { name: 'Nescafe Coffee Jar 200GM', price: 3845, image: '/products/1769577907818.webp' },
       { name: 'Klassno Coffee Original 3 In 1 Box 20 Sachets', price: 1376, image: '/products/1731059094204.webp' },
@@ -291,8 +291,8 @@ export const realProducts = {
       { name: 'Maybelline New York Lifter Glaze Oil Balm 005 Peach Quench', price: 2499, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/p/e/peach-quench.jpg' },
     ],
     'nail-care': [
-      { name: 'Rimmel Super Gel Nail Polish 052 Blue Base 12ml', price: 1070, originalPrice: 2630, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373648-1.webp' },
-      { name: 'Rivaj UK Fashion Fit Nail Color 45', price: 265, originalPrice: 295, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1364361-1.jpg' },
+      { name: 'Rimmel Super Gel Nail Polish 052 Blue Base 12ml', price: 1070, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373648-1.webp' },
+      { name: 'Rivaj UK Fashion Fit Nail Color 45', price: 265, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1364361-1.jpg' },
       { name: 'Flormar Maxi Brush Nail Enamel 412 Sea Foam 11ml', price: 750, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1361086-1.jpg' },
       { name: 'Sweet Face Quick Dry Nail Polish 819 9ml', price: 240, image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1357049-1.jpg' },
     ],
@@ -340,7 +340,7 @@ export const realProducts = {
     ],
     'tissue-paper-products': [
       { name: 'Ok Facial Tissue 150Pcs', price: 220, image: '/products/1706265682999.webp' },
-      { name: 'Rose Petal Pop Up Tissue', price: 240, originalPrice: 250, image: '/products/12624885-0-M.webp' },
+      { name: 'Rose Petal Pop Up Tissue', price: 240, image: '/products/12624885-0-M.webp' },
       { name: 'Ok Party Tissue Pink 500Pcs', price: 199, image: '/products/12623753-0-M.webp' },
       { name: 'Tulip Party Pack Pink 300', price: 185, image: '/products/1705561007598.webp' },
     ],
@@ -369,9 +369,9 @@ export const realProducts = {
       { name: 'Nestle Cerelac Wheat 350GM', price: 865, image: '/products/154577.webp' },
     ],
     diapers: [
-      { name: 'Molfix Jumbo Pack S4', price: 2750, originalPrice: 2945, image: '/products/12632446-0-M.webp' },
-      { name: 'Molfix Jumbo Pack S6 38 Pieces', price: 2750, originalPrice: 2945, image: '/products/1728377226683.webp' },
-      { name: 'Molfix Diaper S5 Megapack', price: 3760, originalPrice: 3995, image: '/products/1730197738022.webp' },
+      { name: 'Molfix Jumbo Pack S4', price: 2750, image: '/products/12632446-0-M.webp' },
+      { name: 'Molfix Jumbo Pack S6 38 Pieces', price: 2750, image: '/products/1728377226683.webp' },
+      { name: 'Molfix Diaper S5 Megapack', price: 3760, image: '/products/1730197738022.webp' },
       { name: 'Fine Life Diaper S4 64Pcs + Cotton Wool Free', price: 1850, image: '/products/1759493677001.webp' },
     ],
     'baby-wipes': [
@@ -423,7 +423,7 @@ export const realProducts = {
     ],
     'home-essentials': [
       { name: 'Broom With Handle Spontex X1', price: 1195, image: '/products/1706168033707.webp' },
-      { name: 'Philips Iron Steam GC 1740 2000W', price: 9405, originalPrice: 9900, image: '/products/320886.webp' },
+      { name: 'Philips Iron Steam GC 1740 2000W', price: 9405, image: '/products/320886.webp' },
     ],
     'cleaning-accessories': [
       { name: 'Max Scrub Scouring Pad with Sponge 3 in1 Large', price: 285, image: '/products/12639155-0-M.webp' },
@@ -462,8 +462,8 @@ export const realProducts = {
   'tech-essentials': {
     batteries: [
       { name: 'Energizer Alkaline Battery Max AA x4+2', price: 1423, image: '/products/12639714-0-M.webp' },
-      { name: 'Battery Alk Energizer AAx8', price: 2079, originalPrice: 2445, image: '/products/12626056-0-M.webp' },
-      { name: 'Battery Alk Energizer AAAx8', price: 2036, originalPrice: 2395, image: '/products/12626059-0-M.webp' },
+      { name: 'Battery Alk Energizer AAx8', price: 2079, image: '/products/12626056-0-M.webp' },
+      { name: 'Battery Alk Energizer AAAx8', price: 2036, image: '/products/12626059-0-M.webp' },
     ],
     'chargers-adapters': [
       { name: 'Dany Charger Rapid R-20', price: 900, image: '/products/331647.webp' },

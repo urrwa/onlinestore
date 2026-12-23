@@ -10,7 +10,7 @@ const products = [
   { id: 'bev7', name: 'Pepsi Bottle', price: 160, weight: '1.5 Litre', imageURL: '/products/12635520-0-M.webp' },
   { id: 'bev8', name: 'Nestle Pure Life Water x6', price: 570, weight: '1.5L x6', imageURL: '/products/12639972-0-M.webp' },
   { id: 'bev9', name: 'Sting Energy Drink', price: 85, weight: '250ml', imageURL: '/products/12620874-0-M.webp' },
-  { id: 'bev10', name: 'Olfrut Apple Juice x6', price: 495, originalPrice: 570, weight: '250ml x6', imageURL: '/products/12633161-0-M.webp' },
+  { id: 'bev10', name: 'Olfrut Apple Juice x6', price: 495, weight: '250ml x6', imageURL: '/products/12633161-0-M.webp' },
   { id: 'bev11', name: 'Minute Maid Orange', price: 109, weight: '400ml', imageURL: '/products/1711519012118.webp' },
   { id: 'bev12', name: 'Red Bull Energy Drink', price: 460, weight: '250ml', imageURL: '/products/12620540-0-M.webp' },
 ];
