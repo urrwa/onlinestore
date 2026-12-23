@@ -2,7 +2,6 @@ import './index.css';
 import { useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { CartProvider } from './CartContext';
-import { InventoryProvider } from './InventoryContext';
 import TopBar from './components/TopBar';
 import Header from './components/Header';
 import Footer from './components/Footer';
@@ -29,23 +28,21 @@ function CategoryRoute() {
 
 function App() {
   return (
-    <InventoryProvider>
-      <CartProvider>
-        <ScrollOnNavigate />
-        <TopBar />
-        <Header />
-        <main>
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/category/:slug" element={<CategoryRoute />} />
-            <Route path="/checkout" element={<CheckoutPage />} />
-            <Route path="/order-confirmation/:orderId" element={<OrderConfirmationPage />} />
-          </Routes>
-        </main>
-        <Footer />
-        <ScrollToTop />
-      </CartProvider>
-    </InventoryProvider>
+    <CartProvider>
+      <ScrollOnNavigate />
+      <TopBar />
+      <Header />
+      <main>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/category/:slug" element={<CategoryRoute />} />
+          <Route path="/checkout" element={<CheckoutPage />} />
+          <Route path="/order-confirmation/:orderId" element={<OrderConfirmationPage />} />
+        </Routes>
+      </main>
+      <Footer />
+      <ScrollToTop />
+    </CartProvider>
   );
 }
 

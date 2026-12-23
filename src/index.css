@@ -154,22 +154,6 @@ img {
   z-index: 1;
 }
 
-/* Discount badge — inside image wrap, top-left corner of image only */
-.store-discount-badge {
-  position: absolute;
-  top: 0;
-  left: 0;
-  background: #CC0000;
-  color: #fff;
-  font-size: 10px;
-  font-weight: 700;
-  padding: 3px 6px;
-  border-radius: 3px 0 6px 0;
-  z-index: 2;
-  letter-spacing: 0.3px;
-  line-height: 1.2;
-}
-
 /* Left: info */
 .store-product-info {
   flex: 1;
@@ -211,22 +195,6 @@ img {
   font-size: 16px;
   font-weight: 800;
   color: #1a1a1a;
-}
-
-.store-product-original {
-  font-size: 11px;
-  color: #bbb;
-  text-decoration: line-through;
-}
-
-.store-product-stock {
-  font-size: 11px;
-  color: #2e7d32;
-  margin: 2px 0 0 0;
-  font-weight: 500;
-}
-.store-product-stock.out-of-stock {
-  color: #CC0000;
 }
 
 .store-product-actions {

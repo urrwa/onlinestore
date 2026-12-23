@@ -3,9 +3,9 @@ import { useCart } from '../CartContext';
 
 // Fresh Food
 const products = [
-  { id: 'ff1', name: 'Chicken Mince (Qeema) Per 250GM', price: 287, imageURL: '/products/12620195-0-M.webp' },
-  { id: 'ff2', name: 'Mutton Mince (Qeema) Per 250GM', price: 750, imageURL: '/products/12620063-0-M.webp' },
-  { id: 'ff3', name: 'Mutton Mix Per 250GM', price: 675, imageURL: '/products/12621010-0-M.webp' },
+  { id: 'ff1', name: 'Chicken Mince (Qeema) Per 250GM', price: 293, imageURL: '/products/12620195-0-M.webp' },
+  { id: 'ff2', name: 'Mutton Mince (Qeema) Per 250GM', price: 813, imageURL: '/products/12620063-0-M.webp' },
+  { id: 'ff3', name: 'Mutton Mix Per 250GM', price: 813, imageURL: '/products/12621010-0-M.webp' },
   { id: 'ff4', name: 'Red Snapper Fish Piece (2-4 Kg Approx)', price: 1649, imageURL: '/products/12624598-0-M.webp' },
   { id: 'ff5', name: 'Queen Fish Per KG', price: 949, imageURL: '/products/12630965-0-M.webp' },
   { id: 'ff6', name: 'Oranges (Fruiter) Per KG', price: 30, imageURL: '/products/1701951396755.webp' },
@@ -40,9 +40,6 @@ export function ProductCard({ product }) {
   const { cart, addToCart, removeFromCart } = useCart();
   const cartItem = cart.find(i => i.id === product.id);
   const qty = cartItem ? cartItem.qty : 0;
-  const discount = product.originalPrice
-    ? Math.round(100 - (product.price / product.originalPrice) * 100)
-    : null;
 
   return (
     <div className="store-product-card">
@@ -52,15 +49,7 @@ export function ProductCard({ product }) {
         {product.weight && <span className="store-product-weight">{product.weight}</span>}
         <div className="store-product-pricing">
           <span className="store-product-price">PKR {product.price.toLocaleString()}</span>
-          {product.originalPrice && (
-            <span className="store-product-original">PKR {product.originalPrice.toLocaleString()}</span>
-          )}
         </div>
-        {product.stock && (
-          <p className={`store-product-stock${product.stock.toLowerCase().includes('out') ? ' out-of-stock' : ''}`}>
-            {product.stock.toLowerCase().includes('out') ? '✕ Out of Stock' : `✓ ${product.stock}`}
-          </p>
-        )}
         <div className="store-product-actions">
           {qty > 0 ? (
             <>
@@ -74,9 +63,8 @@ export function ProductCard({ product }) {
         </div>
       </div>
 
-      {/* Right: image with optional discount badge */}
+      {/* Right: image */}
       <div className="store-product-img-wrap">
-        {discount && <span className="store-discount-badge">-{discount}%</span>}
         <img src={product.imageURL || product.image} alt={product.name} className="store-product-img" loading="lazy" />
       </div>
     </div>

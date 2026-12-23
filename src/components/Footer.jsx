@@ -9,8 +9,8 @@ export default function Footer() {
         <div className="footer-newsletter">
           <div className="newsletter-inner">
             <div className="newsletter-text">
-              <strong>Latest Deals & Offers</strong>
-              <span>Subscribe karo aur pehle offers pao</span>
+              <strong>Stay Updated</strong>
+              <span>Subscribe for new products and store news</span>
             </div>
             <form className="newsletter-form" onSubmit={e => e.preventDefault()}>
               <input type="email" placeholder="Apna email likhein..." className="newsletter-input" />

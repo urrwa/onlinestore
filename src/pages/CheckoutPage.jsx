@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from '../CartContext';
-import { useInventory } from '../InventoryContext';
 import { saveOrder } from '../data/orders';
 
 const DELIVERY_FEE = 150;
@@ -9,7 +8,6 @@ const FREE_DELIVERY_THRESHOLD = 2500;
 
 export default function CheckoutPage() {
   const { cart, addToCart, removeFromCart, totalItems, totalPrice, clearCart } = useCart();
-  const { getStock, decrementStock } = useInventory();
   const navigate = useNavigate();
 
   const [form, setForm] = useState({
@@ -64,13 +62,10 @@ export default function CheckoutPage() {
       total: grandTotal,
     });
 
-    const itemsForStock = cart.map((i) => ({ id: i.id, qty: i.qty }));
-
-    // Tiny delay so "Placing Order…" is visible, then clear the cart and
-    // reduce inventory right before navigating away — this avoids a flash
-    // of an empty cart on this page while still on it.
+    // Tiny delay so "Placing Order…" is visible, then clear the cart right
+    // before navigating away — this avoids a flash of an empty cart on this
+    // page while still on it.
     setTimeout(() => {
-      decrementStock(itemsForStock);
       clearCart();
       navigate(`/order-confirmation/${order.id}`);
     }, 400);
@@ -179,8 +174,6 @@ export default function CheckoutPage() {
               <h2>3. Review Items ({totalItems})</h2>
               <div className="checkout-items">
                 {cart.map((item) => {
-                  const stock = getStock(item.id);
-                  const atLimit = item.qty >= stock;
                   return (
                     <div key={item.id} className="checkout-item">
                       {item.image ? (
@@ -195,7 +188,7 @@ export default function CheckoutPage() {
                       <div className="checkout-item-qty">
                         <button type="button" onClick={() => removeFromCart(item.id)}>−</button>
                         <span>{item.qty}</span>
-                        <button type="button" disabled={atLimit} onClick={() => !atLimit && addToCart(item)}>+</button>
+                        <button type="button" onClick={() => addToCart(item)}>+</button>
                       </div>
                       <span className="checkout-item-total">PKR {(item.price * item.qty).toLocaleString()}</span>
                     </div>

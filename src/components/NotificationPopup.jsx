@@ -15,7 +15,7 @@ export default function NotificationPopup() {
             </div>
           </div>
           <div className="notif-brand">Imran Super Mart</div>
-          <div className="notif-msg">Want to receive special offers & deals?</div>
+          <div className="notif-msg">Want updates when we add new products?</div>
           <div className="notif-btns">
             <button className="notif-no" onClick={() => setVisible(false)}>No Thanks</button>
             <button className="notif-yes" onClick={() => setVisible(false)}>Yes</button>
