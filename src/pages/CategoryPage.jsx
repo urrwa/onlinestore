@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { useParams, useSearchParams, Link } from 'react-router-dom';
 import { getCategoryBySlug, siteCategories } from '../data/siteCategories';
 import { realProducts } from '../data/realProducts';
+import { listProducts } from '../data/listProducts';
 import { categoryBrands } from '../data/categoryBrands';
 import ProductCard from '../components/ProductCard';
 
@@ -23,22 +24,58 @@ const categoryProducts = (category) => {
   const subs = category.subcategories.length ? category.subcategories : [{ slug: 'general', name: category.name }];
   const realForCategory = realProducts[category.slug] || {};
 
+  const listForCategory = listProducts[category.slug] || {};
+
   return subs.flatMap((sub) => {
-    const real = realForCategory[sub.slug];
-    if (real && real.length) {
-      return real.map((p, i) => ({
+    // Products from the store's own lists, tagged with their company.
+    const listed = Object.entries(listForCategory[sub.slug] || {}).flatMap(([company, items]) =>
+      items.map((p) => ({
+        id: `list-${p.id}`,
+        name: p.name,
+        price: p.price,
+        originalPrice: null,
+        weight: p.size || null,
+        image: p.image,
+        company,
+        replaces: p.replaces,
+        subcategorySlug: sub.slug,
+      }))
+    );
+    const replaced = new Set(listed.map((p) => p.replaces).filter(Boolean));
+    const real = (realForCategory[sub.slug] || [])
+      .map((p, i) => ({
         id: `${category.slug}-${sub.slug}-${i}`,
         name: p.name,
         price: p.price,
         weight: null,
         image: p.image,
         subcategorySlug: sub.slug,
-      }));
-    }
+      }))
+      .filter((p) => !replaced.has(p.name));
+    const products = [...listed, ...real];
+    if (products.length) return products;
     // No real data for this subcategory yet — fall back to 4 placeholders.
     return Array.from({ length: 4 }, (_, i) => placeholderItem(category, sub, i));
   });
 };
+
+// Groups products as subcategory heading > company heading > products.
+// Products without a company go last, under "More <subcategory>".
+const groupProducts = (category, products) =>
+  category.subcategories
+    .map((sub) => {
+      const inSub = products.filter((p) => p.subcategorySlug === sub.slug);
+      const companies = [...new Set(inSub.map((p) => p.company).filter(Boolean))].map((name) => ({
+        name,
+        products: inSub.filter((p) => p.company === name),
+      }));
+      const others = inSub.filter((p) => !p.company);
+      if (others.length) {
+        companies.push({ name: companies.length ? `More ${sub.name}` : null, products: others });
+      }
+      return { slug: sub.slug, name: sub.name, companies };
+    })
+    .filter((group) => group.companies.length);
 
 const initials = (name) =>
   name
@@ -54,7 +91,9 @@ const initials = (name) =>
 // instead of a generic icon or plain initials.
 const subImage = (categorySlug, subSlug) => {
   const list = realProducts[categorySlug]?.[subSlug];
-  return list && list.length ? list[0].image : null;
+  if (list && list.length) return list[0].image;
+  const listed = Object.values(listProducts[categorySlug]?.[subSlug] || {}).flat();
+  return listed.length ? listed[0].image : null;
 };
 
 const SORTS = {
@@ -253,11 +292,27 @@ export default function CategoryPage() {
             </div>
           </aside>
 
-          <div className="catpage-grid">
-            {products.length ? (
-              products.map((p) => <ProductCard key={p.id} product={p} />)
-            ) : (
+          <div>
+            {!products.length ? (
               <p className="catpage-empty">No products match these filters.</p>
+            ) : sort === 'relevance' && category.subcategories.length ? (
+              groupProducts(category, products).map((group) => (
+                <section key={group.slug} className="catpage-group">
+                  <h2 className="catpage-group-title">{group.name}</h2>
+                  {group.companies.map((company) => (
+                    <div key={company.name || 'all'} className="catpage-company">
+                      {company.name && <h3 className="catpage-company-title">{company.name}</h3>}
+                      <div className="catpage-grid">
+                        {company.products.map((p) => <ProductCard key={p.id} product={p} />)}
+                      </div>
+                    </div>
+                  ))}
+                </section>
+              ))
+            ) : (
+              <div className="catpage-grid">
+                {products.map((p) => <ProductCard key={p.id} product={p} />)}
+              </div>
             )}
           </div>
         </div>
@@ -659,6 +714,22 @@ export default function CategoryPage() {
           grid-template-columns: repeat(3, 1fr);
           gap: 16px;
           align-content: start;
+        }
+        .catpage-group { margin-bottom: 36px; }
+        .catpage-group-title {
+          font-size: 20px;
+          font-weight: 800;
+          color: #1A1A1A;
+          margin: 0 0 14px;
+          padding-bottom: 8px;
+          border-bottom: 2px solid #CC0000;
+        }
+        .catpage-company { margin-bottom: 22px; }
+        .catpage-company-title {
+          font-size: 15px;
+          font-weight: 700;
+          color: #CC0000;
+          margin: 0 0 10px;
         }
         .catpage-empty {
           grid-column: 1 / -1;
