@@ -76,7 +76,6 @@ export const siteCategories = [
     },
     subcategories: [
       { slug: 'milk', name: 'Milk' },
-      { slug: 'powder-milk', name: 'Powder Milk' },
       { slug: 'yogurt-cream', name: 'Yogurt & Cream' },
       { slug: 'butter-cheese', name: 'Butter & Cheese' },
       { slug: 'eggs', name: 'Eggs' },
@@ -147,7 +146,6 @@ export const siteCategories = [
       { slug: 'energy-drinks', name: 'Energy Drinks' },
       { slug: 'hot-chocolate', name: 'Hot Chocolate' },
       { slug: 'instant-drinks', name: 'Instant Drinks' },
-      { slug: 'syrups', name: 'Syrups' },
       { slug: 'cold-beverages', name: 'Cold Beverages' },
     ],
   },
