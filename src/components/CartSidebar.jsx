@@ -1,10 +1,8 @@
 import { useNavigate } from 'react-router-dom';
 import { useCart } from '../CartContext';
-import { useInventory } from '../InventoryContext';
 
 export default function CartSidebar({ open, onClose }) {
   const { cart, addToCart, removeFromCart, totalItems, totalPrice } = useCart();
-  const { getStock } = useInventory();
   const navigate = useNavigate();
 
   const goToCheckout = () => {
@@ -31,8 +29,6 @@ export default function CartSidebar({ open, onClose }) {
           <>
             <div className="cart-items">
               {cart.map(item => {
-                const stock = getStock(item.id);
-                const atLimit = item.qty >= stock;
                 return (
                   <div key={item.id} className="cart-item">
                     {item.image ? (
@@ -47,10 +43,8 @@ export default function CartSidebar({ open, onClose }) {
                         <button onClick={() => removeFromCart(item.id)} className="cart-qty-btn">−</button>
                         <span>{item.qty}</span>
                         <button
-                          onClick={() => !atLimit && addToCart(item)}
+                          onClick={() => addToCart(item)}
                           className="cart-qty-btn"
-                          disabled={atLimit}
-                          style={atLimit ? { opacity: 0.4, cursor: 'not-allowed' } : undefined}
                         >
                           +
                         </button>
