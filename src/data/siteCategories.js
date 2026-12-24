@@ -50,10 +50,10 @@ export const siteCategories = [
     twemoji: '1f6d2',
     image: '/icons/grocery-food.png',
     heroImages: {
-      left: '/products/1759917691459.webp',
+      left: '/products/loose/sella-rice.webp',
       right: [
-        '/products/12635872-0-M.webp',
-        '/products/12641324-0-M.webp',
+        '/products/loose/moong-dal.webp',
+        '/products/loose/chana-dal.webp',
       ],
     },
     subcategories: [
