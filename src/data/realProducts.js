@@ -14,20 +14,20 @@
 export const realProducts = {
   'food-grocery': {
     'rice-grains': [
-      { name: 'Ok Awami Rice Whole 5KG', price: 1199, image: '/products/1781069410830.webp' },
+      { name: 'Ok Awami Rice Whole 5KG', price: 1199, image: '/products/loose/white-rice.webp' },
       { name: 'Super Guard Kernel Basmati Rice 5 KG', price: 2449, image: '/products/12621500-0-M.webp' },
       { name: 'Guard Awami Basmati Rice 5KG', price: 1499, image: '/products/12633413-0-M.webp' },
       { name: 'Supreme Guard Basmati Rice 5 KG', price: 2595, image: '/products/12620461-0-M.webp' },
     ],
     'flour-baking': [
-      { name: 'Maida (White Flour) Per KG', price: 210, image: '/products/12620282-0-M.webp' },
+      { name: 'Maida (White Flour) Per KG', price: 210, image: '/products/loose/maida.webp' },
       { name: 'Rafhan Corn Flour 275GM', price: 190, image: '/products/12620371-0-M.webp' },
       { name: 'Super Grain All Purpose Flour 1KG', price: 819, image: '/products/12635936-0-M.webp' },
     ],
     'pulses-lentils': [
-      { name: 'Ok Daal Chana Whole 1KG', price: 289, image: '/products/12641324-0-M.webp' },
-      { name: 'Ok Daal Masoor Washed Whole 1KG', price: 235, image: '/products/12641896-0-M.webp' },
-      { name: 'Ok Daal Mong Washed Whole 1KG', price: 299, image: '/products/1708024972429.webp' },
+      { name: 'Ok Daal Chana Whole 1KG', price: 289, image: '/products/loose/chana-dal.webp' },
+      { name: 'Ok Daal Masoor Washed Whole 1KG', price: 235, image: '/products/loose/red-masoor-dal.webp' },
+      { name: 'Ok Daal Mong Washed Whole 1KG', price: 299, image: '/products/loose/moong-dal.webp' },
     ],
     'cooking-oil-ghee': [
       { name: 'Dalda Canola Oil 1L x 5', price: 3150, image: '/products/12620212-0-M.webp' },
@@ -36,9 +36,9 @@ export const realProducts = {
       { name: 'Habib Cooking Oil 1L x 5', price: 2975, image: '/products/1689153286905.webp' },
     ],
     'sugar-sweeteners': [
-      { name: 'White Sugar per 500GM', price: 75, image: '/products/12633510-0-M.webp' },
-      { name: 'Fine Life White Sugar 1KG', price: 165, image: '/products/12620264-0-M.webp' },
-      { name: 'Fine Life White Sugar 2KG', price: 325, image: '/products/12620079-0-M.webp' },
+      { name: 'White Sugar per 500GM', price: 75, image: '/products/loose/white-sugar.webp' },
+      { name: 'Fine Life White Sugar 1KG', price: 165, image: '/products/loose/white-sugar.webp' },
+      { name: 'Fine Life White Sugar 2KG', price: 325, image: '/products/loose/white-sugar.webp' },
     ],
     'spices-seasonings': [
       { name: 'National Biryani Masala 39GM', price: 120, image: '/products/12620343-0-M.webp' },
@@ -253,8 +253,8 @@ export const realProducts = {
     ],
     'nuts-dry-fruits': [
       { name: 'Fine Life Almonds American 1KG', price: 4955, image: '/products/12623920-0-M.webp' },
-      { name: 'Fine Life Almonds American 250GM', price: 1297, image: '/products/12623143-0-M.webp' },
-      { name: 'Almonds American 250GM', price: 1328, image: '/products/12623371-0-M.webp' },
+      { name: 'Fine Life Almonds American 250GM', price: 1297, image: '/products/loose/almonds.webp' },
+      { name: 'Almonds American 250GM', price: 1328, image: '/products/loose/almonds.webp' },
       { name: 'Fine Life American Roasted Almonds 500GM', price: 2831, image: '/products/12623352-0-M.webp' },
     ],
     'snack-bars': [
@@ -264,8 +264,8 @@ export const realProducts = {
     ],
     crackers: [
       { name: 'Fish Cracker 80 GM', price: 125, image: '/products/12625569-0-M.webp' },
-      { name: 'Ok Chana Mix Nimko 500GM', price: 525, image: '/products/12622718-0-M.webp' },
-      { name: 'Ok Lahori Super Nimko 1KG', price: 1022, image: '/products/12621448-0-M.webp' },
+      { name: 'Ok Chana Mix Nimko 500GM', price: 525, image: '/products/loose/chana-mix-nimko.webp' },
+      { name: 'Ok Lahori Super Nimko 1KG', price: 1022, image: '/products/loose/lahori-nimko.webp' },
       { name: 'Mong Papad 100 GM', price: 155, image: '/products/12622064-0-M.webp' },
     ],
   },

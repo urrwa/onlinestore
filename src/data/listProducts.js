@@ -47,12 +47,12 @@ export const listProducts = {
         { id: 'bayara-parsley-250-g', name: 'Bayara Parsley', size: '250 g', price: 1150, image: '/products/list/bayara-parsley-250-g.webp' },
       ],
       'Imran Super Mart': [
-        { id: 'white-pepper-powder-1-kg', name: 'White Pepper Powder', size: '1 kg', price: 3400, image: '/products/list/white-pepper-powder-1-kg.webp' },
-        { id: 'garlic-powder-lehsan-1-kg', name: 'Garlic Powder (Lehsan)', size: '1 kg', price: 800, image: '/products/list/garlic-powder-lehsan-1-kg.webp' },
-        { id: 'red-chilli-powder-laal-mirch-500-g', name: 'Red Chilli Powder (Laal Mirch)', size: '500 g', price: 360, image: '/products/list/red-chilli-powder-laal-mirch-500-g.webp' },
-        { id: 'red-chilli-flakes-250-g', name: 'Red Chilli Flakes', size: '250 g', price: 195, image: '/products/list/red-chilli-flakes-250-g.webp' },
-        { id: 'chicken-powder-150-g', name: 'Chicken Powder', size: '150 g', price: 275, image: '/products/list/chicken-powder-150-g.webp' },
-        { id: 'black-sesame-seeds-kala-til-70-g', name: 'Black Sesame Seeds (Kala Til)', size: '70 g', price: 190, image: '/products/list/black-sesame-seeds-kala-til-70-g.webp' },
+        { id: 'white-pepper-powder-1-kg', name: 'White Pepper Powder', size: '1 kg', price: 3400, image: '/products/loose/white-pepper-powder.webp' },
+        { id: 'garlic-powder-lehsan-1-kg', name: 'Garlic Powder (Lehsan)', size: '1 kg', price: 800, image: '/products/loose/garlic-powder.webp' },
+        { id: 'red-chilli-powder-laal-mirch-500-g', name: 'Red Chilli Powder (Laal Mirch)', size: '500 g', price: 360, image: '/products/loose/red-chilli-powder.webp' },
+        { id: 'red-chilli-flakes-250-g', name: 'Red Chilli Flakes', size: '250 g', price: 195, image: '/products/loose/red-chilli-flakes.webp' },
+        { id: 'chicken-powder-150-g', name: 'Chicken Powder', size: '150 g', price: 275, image: '/products/loose/chicken-powder.webp' },
+        { id: 'black-sesame-seeds-kala-til-70-g', name: 'Black Sesame Seeds (Kala Til)', size: '70 g', price: 190, image: '/products/loose/black-sesame-seeds.webp' },
       ],
     },
     'breakfast-spreads': {
@@ -94,14 +94,14 @@ export const listProducts = {
         { id: 'guard-super-kernel-basmati-rice-1-kg', name: 'Guard Super Kernel Basmati Rice', size: '1 kg', price: 510, image: '/products/list/guard-super-kernel-basmati-rice-1-kg.webp' },
       ],
       'Imran Super Mart': [
-        { id: 'basmati-rice-5-kg', name: 'Basmati Rice', size: '5 kg', price: 2295, image: '/products/list/basmati-rice-5-kg.webp' },
+        { id: 'basmati-rice-5-kg', name: 'Basmati Rice', size: '5 kg', price: 2295, image: '/products/loose/basmati-rice.webp' },
       ],
     },
     'baking-essentials': {
       'Imran Super Mart': [
-        { id: 'coconut-powder-1-kg', name: 'Coconut Powder', size: '1 kg', price: 1500, image: '/products/list/coconut-powder-1-kg.webp' },
-        { id: 'meetha-soda-100-g', name: 'Meetha Soda', size: '100 g', price: 25, image: '/products/list/meetha-soda-100-g.webp' },
-        { id: 'cocoa-powder-80-g', name: 'Cocoa Powder', size: '80 g', price: 410, image: '/products/list/cocoa-powder-80-g.webp' },
+        { id: 'coconut-powder-1-kg', name: 'Coconut Powder', size: '1 kg', price: 1500, image: '/products/loose/coconut-powder.webp' },
+        { id: 'meetha-soda-100-g', name: 'Meetha Soda', size: '100 g', price: 25, image: '/products/loose/meetha-soda.webp' },
+        { id: 'cocoa-powder-80-g', name: 'Cocoa Powder', size: '80 g', price: 410, image: '/products/loose/cocoa-powder.webp' },
       ],
       'Eka': [
         { id: 'eka-300-bread-improver-500-g', name: 'Eka-300 Bread Improver', size: '500 g', price: 685, image: '/products/list/eka-300-bread-improver-500-g.webp' },
@@ -115,7 +115,7 @@ export const listProducts = {
     },
     'canned-packaged-food': {
       'Imran Super Mart': [
-        { id: 'dried-black-mushroom-200-g', name: 'Dried Black Mushroom', size: '200 g', price: 895, image: '/products/list/dried-black-mushroom-200-g.webp' },
+        { id: 'dried-black-mushroom-200-g', name: 'Dried Black Mushroom', size: '200 g', price: 895, image: '/products/loose/dried-black-mushroom.webp' },
       ],
       'Jazaa': [
         { id: 'jazaa-fried-onion-400-g', name: 'Jazaa Fried Onion', size: '400 g', price: 400, image: '/products/list/jazaa-fried-onion-400-g.webp' },
@@ -154,8 +154,8 @@ export const listProducts = {
         { id: 'vital-tea-430-g', name: 'Vital Tea', size: '430 g', price: 895, image: '/products/list/vital-tea-430-g.webp' },
       ],
       'Imran Super Mart': [
-        { id: 'dried-lemon-grass-100-g', name: 'Dried Lemon Grass', size: '100 g', price: 113, image: '/products/list/dried-lemon-grass-100-g.webp' },
-        { id: 'peshawari-kahwa-85-g', name: 'Peshawari Kahwa', size: '85 g', price: 595, image: '/products/list/peshawari-kahwa-85-g.webp' },
+        { id: 'dried-lemon-grass-100-g', name: 'Dried Lemon Grass', size: '100 g', price: 113, image: '/products/loose/dried-lemon-grass.webp' },
+        { id: 'peshawari-kahwa-85-g', name: 'Peshawari Kahwa', size: '85 g', price: 595, image: '/products/loose/peshawari-kahwa.webp' },
       ],
       'Deer': [
         { id: 'deer-tea-extreme-850-g', name: 'Deer Tea Extreme', size: '850 g', price: 1750, image: '/products/list/deer-tea-extreme-850-g.webp' },
@@ -238,7 +238,7 @@ export const listProducts = {
         { id: 'nestle-coffee-mate-original-400-g', name: 'Nestle Coffee-Mate Original', size: '400 g', price: 1545, image: '/products/list/nestle-coffee-mate-original-400-g.webp' },
       ],
       'Imran Super Mart': [
-        { id: 'coffee-beans-500-g', name: 'Coffee Beans', size: '500 g', price: 3995, image: '/products/list/coffee-beans-500-g.webp' },
+        { id: 'coffee-beans-500-g', name: 'Coffee Beans', size: '500 g', price: 3995, image: '/products/loose/coffee-beans.webp' },
       ],
       'Klassno': [
         { id: 'klassno-vietnamese-iced-coffee-can-235-ml', name: 'Klassno Vietnamese Iced Coffee Can', size: '235 ml', price: 249, image: '/products/list/klassno-vietnamese-iced-coffee-can-235-ml.webp' },
@@ -614,7 +614,7 @@ export const listProducts = {
   'snacks-confectionery': {
     'nuts-dry-fruits': {
       'Imran Super Mart': [
-        { id: 'cashew-nuts-kaju-1-kg', name: 'Cashew Nuts (Kaju)', size: '1 kg', price: 5400, image: '/products/list/cashew-nuts-kaju-1-kg.webp' },
+        { id: 'cashew-nuts-kaju-1-kg', name: 'Cashew Nuts (Kaju)', size: '1 kg', price: 5400, image: '/products/loose/cashew-nuts.webp' },
       ],
     },
     'chocolates': {
@@ -634,7 +634,7 @@ export const listProducts = {
     },
     'home-essentials': {
       'Imran Super Mart': [
-        { id: 'phitkari-alum-100-g', name: 'Phitkari (Alum)', size: '100 g', price: 40, image: '/products/list/phitkari-alum-100-g.webp' },
+        { id: 'phitkari-alum-100-g', name: 'Phitkari (Alum)', size: '100 g', price: 40, image: '/products/loose/phitkari.webp' },
       ],
     },
   },
