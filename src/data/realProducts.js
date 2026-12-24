@@ -14,7 +14,7 @@
 export const realProducts = {
   'food-grocery': {
     'rice-grains': [
-      { name: 'Ok Awami Rice Whole 5KG', price: 1199, image: '/products/loose/white-rice.webp' },
+      { name: 'Awami Rice 5KG', price: 1199, image: '/products/loose/white-rice.webp' },
       { name: 'Super Guard Kernel Basmati Rice 5 KG', price: 2449, image: '/products/12621500-0-M.webp' },
       { name: 'Guard Awami Basmati Rice 5KG', price: 1499, image: '/products/12633413-0-M.webp' },
       { name: 'Supreme Guard Basmati Rice 5 KG', price: 2595, image: '/products/12620461-0-M.webp' },
@@ -25,20 +25,20 @@ export const realProducts = {
       { name: 'Super Grain All Purpose Flour 1KG', price: 819, image: '/products/12635936-0-M.webp' },
     ],
     'pulses-lentils': [
-      { name: 'Ok Daal Chana Whole 1KG', price: 289, image: '/products/loose/chana-dal.webp' },
-      { name: 'Ok Daal Masoor Washed Whole 1KG', price: 235, image: '/products/loose/red-masoor-dal.webp' },
-      { name: 'Ok Daal Mong Washed Whole 1KG', price: 299, image: '/products/loose/moong-dal.webp' },
+      { name: 'Daal Chana 1KG', price: 289, image: '/products/loose/chana-dal.webp' },
+      { name: 'Daal Masoor (Washed) 1KG', price: 235, image: '/products/loose/red-masoor-dal.webp' },
+      { name: 'Daal Moong (Washed) 1KG', price: 299, image: '/products/loose/moong-dal.webp' },
     ],
     'cooking-oil-ghee': [
       { name: 'Dalda Canola Oil 1L x 5', price: 3150, image: '/products/12620212-0-M.webp' },
       { name: 'Dalda Cooking Oil 1LTR', price: 630, image: '/products/12620877-0-M.webp' },
-      { name: 'Ok Cooking Oil (North) 1L', price: 530, image: '/products/12620931-0-M.webp' },
+      { name: 'Cooking Oil 1L', price: 530, image: '/products/plain/cooking-oil.webp' },
       { name: 'Habib Cooking Oil 1L x 5', price: 2975, image: '/products/1689153286905.webp' },
     ],
     'sugar-sweeteners': [
-      { name: 'White Sugar per 500GM', price: 75, image: '/products/loose/white-sugar.webp' },
-      { name: 'Fine Life White Sugar 1KG', price: 165, image: '/products/loose/white-sugar.webp' },
-      { name: 'Fine Life White Sugar 2KG', price: 325, image: '/products/loose/white-sugar.webp' },
+      { name: 'White Sugar 500GM', price: 75, image: '/products/loose/white-sugar.webp' },
+      { name: 'White Sugar 1KG', price: 165, image: '/products/loose/white-sugar.webp' },
+      { name: 'White Sugar 2KG', price: 325, image: '/products/loose/white-sugar.webp' },
     ],
     'spices-seasonings': [
       { name: 'National Biryani Masala 39GM', price: 120, image: '/products/12620343-0-M.webp' },
@@ -111,7 +111,7 @@ export const realProducts = {
       { name: 'Achha Shredded Pizza Cheese Mozzarella & Cheddar 2 KG', price: 2950, image: '/products/cheese-achha-shredded-mozzarella-cheddar-2kg.webp' },
     ],
     'eggs': [
-      { name: 'Ok Eggs White - North x 30', price: 915, image: '/products/12620325-0-M.webp' },
+      { name: 'White Eggs (Tray of 30)', price: 915, image: '/products/12620325-0-M.webp' },
       { name: 'Wahdat Protein White Eggs 12', price: 396, image: '/products/12620543-0-M.webp' },
       { name: 'Menu Eggs 12', price: 396, image: '/products/12625075-0-M.webp' },
     ],
@@ -126,10 +126,10 @@ export const realProducts = {
     bread: [
       { name: 'Dawn Bread Bran Standard 400 GM', price: 180, image: '/products/12629648-0-M.webp' },
       { name: 'Dawn Wheat Bread Large 775 GM', price: 240, image: '/products/12629647-0-M.webp' },
-      { name: 'Fine Life Plain Bread Small', price: 149, image: '/products/12620057-0-M.webp' },
+      { name: 'Plain Bread Small', price: 149, image: '/products/plain/plain-bread.webp' },
     ],
     'cakes-pastries': [
-      { name: 'Fine Life Plain Cake Rusk 250GM', price: 479, image: '/products/12620215-0-M.webp' },
+      { name: 'Plain Cake Rusk 250GM', price: 479, image: '/products/12620215-0-M.webp' },
       { name: 'Peek Freans Smile Donut Cake Strawberry', price: 355, image: '/products/12640615-0-M.webp' },
       { name: 'Puff Pastry 400g', price: 300, image: '/products/12641509-0-M.webp' },
     ],
@@ -140,10 +140,10 @@ export const realProducts = {
       { name: 'Innovative Choc n Chip Biscuits Ticky Pack Box', price: 236, image: '/products/12642652-0-M.webp' },
     ],
     'donuts-muffins': [
-      { name: 'Fine Life Chocolate Muffin Pack of 6', price: 699, image: '/products/1759493297295.webp' },
-      { name: 'Fine Life Assorted Muffin Pack of 6', price: 699, image: '/products/12620473-0-M.webp' },
+      { name: 'Chocolate Muffins (Pack of 6)', price: 699, image: '/products/1759493297295.webp' },
+      { name: 'Assorted Muffins (Pack of 6)', price: 699, image: '/products/12620473-0-M.webp' },
       { name: 'Peek Freans Smile Chocolate Donut', price: 363, image: '/products/12639359-0-M.webp' },
-      { name: 'Fine Life Chocolate Chip Muffin Pack of 6', price: 699, image: '/products/1759493361024.webp' },
+      { name: 'Chocolate Chip Muffins (Pack of 6)', price: 699, image: '/products/1759493361024.webp' },
     ],
   },
 
@@ -252,10 +252,10 @@ export const realProducts = {
       { name: 'KernelPop 12 in 1 Cheese 90gm', price: 160, image: '/products/12622252-0-M.webp' },
     ],
     'nuts-dry-fruits': [
-      { name: 'Fine Life Almonds American 1KG', price: 4955, image: '/products/12623920-0-M.webp' },
-      { name: 'Fine Life Almonds American 250GM', price: 1297, image: '/products/loose/almonds.webp' },
-      { name: 'Almonds American 250GM', price: 1328, image: '/products/loose/almonds.webp' },
-      { name: 'Fine Life American Roasted Almonds 500GM', price: 2831, image: '/products/12623352-0-M.webp' },
+      { name: 'American Almonds (Badam) 1KG', price: 4955, image: '/products/loose/almonds.webp' },
+      { name: 'American Almonds (Badam) 250GM', price: 1297, image: '/products/loose/almonds.webp' },
+      { name: 'American Almonds 250GM', price: 1328, image: '/products/loose/almonds.webp' },
+      { name: 'Roasted American Almonds 500GM', price: 2831, image: '/products/loose/almonds.webp' },
     ],
     'snack-bars': [
       { name: 'Reload Honey Cardamom & Almond Granola Bar 40g', price: 195, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1292251-1.jpg' },
@@ -264,8 +264,8 @@ export const realProducts = {
     ],
     crackers: [
       { name: 'Fish Cracker 80 GM', price: 125, image: '/products/12625569-0-M.webp' },
-      { name: 'Ok Chana Mix Nimko 500GM', price: 525, image: '/products/loose/chana-mix-nimko.webp' },
-      { name: 'Ok Lahori Super Nimko 1KG', price: 1022, image: '/products/loose/lahori-nimko.webp' },
+      { name: 'Chana Mix Nimko 500GM', price: 525, image: '/products/loose/chana-mix-nimko.webp' },
+      { name: 'Lahori Nimko 1KG', price: 1022, image: '/products/loose/lahori-nimko.webp' },
       { name: 'Mong Papad 100 GM', price: 155, image: '/products/12622064-0-M.webp' },
     ],
   },
@@ -345,7 +345,7 @@ export const realProducts = {
       { name: 'Max Lemon Dishwash Pouch 790 GM', price: 175, image: '/products/12620328-0-M.webp' },
     ],
     'floor-surface-cleaners': [
-      { name: 'Fine Life Phenyle Perfumed 2.75L', price: 249, image: '/products/1714739489832.webp' },
+      { name: 'Perfumed Phenyl 2.75L', price: 249, image: '/products/plain/phenyl.webp' },
       { name: 'Finis Diluted Phenyl 2.75L', price: 525, image: '/products/12620226-0-M.webp' },
     ],
     'bathroom-toilet-cleaners': [
@@ -355,9 +355,9 @@ export const realProducts = {
       { name: 'Harpic Toilet Bowl Cleaner Lavender 900ML', price: 1195, image: '/products/12638455-0-M.webp' },
     ],
     'tissue-paper-products': [
-      { name: 'Ok Facial Tissue 150Pcs', price: 220, image: '/products/1706265682999.webp' },
+      { name: 'Facial Tissue Box 150 Pcs', price: 220, image: '/products/plain/tissue-box.webp' },
       { name: 'Rose Petal Pop Up Tissue', price: 240, image: '/products/12624885-0-M.webp' },
-      { name: 'Ok Party Tissue Pink 500Pcs', price: 199, image: '/products/12623753-0-M.webp' },
+      { name: 'Pink Party Tissue 500 Pcs', price: 199, image: '/products/plain/party-tissue.webp' },
       { name: 'Tulip Party Pack Pink 300', price: 185, image: '/products/1705561007598.webp' },
     ],
     'cleaning-tools': [
@@ -388,10 +388,10 @@ export const realProducts = {
       { name: 'Molfix Jumbo Pack S4', price: 2750, image: '/products/12632446-0-M.webp' },
       { name: 'Molfix Jumbo Pack S6 38 Pieces', price: 2750, image: '/products/1728377226683.webp' },
       { name: 'Molfix Diaper S5 Megapack', price: 3760, image: '/products/1730197738022.webp' },
-      { name: 'Fine Life Diaper S4 64Pcs + Cotton Wool Free', price: 1850, image: '/products/1759493677001.webp' },
+      { name: 'Baby Diapers Size 4 (64 Pcs)', price: 1850, image: '/products/plain/diapers.webp' },
     ],
     'baby-wipes': [
-      { name: 'Ok Multi-Purpose Wipes 80Pcs', price: 259, image: '/products/12627732-0-M.webp' },
+      { name: 'Multi-Purpose Wipes 80 Pcs', price: 259, image: '/products/plain/wipes.webp' },
       { name: 'Nexton Baby Wipes Mild 64Pcs', price: 475, image: '/products/333254.webp' },
       { name: 'Mothercare Shea Butter Wipes 80s', price: 365, image: '/products/341717.webp' },
     ],

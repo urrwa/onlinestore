@@ -4,7 +4,7 @@ import { useCart } from '../CartContext';
 const products = [
   { id: 'exp1', name: 'Peek Freans Rio Strawberry And Vanilla Ticky Pack', price: 236, imageURL: '/products/12621709-0-M.webp' },
   { id: 'exp2', name: 'Nexton Baby Jelly Mild Fragranced', price: 495, imageURL: '/products/333253.webp' },
-  { id: 'exp3', name: 'Ok Methi Khushak 50GM', price: 39, imageURL: '/products/loose/kasuri-methi.webp' },
+  { id: 'exp3', name: 'Kasuri Methi 50GM', price: 39, imageURL: '/products/loose/kasuri-methi.webp' },
   { id: 'exp4', name: 'Goodcare Nat Diaper Jumbo Medium', price: 2250, imageURL: '/products/1713432707995.webp' },
   { id: 'exp5', name: 'Dasani Water 1.5L', price: 450, imageURL: '/products/12625463-0-M.webp' },
   { id: 'exp6', name: 'Falak Easy Cook Sella Rice 25 Kg', price: 10465, imageURL: '/products/12639603-0-M.webp' },
