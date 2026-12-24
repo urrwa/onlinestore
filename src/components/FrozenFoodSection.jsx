@@ -7,12 +7,12 @@ const products = [
   { id: 'frz4', name: 'Sabroso Saver Tikka Topping', price: 1120, weight: '500g', imageURL: '/products/308327.webp' },
   { id: 'frz5', name: 'Sufi Plain Paratha 20 Pcs', price: 940, weight: '20 pcs', imageURL: '/products/12640464-0-M.webp' },
   { id: 'frz6', name: 'Mon Salwa Paratha Lachydar', price: 210, weight: '5 pcs', imageURL: '/products/12624548-0-M.webp' },
-  { id: 'frz7', name: 'Monsalwa Spring Rolls 30 Pcs', price: 549, weight: '30 pcs', imageURL: '/products/12628366-0-M.webp' },
-  { id: 'frz8', name: "K&N's Chicken Nuggets", price: 875, weight: '400g', imageURL: '/products/1739877608030.webp' },
-  { id: 'frz9', name: 'Menu Zinger Burger Patty', price: 759, weight: '4 pcs', imageURL: '/products/308327.webp' },
-  { id: 'frz10', name: 'Shaan Frozen Seekh Kabab', price: 649, weight: '400g', imageURL: '/products/12624548-0-M.webp' },
-  { id: 'frz11', name: 'Panda Fries Crinkle Cut', price: 695, weight: '1 KG', imageURL: '/products/1705316160076.webp' },
-  { id: 'frz12', name: 'Country Range Frozen Pizza', price: 895, weight: '350g', imageURL: '/products/12640464-0-M.webp' },
+  { id: 'frz7', name: 'Monsalwa Spring Rolls 30 Pcs', price: 549, weight: '30 pcs', imageURL: '/products/pack/mon-salwa-spring-roll.webp' },
+  { id: 'frz8', name: "K&N's Chicken Nuggets", price: 875, weight: '400g', imageURL: '/products/pack/kn-chicken-nuggets.webp' },
+  { id: 'frz9', name: 'Menu Zinger Burger Patty', price: 759, weight: '4 pcs', imageURL: '/products/serving/zinger-patty.webp' },
+  { id: 'frz10', name: 'Shaan Frozen Seekh Kabab', price: 649, weight: '400g', imageURL: '/products/serving/seekh-kabab.webp' },
+  { id: 'frz11', name: 'Panda Fries Crinkle Cut', price: 695, weight: '1 KG', imageURL: '/products/pack/panda-crinkle-cut-fries.webp' },
+  { id: 'frz12', name: 'Country Range Frozen Pizza', price: 895, weight: '350g', imageURL: '/products/serving/pizza.webp' },
 ];
 
 export default function FrozenFoodSection() {
