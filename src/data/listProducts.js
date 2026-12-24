@@ -3,6 +3,9 @@
 // Structure: { categorySlug: { subcategorySlug: { company: [product, ...] } } }
 // CategoryPage shows them as subcategory heading > company heading > product.
 //
+// `freeGift` names the gift packed with the product. Those products also show in
+// the Free Gifts category and home page section (see giftOffers.js).
+//
 // `replaces` names a product in realProducts.js that is the same item; the
 // old entry is hidden so the item isn't listed twice.
 
@@ -144,7 +147,7 @@ export const listProducts = {
         { id: 'lipton-mint-infusion-20-tea-bags', name: 'Lipton Mint Infusion', size: '20 tea bags', price: 895, image: '/products/list/lipton-mint-infusion-20-tea-bags.webp' },
       ],
       'Vital': [
-        { id: 'vital-tea-with-free-mug-900-g', name: 'Vital Tea with Free Mug', size: '900 g', price: 1795, image: '/products/list/vital-tea-with-free-mug-900-g.webp' },
+        { id: 'vital-tea-with-free-mug-900-g', name: 'Vital Tea with Free Mug', size: '900 g', price: 1795, image: '/products/list/vital-tea-with-free-mug-900-g.webp', freeGift: 'Vital mug' },
         { id: 'vital-tea-350-g', name: 'Vital Tea', size: '350 g', price: 695, image: '/products/list/vital-tea-350-g.webp' },
         { id: 'vital-tea-85-g', name: 'Vital Tea', size: '85 g', price: 197, image: '/products/list/vital-tea-85-g.webp' },
         { id: 'vital-tea-170-g', name: 'Vital Tea', size: '170 g', price: 375, image: '/products/list/vital-tea-170-g.webp' },
@@ -157,6 +160,7 @@ export const listProducts = {
       'Deer': [
         { id: 'deer-tea-extreme-850-g', name: 'Deer Tea Extreme', size: '850 g', price: 1750, image: '/products/list/deer-tea-extreme-850-g.webp' },
         { id: 'deer-tea-value-pack-410-g', name: 'Deer Tea Value Pack', size: '410 g', price: 820, image: '/products/list/deer-tea-value-pack-410-g.webp' },
+        { id: 'deer-tea-tezpatti-karakdana-with-free-mug-850-g', name: 'Deer Tea Tezpatti Karakdana with Free Mug', size: '850 g', price: 1750, image: '/products/list/deer-tea-tezpatti-karakdana-with-free-mug.webp', freeGift: 'Ceramic mug' },
         { id: 'deer-tea-tezpatti-karakdana-170-g', name: 'Deer Tea Tezpatti Karakdana', size: '170 g', price: 370, image: '/products/list/deer-tea-tezpatti-karakdana-170-g.webp' },
         { id: 'deer-tea-extreme-170-g', name: 'Deer Tea Extreme', size: '170 g', price: 375, image: '/products/list/deer-tea-extreme-170-g.webp' },
       ],

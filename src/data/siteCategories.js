@@ -35,6 +35,15 @@
 
 export const siteCategories = [
   {
+    // Has its own page (GiftOffersPage), filled from products with a `freeGift`.
+    slug: 'free-gifts',
+    name: 'Free Gifts',
+    emoji: '🎁',
+    twemoji: '1f381',
+    image: '/icons/free-gifts.png',
+    subcategories: [],
+  },
+  {
     slug: 'food-grocery',
     name: 'Food & Grocery',
     emoji: '🛒',
