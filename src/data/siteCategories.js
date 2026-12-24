@@ -77,7 +77,7 @@ export const siteCategories = [
     twemoji: '1f95b',
     image: '/icons/dairy-eggs.png',
     heroImages: {
-      left: '/products/1745402441148.webp',
+      left: '/products/plain/milk-carton.webp',
       right: [
         '/products/12620955-0-M.webp',
         '/products/12622529-0-M.webp',
@@ -101,8 +101,8 @@ export const siteCategories = [
     heroImages: {
       left: '/products/1759493297295.webp',
       right: [
-        '/products/12620057-0-M.webp',
-        '/products/12620198-0-M.webp',
+        '/products/plain/plain-bread.webp',
+        '/products/plain/milky-bread.webp',
       ],
     },
     subcategories: [
