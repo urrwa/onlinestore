@@ -188,6 +188,9 @@ export const listProducts = {
         { id: 'ahmad-tea-slim-lemon-mate-matcha-20-tea-bags', name: 'Ahmad Tea Slim (Lemon, Mate & Matcha)', size: '20 tea bags', price: 845, image: '/products/list/ahmad-tea-slim-lemon-mate-matcha-20-tea-bags.webp' },
         { id: 'ahmad-tea-sleep-camomile-honey-lavender-20-tea-bags', name: 'Ahmad Tea Sleep (Camomile, Honey & Lavender)', size: '20 tea bags', price: 845, image: '/products/list/ahmad-tea-sleep-camomile-honey-lavender-20-tea-bags.webp' },
       ],
+      'Sliming Herb': [
+        { id: 'sliming-herb-tea-50-tea-bags-41-g', name: 'Sliming Herb Tea', size: '50 tea bags, 41 g', price: 995, image: '/products/list/sliming-herb-tea-50-tea-bags-41-g.webp' },
+      ],
     },
     'coffee': {
       'Beanies': [
@@ -264,6 +267,13 @@ export const listProducts = {
         { id: 'davidoff-fine-aroma-90-g', name: 'Davidoff Fine Aroma', size: '90 g', price: 2895, image: '/products/list/davidoff-fine-aroma-90-g.webp' },
         { id: 'davidoff-espresso-57-90-g', name: 'Davidoff Espresso 57', size: '90 g', price: 2895, image: '/products/list/davidoff-espresso-57-90-g.webp' },
         { id: 'davidoff-rich-aroma-90-g', name: 'Davidoff Rich Aroma', size: '90 g', price: 2895, image: '/products/list/davidoff-rich-aroma-90-g.webp' },
+      ],
+      'Lavazza': [
+        { id: 'lavazza-decaffeinato-ground-coffee-250-g', name: 'Lavazza Decaffeinato Ground Coffee', size: '250 g', price: 3695, image: '/products/list/lavazza-decaffeinato-ground-coffee-250-g.webp' },
+      ],
+      'Bean & Beyond': [
+        { id: 'bean-beyond-vietnam-instant-coffee-100-g', name: 'Bean & Beyond Vietnam Instant Coffee', size: '100 g', price: 1995, image: '/products/list/bean-beyond-vietnam-instant-coffee-100-g.webp' },
+        { id: 'bean-beyond-premium-blend-decaffeinated-instant-coffee-100-g', name: 'Bean & Beyond Premium Blend Decaffeinated Instant Coffee', size: '100 g', price: 2095, image: '/products/list/bean-beyond-premium-blend-decaffeinated-instant-coffee-100-g.webp' },
       ],
     },
     'hot-chocolate': {
@@ -364,6 +374,9 @@ export const listProducts = {
         { id: 'aylo-lychee-nectar-2-litre', name: 'Aylo Lychee Nectar', size: '2 litre', price: 395, image: '/products/list/aylo-lychee-nectar-2-litre.webp' },
         { id: 'aylo-guava-nectar-2-litre', name: 'Aylo Guava Nectar', size: '2 litre', price: 395, image: '/products/list/aylo-guava-nectar-2-litre.webp' },
       ],
+      'Tropico': [
+        { id: 'tropico-chaunsa-mango-fruit-drink-200-ml', name: 'Tropico Chaunsa Mango Fruit Drink', size: '200 ml', price: 45, image: '/products/list/tropico-chaunsa-mango-fruit-drink-200-ml.webp' },
+      ],
     },
     'syrups': {
       '1883': [
@@ -439,6 +452,7 @@ export const listProducts = {
       'Barbican': [
         { id: 'barbican-pineapple-malt-drink-330-ml', name: 'Barbican Pineapple Malt Drink', size: '330 ml', price: 295, image: '/products/list/barbican-pineapple-malt-drink-330-ml.webp' },
         { id: 'barbican-pomegranate-malt-drink-330-ml', name: 'Barbican Pomegranate Malt Drink', size: '330 ml', price: 295, image: '/products/list/barbican-pomegranate-malt-drink-330-ml.webp' },
+        { id: 'barbican-lemon-malt-drink-330-ml', name: 'Barbican Lemon Malt Drink', size: '330 ml', price: 295, image: '/products/list/barbican-lemon-malt-drink-330-ml.webp' },
       ],
     },
     'energy-drinks': {
@@ -488,6 +502,8 @@ export const listProducts = {
         { id: 'tapal-green-tea-pure-green-30-tea-bags', name: 'Tapal Green Tea Pure Green', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-pure-green-30-tea-bags.webp' },
         { id: 'tapal-green-tea-lemon-grass-jar-100-g', name: 'Tapal Green Tea Lemon Grass Jar', size: '100 g', price: 300, image: '/products/list/tapal-green-tea-lemon-grass-jar-100-g.webp' },
         { id: 'tapal-green-tea-jasmine-jar-100-g', name: 'Tapal Green Tea Jasmine Jar', size: '100 g', price: 300, image: '/products/list/tapal-green-tea-jasmine-jar-100-g.webp' },
+        { id: 'tapal-green-tea-orange-30-tea-bags', name: 'Tapal Green Tea Orange', size: '30 tea bags', price: 240, image: '/products/list/tapal-green-tea-orange-30-tea-bags.webp' },
+        { id: 'tapal-green-tea-pineapple-30-tea-bags', name: 'Tapal Green Tea Pineapple', size: '30 tea bags', price: 240, image: '/products/list/tapal-green-tea-pineapple-30-tea-bags.webp' },
       ],
       'Lipton': [
         { id: 'lipton-green-tea-zesty-lemon-honey-25-tea-bags', name: 'Lipton Green Tea Zesty Lemon & Honey', size: '25 tea bags', price: 295, image: '/products/list/lipton-green-tea-zesty-lemon-honey-25-tea-bags.webp' },
