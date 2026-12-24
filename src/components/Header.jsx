@@ -90,6 +90,7 @@ export default function Header() {
         {/* Mobile Menu */}
         {menuOpen && (
           <div className="mobile-menu">
+            <Link to="/category/free-gifts">Free Gifts</Link>
             <Link to="/category/beverages">Beverages</Link>
             <Link to="/category/dairy-eggs">Dairy & Eggs</Link>
             <Link to="/category/snacks-confectionery">Snacks & Confectionery</Link>

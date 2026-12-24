@@ -3,6 +3,12 @@ import { Link } from 'react-router-dom';
 
 const slides = [
   {
+    id: 1,
+    href: '/category/free-gifts',
+    img: '/banners/hero-free-gifts.webp',
+    alt: 'Free mug with your tea',
+  },
+  {
     id: 2,
     href: '/category/beverages?sub=soft-drinks',
     img: '/banners/hero-soft-drinks.webp',

@@ -1,5 +1,6 @@
 import HeroBanner from '../components/HeroBanner';
 import CategoryRow from '../components/CategoryRow';
+import GiftOffersSection from '../components/GiftOffersSection';
 import PulsesSection from '../components/PulsesSection';
 import HealthBeautySection from '../components/HealthBeautySection';
 import BeveragesSection from '../components/BeveragesSection';
@@ -14,6 +15,7 @@ export default function HomePage() {
     <>
       <HeroBanner />
       <CategoryRow />
+      <GiftOffersSection />
       <PulsesSection />
       <HealthBeautySection />
       <BeveragesSection />
