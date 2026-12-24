@@ -18,7 +18,6 @@ export const categoryBrands = {
   ],
   bakery: [
     { name: 'Dawn', image: '/products/12629648-0-M.webp' },
-    { name: 'Fine Life', image: '/products/12620057-0-M.webp' },
     { name: 'Peek Freans', image: '/products/12640615-0-M.webp' },
     { name: 'Bisconni', image: '/products/1714806828608.webp' },
   ],
@@ -41,7 +40,6 @@ export const categoryBrands = {
     { name: 'Lays', image: '/products/12620173-0-M.webp' },
     { name: 'Cadbury', image: '/products/12629441-0-M.webp' },
     { name: 'KernelPop', image: '/products/12622036-0-M.webp' },
-    { name: 'Fine Life', image: '/products/12623920-0-M.webp' },
   ],
   'beauty-personal-care': [
     { name: "Pond's", image: '/products/12620270-0-M.webp' },
