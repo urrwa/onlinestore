@@ -160,7 +160,7 @@ export const listProducts = {
       'Deer': [
         { id: 'deer-tea-extreme-850-g', name: 'Deer Tea Extreme', size: '850 g', price: 1750, image: '/products/list/deer-tea-extreme-850-g.webp' },
         { id: 'deer-tea-value-pack-410-g', name: 'Deer Tea Value Pack', size: '410 g', price: 820, image: '/products/list/deer-tea-value-pack-410-g.webp' },
-        { id: 'deer-tea-tezpatti-karakdana-with-free-mug-400-g', name: 'Deer Tea Tezpatti Karakdana with Free Mug', size: '400 g', price: 740, image: '/products/list/deer-tea-tezpatti-karakdana-with-free-mug.webp', freeGift: 'Ceramic mug' },
+        { id: 'deer-tea-tezpatti-karakdana-with-free-mug-850-g', name: 'Deer Tea Tezpatti Karakdana with Free Mug', size: '850 g', price: 1750, image: '/products/list/deer-tea-tezpatti-karakdana-with-free-mug.webp', freeGift: 'Ceramic mug' },
         { id: 'deer-tea-tezpatti-karakdana-170-g', name: 'Deer Tea Tezpatti Karakdana', size: '170 g', price: 370, image: '/products/list/deer-tea-tezpatti-karakdana-170-g.webp' },
         { id: 'deer-tea-extreme-170-g', name: 'Deer Tea Extreme', size: '170 g', price: 375, image: '/products/list/deer-tea-extreme-170-g.webp' },
       ],
