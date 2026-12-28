@@ -13,18 +13,6 @@ export const listProducts = {
   'food-grocery': {
     'spices-seasonings': {
       'Shan': [
-        { id: 'shan-kunna-matka-gosht-masala-1-kg', name: 'Shan Kunna Matka Gosht Masala', size: '1 kg', price: 1590, image: '/products/list/shan-kunna-matka-gosht-masala-1-kg.webp' },
-        { id: 'shan-achar-gosht-masala-1-kg', name: 'Shan Achar Gosht Masala', size: '1 kg', price: 1590, image: '/products/list/shan-achar-gosht-masala-1-kg.webp' },
-        { id: 'shan-tandoori-masala-1-kg', name: 'Shan Tandoori Masala', size: '1 kg', price: 1590, image: '/products/list/shan-tandoori-masala-1-kg.webp' },
-        { id: 'shan-chicken-tikka-masala-1-kg', name: 'Shan Chicken Tikka Masala', size: '1 kg', price: 1590, image: '/products/list/shan-chicken-tikka-masala-1-kg.webp' },
-        { id: 'shan-karahi-masala-1-kg', name: 'Shan Karahi Masala', size: '1 kg', price: 1590, image: '/products/list/shan-karahi-masala-1-kg.webp' },
-        { id: 'shan-paya-masala-1-kg', name: 'Shan Paya Masala', size: '1 kg', price: 1590, image: '/products/list/shan-paya-masala-1-kg.webp' },
-        { id: 'shan-curry-powder-1-kg', name: 'Shan Curry Powder', size: '1 kg', price: 1590, image: '/products/list/shan-curry-powder-1-kg.webp' },
-        { id: 'shan-chaat-masala-1-kg', name: 'Shan Chaat Masala', size: '1 kg', price: 1200, image: '/products/list/shan-chaat-masala-1-kg.webp' },
-        { id: 'shan-khushbudar-lehsan-garlic-powder-1-kg', name: 'Shan Khushbudar Lehsan (Garlic) Powder', size: '1 kg', price: 1590, image: '/products/list/shan-khushbudar-lehsan-garlic-powder-1-kg.webp' },
-        { id: 'shan-karara-zeera-cumin-powder-1-kg', name: 'Shan Karara Zeera (Cumin) Powder', size: '1 kg', price: 3760, image: '/products/list/shan-karara-zeera-cumin-powder-1-kg.webp' },
-        { id: 'shan-kurkura-zeera-whole-cumin-800-g', name: 'Shan Kurkura Zeera (Whole Cumin)', size: '800 g', price: 3010, image: '/products/list/shan-kurkura-zeera-whole-cumin-800-g.webp' },
-        { id: 'shan-white-pepper-powder-1-kg', name: 'Shan White Pepper Powder', size: '1 kg', price: 3600, image: '/products/list/shan-white-pepper-powder-1-kg.webp' },
         { id: 'shan-fried-chops-steaks-masala-50-g', name: 'Shan Fried Chops Steaks Masala', size: '50 g', price: 160, image: '/products/list/shan-fried-chops-steaks-masala-50-g.webp' },
         { id: 'shan-tikka-seekh-kabab-masala-45-g', name: 'Shan Tikka Seekh Kabab Masala', size: '45 g', price: 150, image: '/products/list/shan-tikka-seekh-kabab-masala-45-g.webp' },
         { id: 'shan-balochi-tikka-masala-35-g', name: 'Shan Balochi Tikka Masala', size: '35 g', price: 160, image: '/products/list/shan-balochi-tikka-masala-35-g.webp' },
@@ -80,13 +68,6 @@ export const listProducts = {
         { id: 'shan-iodized-salt-800-g', name: 'Shan Iodized Salt', size: '800 g', price: 75, image: '/products/list/shan-iodized-salt-800-g.webp' },
       ],
       'National': [
-        { id: 'national-garlic-powder-1-kg', name: 'National Garlic Powder', size: '1 kg', price: 2195, image: '/products/list/national-garlic-powder-1-kg.webp' },
-        { id: 'national-ginger-powder-1-kg', name: 'National Ginger Powder', size: '1 kg', price: 1570, image: '/products/list/national-ginger-powder-1-kg.webp' },
-        { id: 'national-murghi-masala-1-kg', name: 'National Murghi Masala', size: '1 kg', price: 1520, image: '/products/list/national-murghi-masala-1-kg.webp' },
-        { id: 'national-tandoori-masala-1-kg', name: 'National Tandoori Masala', size: '1 kg', price: 1570, image: '/products/list/national-tandoori-masala-1-kg.webp' },
-        { id: 'national-karahi-gosht-masala-1-kg', name: 'National Karahi Gosht Masala', size: '1 kg', price: 1520, image: '/products/list/national-karahi-gosht-masala-1-kg.webp' },
-        { id: 'national-bombay-biryani-masala-1-kg', name: 'National Bombay Biryani Masala', size: '1 kg', price: 1520, image: '/products/list/national-bombay-biryani-masala-1-kg.webp' },
-        { id: 'national-kasuri-methi-fenugreek-200-g', name: 'National Kasuri Methi (Fenugreek)', size: '200 g', price: 291, image: '/products/list/national-kasuri-methi-fenugreek-200-g.webp' },
         { id: 'national-sindhi-biryani-masala-41-g', name: 'National Sindhi Biryani Masala', size: '41 g', price: 125, image: '/products/list/national-sindhi-biryani-masala-41-g.webp' },
         { id: 'national-karachi-khaas-bombay-biryani-masala-70-g', name: 'National Karachi Khaas Bombay Biryani Masala', size: '70 g', price: 155, image: '/products/list/national-karachi-khaas-bombay-biryani-masala-70-g.webp' },
         { id: 'national-karachi-khaas-nihari-masala-56-g', name: 'National Karachi Khaas Nihari Masala', size: '56 g', price: 155, image: '/products/list/national-karachi-khaas-nihari-masala-56-g.webp' },
@@ -140,7 +121,7 @@ export const listProducts = {
         { id: 'national-chicken-tandoori-masala-double-pack-80-g', name: 'National Chicken Tandoori Masala Double Pack', size: '80 g', price: 305, image: '/products/list/national-chicken-tandoori-masala-double-pack-80-g.webp' },
         { id: 'national-tikka-boti-masala-double-pack-88-g', name: 'National Tikka Boti Masala Double Pack', size: '88 g', price: 305, image: '/products/list/national-tikka-boti-masala-double-pack-88-g.webp' },
         { id: 'national-chicken-powder-45-g', name: 'National Chicken Powder', size: '45 g', price: 75, image: '/products/list/national-chicken-powder-45-g.webp' },
-        { id: 'national-white-biryani-masala-60-g', name: 'National White Biryani Masala', size: '60 g', price: 160, image: '/products/list/national-white-biryani-masala-60-g.webp' },
+        { id: 'national-white-biryani-masala-60-g', name: 'National White Biryani Masala', size: '60 g', price: 150, image: '/products/list/national-white-biryani-masala-60-g.webp' },
       ],
       'Pakistan Spices': [
         { id: 'pakistan-spices-kali-mirch-black-pepper-1-kg', name: 'Pakistan Spices Kali Mirch (Black Pepper)', size: '1 kg', price: 1650, image: '/products/list/pakistan-spices-kali-mirch-black-pepper-1-kg.webp' },
@@ -150,8 +131,6 @@ export const listProducts = {
       ],
       'Bayara': [
         { id: 'bayara-cayenne-chilli-powder-1-kg', name: 'Bayara Cayenne Chilli Powder', size: '1 kg', price: 1650, image: '/products/list/bayara-cayenne-chilli-powder-1-kg.webp' },
-        { id: 'bayara-thyme-500-g', name: 'Bayara Thyme', size: '500 g', price: 1060, image: '/products/list/bayara-thyme-500-g.webp' },
-        { id: 'bayara-parsley-250-g', name: 'Bayara Parsley', size: '250 g', price: 1150, image: '/products/list/bayara-parsley-250-g.webp' },
       ],
       'Imran Super Mart': [
         { id: 'gur-jaggery-500-g', name: 'Gur (Jaggery)', size: '500 g', price: 143, image: '/products/loose/gur.webp' },
@@ -159,9 +138,8 @@ export const listProducts = {
         { id: 'white-pepper-powder-1-kg', name: 'White Pepper Powder', size: '1 kg', price: 3400, image: '/products/loose/white-pepper-powder.webp' },
         { id: 'garlic-powder-lehsan-1-kg', name: 'Garlic Powder (Lehsan)', size: '1 kg', price: 800, image: '/products/loose/garlic-powder.webp' },
         { id: 'red-chilli-powder-laal-mirch-500-g', name: 'Red Chilli Powder (Laal Mirch)', size: '500 g', price: 360, image: '/products/loose/red-chilli-powder.webp' },
-        { id: 'red-chilli-flakes-250-g', name: 'Red Chilli Flakes', size: '250 g', price: 195, image: '/products/loose/red-chilli-flakes.webp' },
+        { id: 'red-chilli-flakes-250-g', name: 'Red Chilli Flakes', size: '250 g', price: 188, image: '/products/loose/red-chilli-flakes.webp' },
         { id: 'chicken-powder-150-g', name: 'Chicken Powder', size: '150 g', price: 275, image: '/products/loose/chicken-powder.webp' },
-        { id: 'black-sesame-seeds-kala-til-70-g', name: 'Black Sesame Seeds (Kala Til)', size: '70 g', price: 190, image: '/products/loose/black-sesame-seeds.webp' },
       ],
       'Vatani': [
         { id: 'vatani-garam-masala-powder-140-g', name: 'Vatani Garam Masala Powder', size: '140 g', price: 930, image: '/products/list/vatani-garam-masala-powder-140-g.webp' },
@@ -259,9 +237,6 @@ export const listProducts = {
         { id: 'shezan-apple-jam-tin-1050-g', name: 'Shezan Apple Jam Tin', size: '1050 g', price: 620, image: '/products/list/shezan-apple-jam-tin-1050-g.webp' },
         { id: 'shezan-mango-jam-tin-1050-g', name: 'Shezan Mango Jam Tin', size: '1050 g', price: 620, image: '/products/list/shezan-mango-jam-tin-1050-g.webp' },
         { id: 'shezan-mango-jam-200-g', name: 'Shezan Mango Jam', size: '200 g', price: 190, image: '/products/list/shezan-mango-jam-200-g.webp' },
-        { id: 'shezan-mixed-fruit-jam-190-g', name: 'Shezan Mixed Fruit Jam', size: '190 g', price: 199, image: '/products/list/shezan-mixed-fruit-jam-190-g.webp' },
-        { id: 'shezan-apple-jam-190-g', name: 'Shezan Apple Jam', size: '190 g', price: 199, image: '/products/list/shezan-apple-jam-190-g.webp' },
-        { id: 'shezan-sweet-orange-marmalade-190-g', name: 'Shezan Sweet Orange Marmalade', size: '190 g', price: 199, image: '/products/list/shezan-sweet-orange-marmalade-190-g.webp' },
       ],
       'Marhaba': [
         { id: 'marhaba-honey-1-kg', name: 'Marhaba Honey', size: '1 kg', price: 1395, image: '/products/list/marhaba-honey-1-kg.webp' },
@@ -288,7 +263,6 @@ export const listProducts = {
         { id: 'swat-acacia-honey-1-kg', name: 'Swat Acacia Honey', size: '1 kg', price: 1345, image: '/products/list/swat-acacia-honey-1-kg.webp' },
         { id: 'swat-acacia-honey-500-g', name: 'Swat Acacia Honey', size: '500 g', price: 745, image: '/products/list/swat-acacia-honey-500-g.webp' },
         { id: 'swat-acacia-honey-250-g', name: 'Swat Acacia Honey', size: '250 g', price: 395, image: '/products/list/swat-acacia-honey-250-g.webp' },
-        { id: 'swat-acacia-honey-125-g', name: 'Swat Acacia Honey', size: '125 g', price: 369, image: '/products/list/swat-acacia-honey-125-g.webp' },
       ],
       'Salman\'s': [
         { id: 'salmans-pak-honey-1-kg', name: 'Salman\'s Pak Honey', size: '1 kg', price: 1395, image: '/products/list/salmans-pak-honey-1-kg.webp' },
@@ -308,9 +282,6 @@ export const listProducts = {
         { id: 'natures-home-crunchy-peanut-butter-340-g', name: 'Nature\'s Home Crunchy Peanut Butter', size: '340 g', price: 995, image: '/products/list/natures-home-crunchy-peanut-butter-340-g.webp' },
         { id: 'natures-home-creamy-peanut-butter-340-g', name: 'Nature\'s Home Creamy Peanut Butter', size: '340 g', price: 995, image: '/products/list/natures-home-creamy-peanut-butter-340-g.webp' },
       ],
-      'Hamdard': [
-        { id: 'hamdard-honey-250-g', name: 'Hamdard Honey', size: '250 g', price: 419, image: '/products/list/hamdard-honey-250-g.webp' },
-      ],
     },
     'rice-grains': {
       'Guard': [
@@ -319,7 +290,6 @@ export const listProducts = {
         { id: 'guard-sella-rice-1-kg', name: 'Guard Sella Rice', size: '1 kg', price: 515, image: '/products/list/guard-sella-rice-1-kg.webp' },
         { id: 'guard-brown-rice-1-5-kg', name: 'Guard Brown Rice', size: '1.5 kg', price: 795, image: '/products/list/guard-brown-rice-1-5-kg.webp' },
         { id: 'guard-ultimate-basmati-rice-5-kg', name: 'Guard Ultimate Basmati Rice', size: '5 kg', price: 2695, image: '/products/list/guard-ultimate-basmati-rice-5-kg.webp' },
-        { id: 'guard-super-kernel-basmati-rice-1-kg', name: 'Guard Super Kernel Basmati Rice', size: '1 kg', price: 510, image: '/products/list/guard-super-kernel-basmati-rice-1-kg.webp' },
       ],
       'Imran Super Mart': [
         { id: 'basmati-rice-5-kg', name: 'Basmati Rice', size: '5 kg', price: 2295, image: '/products/loose/basmati-rice.webp' },
@@ -327,12 +297,8 @@ export const listProducts = {
     },
     'baking-essentials': {
       'Imran Super Mart': [
-        { id: 'coconut-powder-1-kg', name: 'Coconut Powder', size: '1 kg', price: 1500, image: '/products/loose/coconut-powder.webp' },
         { id: 'meetha-soda-100-g', name: 'Meetha Soda', size: '100 g', price: 25, image: '/products/loose/meetha-soda.webp' },
         { id: 'cocoa-powder-80-g', name: 'Cocoa Powder', size: '80 g', price: 410, image: '/products/loose/cocoa-powder.webp' },
-      ],
-      'Eka': [
-        { id: 'eka-300-bread-improver-500-g', name: 'Eka-300 Bread Improver', size: '500 g', price: 685, image: '/products/list/eka-300-bread-improver-500-g.webp' },
       ],
       'Toppings & Syrups': [
         { id: 'youngs-crave-strawberry-topping-623-g', name: 'Young\'s Crave Strawberry Topping', size: '623 g', price: 695, image: '/products/list/youngs-crave-strawberry-topping-623-g.webp' },
@@ -347,7 +313,7 @@ export const listProducts = {
         { id: 'american-garden-original-pancake-syrup-355-ml', name: 'American Garden Original Pancake Syrup', size: '355 ml', price: 1395, image: '/products/list/american-garden-original-pancake-syrup-355-ml.webp' },
         { id: 'walls-carte-dor-chocolate-topping-1-2-kg', name: 'Wall\'s Carte D\'Or Chocolate Topping', size: '1.2 kg', price: 1475, image: '/products/list/walls-carte-dor-chocolate-topping-1-2-kg.webp' },
         { id: 'american-garden-blueberry-topping-filling-595-g', name: 'American Garden Blueberry Topping & Filling', size: '595 g', price: 2195, image: '/products/list/american-garden-blueberry-topping-filling-595-g.webp' },
-        { id: 'american-garden-strawberry-topping-filling-595-g', name: 'American Garden Strawberry Topping & Filling', size: '595 g', price: 2250, image: '/products/list/american-garden-strawberry-topping-filling-595-g.webp' },
+        { id: 'american-garden-strawberry-topping-filling-595-g', name: 'American Garden Strawberry Topping & Filling', size: '595 g', price: 2095, image: '/products/list/american-garden-strawberry-topping-filling-595-g.webp' },
       ],
       'Laziza': [
         { id: 'laziza-kheer-mix-155-g', name: 'Laziza Kheer Mix', size: '155 g', price: 180, image: '/products/list/laziza-kheer-mix-155-g.webp' },
@@ -388,9 +354,6 @@ export const listProducts = {
         { id: 'national-banana-jelly-80-g', name: 'National Banana Jelly', size: '80 g', price: 175, image: '/products/list/national-banana-jelly-80-g.webp' },
         { id: 'national-mango-jelly-80-g', name: 'National Mango Jelly', size: '80 g', price: 170, image: '/products/list/national-mango-jelly-80-g.webp' },
       ],
-      'Crispo': [
-        { id: 'crispo-orange-jelly-82-g', name: 'Crispo Orange Jelly', size: '82 g', price: 140, image: '/products/list/crispo-orange-jelly-82-g.webp' },
-      ],
     },
     'pasta-noodles': {
       'Bake Parlor': [
@@ -401,9 +364,6 @@ export const listProducts = {
     'canned-packaged-food': {
       'Imran Super Mart': [
         { id: 'dried-black-mushroom-200-g', name: 'Dried Black Mushroom', size: '200 g', price: 895, image: '/products/loose/dried-black-mushroom.webp' },
-      ],
-      'Jazaa': [
-        { id: 'jazaa-fried-onion-400-g', name: 'Jazaa Fried Onion', size: '400 g', price: 400, image: '/products/list/jazaa-fried-onion-400-g.webp' },
       ],
       'Knorr': [
         { id: 'knorr-chinese-hot-sour-soup-51-g', name: 'Knorr Chinese Hot & Sour Soup', size: '51 g', price: 170, image: '/products/list/knorr-chinese-hot-sour-soup-51-g.webp' },
@@ -421,10 +381,6 @@ export const listProducts = {
         { id: 'mara-red-kidney-beans-400-g', name: 'Mara Red Kidney Beans', size: '400 g', price: 295, image: '/products/list/mara-red-kidney-beans-400-g.webp' },
         { id: 'ben-dels-artichoke-hearts-400-g', name: 'Ben-Dels Artichoke Hearts', size: '400 g', price: 845, image: '/products/list/ben-dels-artichoke-hearts-400-g.webp' },
         { id: 'mitchells-sarson-ka-saag-425-g', name: 'Mitchell\'s Sarson Ka Saag', size: '425 g', price: 335, image: '/products/list/mitchells-sarson-ka-saag-425-g.webp' },
-        { id: 'novi-black-beans-400-g', name: 'Novi Black Beans', size: '400 g', price: 355, image: '/products/list/novi-black-beans-400-g.webp' },
-        { id: 'novi-red-kidney-beans-400-g', name: 'Novi Red Kidney Beans', size: '400 g', price: 355, image: '/products/list/novi-red-kidney-beans-400-g.webp' },
-        { id: 'novi-baked-beans-in-tomato-sauce-400-g', name: 'Novi Baked Beans in Tomato Sauce', size: '400 g', price: 355, image: '/products/list/novi-baked-beans-in-tomato-sauce-400-g.webp' },
-        { id: 'novi-chick-peas-400-g', name: 'Novi Chick Peas', size: '400 g', price: 355, image: '/products/list/novi-chick-peas-400-g.webp' },
       ],
       'Coconut & Condensed Milk': [
         { id: 'suree-thai-coconut-cream-400-ml', name: 'Suree Thai Coconut Cream', size: '400 ml', price: 695, image: '/products/list/suree-thai-coconut-cream-400-ml.webp' },
@@ -432,13 +388,10 @@ export const listProducts = {
         { id: 'comelle-sweetened-condensed-milk-397-g', name: 'Comelle Sweetened Condensed Milk', size: '397 g', price: 395, image: '/products/list/comelle-sweetened-condensed-milk-397-g.webp' },
         { id: 'millac-sweetened-condensed-milk-1-kg', name: 'Millac Sweetened Condensed Milk', size: '1 kg', price: 595, image: '/products/list/millac-sweetened-condensed-milk-1-kg.webp' },
         { id: 'millac-sweetened-condensed-milk-397-g', name: 'Millac Sweetened Condensed Milk', size: '397 g', price: 255, image: '/products/list/millac-sweetened-condensed-milk-397-g.webp' },
-        { id: 'comelle-sweetened-condensed-milk-1-kg', name: 'Comelle Sweetened Condensed Milk', size: '1 kg', price: 910, image: '/products/list/comelle-sweetened-condensed-milk-1-kg.webp' },
+        { id: 'comelle-sweetened-condensed-milk-1-kg', name: 'Comelle Sweetened Condensed Milk', size: '1 kg', price: 845, image: '/products/list/comelle-sweetened-condensed-milk-1-kg.webp' },
       ],
     },
     'sugar-sweeteners': {
-      'Chashnik': [
-        { id: 'chashnik-white-sugar-100-sachets-500-g', name: 'Chashnik White Sugar 100 Sachets', size: '500 g', price: 240, image: '/products/list/chashnik-white-sugar-100-sachets-500-g.webp' },
-      ],
       'Sugarie': [
         { id: 'sugarie-granulated-brown-sugar-500-g', name: 'Sugarie Granulated Brown Sugar', size: '500 g', price: 209, image: '/products/list/sugarie-granulated-brown-sugar-500-g.webp' },
         { id: 'sugarie-granulated-brown-sugar-1-kg', name: 'Sugarie Granulated Brown Sugar', size: '1 kg', price: 399, image: '/products/list/sugarie-granulated-brown-sugar-1-kg.webp' },
@@ -483,8 +436,6 @@ export const listProducts = {
         { id: 'shangrila-mixed-pickle-chunks-750-g', name: 'Shangrila Mixed Pickle Chunks', size: '750 g', price: 565, image: '/products/list/shangrila-mixed-pickle-chunks-750-g.webp' },
         { id: 'shangrila-mixed-pickle-in-oil-800-g', name: 'Shangrila Mixed Pickle in Oil', size: '800 g', price: 515, image: '/products/list/shangrila-mixed-pickle-in-oil-800-g.webp' },
         { id: 'shangrila-mango-pickle-in-oil-1-kg', name: 'Shangrila Mango Pickle in Oil', size: '1 kg', price: 515, image: '/products/list/shangrila-mango-pickle-in-oil-1-kg.webp' },
-        { id: 'shangrila-tomato-ketchup-225-g', name: 'Shangrila Tomato Ketchup', size: '225 g', price: 120, image: '/products/list/shangrila-tomato-ketchup-225-g.webp' },
-        { id: 'shangrila-chilli-garlic-sauce-225-g', name: 'Shangrila Chilli Garlic Sauce', size: '225 g', price: 120, image: '/products/list/shangrila-chilli-garlic-sauce-225-g.webp' },
       ],
       'Dipitt': [
         { id: 'dipitt-hot-sauce-60-ml', name: 'Dipitt Hot Sauce', size: '60 ml', price: 210, image: '/products/list/dipitt-hot-sauce-60-ml.webp' },
@@ -566,7 +517,6 @@ export const listProducts = {
         { id: 'key-brand-soya-sauce-300-ml', name: 'Key Brand Soya Sauce', size: '300 ml', price: 135, image: '/products/list/key-brand-soya-sauce-300-ml.webp' },
         { id: 'key-brand-worcestershire-sauce-225-ml', name: 'Key Brand Worcestershire Sauce', size: '225 ml', price: 155, image: '/products/list/key-brand-worcestershire-sauce-225-ml.webp' },
         { id: 'key-brand-steak-sauce-dip-marinade-350-g', name: 'Key Brand Steak Sauce Dip & Marinade', size: '350 g', price: 240, image: '/products/list/key-brand-steak-sauce-dip-marinade-350-g.webp' },
-        { id: 'key-brand-green-chilli-sauce-350-ml', name: 'Key Brand Green Chilli Sauce', size: '350 ml', price: 160, image: '/products/list/key-brand-green-chilli-sauce-350-ml.webp' },
       ],
       'American Garden': [
         { id: 'american-garden-louisiana-style-hot-sauce-88-ml', name: 'American Garden Louisiana Style Hot Sauce', size: '88 ml', price: 495, image: '/products/list/american-garden-louisiana-style-hot-sauce-88-ml.webp' },
@@ -632,7 +582,7 @@ export const listProducts = {
         { id: 'eco-xanthan-gum-100-g', name: 'Eco Xanthan Gum', size: '100 g', price: 495, image: '/products/list/eco-xanthan-gum-100-g.webp' },
         { id: 'eco-whole-grain-gluten-free-flour-700-g', name: 'Eco Whole Grain Gluten Free Flour', size: '700 g', price: 595, image: '/products/list/eco-whole-grain-gluten-free-flour-700-g.webp' },
         { id: 'eco-whole-grain-oats-flour-700-g', name: 'Eco Whole Grain Oats Flour', size: '700 g', price: 845, image: '/products/list/eco-whole-grain-oats-flour-700-g.webp' },
-        { id: 'eco-gluten-free-oat-fiber-500-g', name: 'Eco Gluten Free Oat Fiber', size: '500 g', price: 959, image: '/products/list/eco-gluten-free-oat-fiber-500-g.webp' },
+        { id: 'eco-gluten-free-oat-fiber-500-g', name: 'Eco Gluten Free Oat Fiber', size: '500 g', price: 795, image: '/products/list/eco-gluten-free-oat-fiber-500-g.webp' },
       ],
       'National': [
         { id: 'national-cornflour-250-g', name: 'National Cornflour', size: '250 g', price: 155, image: '/products/list/national-cornflour-250-g.webp' },
@@ -642,8 +592,8 @@ export const listProducts = {
   'beverages': {
     'tea': {
       'Lipton': [
-        { id: 'lipton-yellow-label-tea-900-g', name: 'Lipton Yellow Label Tea', size: '900 g', price: 1845, image: '/products/list/lipton-yellow-label-tea-900-g.webp' },
-        { id: 'lipton-yellow-label-tea-430-g', name: 'Lipton Yellow Label Tea', size: '430 g', price: 945, image: '/products/list/lipton-yellow-label-tea-430-g.webp' },
+        { id: 'lipton-yellow-label-tea-900-g', name: 'Lipton Yellow Label Tea', size: '900 g', price: 1945, image: '/products/list/lipton-yellow-label-tea-900-g.webp' },
+        { id: 'lipton-yellow-label-tea-430-g', name: 'Lipton Yellow Label Tea', size: '430 g', price: 1015, image: '/products/list/lipton-yellow-label-tea-430-g.webp' },
         { id: 'lipton-danedar-tea-430-g', name: 'Lipton Danedar Tea', size: '430 g', price: 875, image: '/products/list/lipton-danedar-tea-430-g.webp' },
         { id: 'lipton-elaichi-chai-3-in-1-sachet-20-g', name: 'Lipton Elaichi Chai 3-in-1 Sachet', size: '20 g', price: 95, image: '/products/list/lipton-elaichi-chai-3-in-1-sachet-20-g.webp' },
         { id: 'lipton-yellow-label-tea-170-g', name: 'Lipton Yellow Label Tea', size: '170 g', price: 420, image: '/products/list/lipton-yellow-label-tea-170-g.webp' },
@@ -657,12 +607,11 @@ export const listProducts = {
       'Vital': [
         { id: 'vital-tea-with-free-mug-900-g', name: 'Vital Tea with Free Mug', size: '900 g', price: 1795, image: '/products/list/vital-tea-with-free-mug-900-g.webp', freeGift: 'Vital mug' },
         { id: 'vital-tea-350-g', name: 'Vital Tea', size: '350 g', price: 695, image: '/products/list/vital-tea-350-g.webp' },
-        { id: 'vital-tea-85-g', name: 'Vital Tea', size: '85 g', price: 197, image: '/products/list/vital-tea-85-g.webp' },
+        { id: 'vital-tea-85-g', name: 'Vital Tea', size: '85 g', price: 175, image: '/products/list/vital-tea-85-g.webp' },
         { id: 'vital-tea-170-g', name: 'Vital Tea', size: '170 g', price: 375, image: '/products/list/vital-tea-170-g.webp' },
         { id: 'vital-tea-430-g', name: 'Vital Tea', size: '430 g', price: 895, image: '/products/list/vital-tea-430-g.webp' },
       ],
       'Imran Super Mart': [
-        { id: 'dried-lemon-grass-100-g', name: 'Dried Lemon Grass', size: '100 g', price: 113, image: '/products/loose/dried-lemon-grass.webp' },
         { id: 'peshawari-kahwa-85-g', name: 'Peshawari Kahwa', size: '85 g', price: 595, image: '/products/loose/peshawari-kahwa.webp' },
       ],
       'Deer': [
@@ -671,11 +620,6 @@ export const listProducts = {
         { id: 'deer-tea-tezpatti-karakdana-with-free-mug-850-g', name: 'Deer Tea Tezpatti Karakdana with Free Mug', size: '850 g', price: 1750, image: '/products/list/deer-tea-tezpatti-karakdana-with-free-mug.webp', freeGift: 'Ceramic mug' },
         { id: 'deer-tea-tezpatti-karakdana-170-g', name: 'Deer Tea Tezpatti Karakdana', size: '170 g', price: 370, image: '/products/list/deer-tea-tezpatti-karakdana-170-g.webp' },
         { id: 'deer-tea-extreme-170-g', name: 'Deer Tea Extreme', size: '170 g', price: 375, image: '/products/list/deer-tea-extreme-170-g.webp' },
-      ],
-      'Nestea': [
-        { id: 'nestea-cardamom-chai-500-g', name: 'Nestea Cardamom Chai', size: '500 g', price: 1340, image: '/products/list/nestea-cardamom-chai-500-g.webp' },
-        { id: 'nestea-peach-iced-tea-500-g', name: 'Nestea Peach Iced Tea', size: '500 g', price: 1469, image: '/products/list/nestea-peach-iced-tea-500-g.webp' },
-        { id: 'nestea-lemonade-powder-500-g', name: 'Nestea Lemonade Powder', size: '500 g', price: 1567, image: '/products/list/nestea-lemonade-powder-500-g.webp' },
       ],
       'Tapal': [
         { id: 'tapal-danedar-tea-430-g', name: 'Tapal Danedar Tea', size: '430 g', price: 945, image: '/products/list/tapal-danedar-tea-430-g.webp' },
@@ -687,8 +631,8 @@ export const listProducts = {
         { id: 'tapal-tezdum-170-g', name: 'Tapal Tezdum', size: '170 g', price: 395, image: '/products/list/tapal-tezdum-170-g.webp' },
       ],
       'Supreme': [
-        { id: 'supreme-tea-85-g', name: 'Supreme Tea', size: '85 g', price: 195, image: '/products/list/supreme-tea-85-g.webp' },
-        { id: 'supreme-tea-160-g', name: 'Supreme Tea', size: '160 g', price: 399, image: '/products/list/supreme-tea-160-g.webp' },
+        { id: 'supreme-tea-85-g', name: 'Supreme Tea', size: '85 g', price: 175, image: '/products/list/supreme-tea-85-g.webp' },
+        { id: 'supreme-tea-160-g', name: 'Supreme Tea', size: '160 g', price: 375, image: '/products/list/supreme-tea-160-g.webp' },
         { id: 'supreme-tea-170-g', name: 'Supreme Tea', size: '170 g', price: 399, image: '/products/list/supreme-tea-170-g.webp' },
         { id: 'supreme-tea-430-g', name: 'Supreme Tea', size: '430 g', price: 925, image: '/products/list/supreme-tea-430-g.webp' },
       ],
@@ -697,8 +641,8 @@ export const listProducts = {
       ],
       'Ahmad Tea': [
         { id: 'ahmad-tea-immune-lemon-ginger-turmeric-20-tea-bags', name: 'Ahmad Tea Immune (Lemon, Ginger & Turmeric)', size: '20 tea bags', price: 845, image: '/products/list/ahmad-tea-immune-lemon-ginger-turmeric-20-tea-bags.webp' },
-        { id: 'ahmad-tea-slim-lemon-mate-matcha-20-tea-bags', name: 'Ahmad Tea Slim (Lemon, Mate & Matcha)', size: '20 tea bags', price: 845, image: '/products/list/ahmad-tea-slim-lemon-mate-matcha-20-tea-bags.webp' },
-        { id: 'ahmad-tea-sleep-camomile-honey-lavender-20-tea-bags', name: 'Ahmad Tea Sleep (Camomile, Honey & Lavender)', size: '20 tea bags', price: 845, image: '/products/list/ahmad-tea-sleep-camomile-honey-lavender-20-tea-bags.webp' },
+        { id: 'ahmad-tea-slim-lemon-mate-matcha-20-tea-bags', name: 'Ahmad Tea Slim (Lemon, Mate & Matcha)', size: '20 tea bags', price: 805, image: '/products/list/ahmad-tea-slim-lemon-mate-matcha-20-tea-bags.webp' },
+        { id: 'ahmad-tea-sleep-camomile-honey-lavender-20-tea-bags', name: 'Ahmad Tea Sleep (Camomile, Honey & Lavender)', size: '20 tea bags', price: 805, image: '/products/list/ahmad-tea-sleep-camomile-honey-lavender-20-tea-bags.webp' },
       ],
       'Sliming Herb': [
         { id: 'sliming-herb-tea-50-tea-bags-41-g', name: 'Sliming Herb Tea', size: '50 tea bags, 41 g', price: 995, image: '/products/list/sliming-herb-tea-50-tea-bags-41-g.webp' },
@@ -770,23 +714,10 @@ export const listProducts = {
         { id: 'private-club-mocha-coffee-100-g', name: 'Private Club Mocha Coffee', size: '100 g', price: 1495, image: '/products/list/private-club-mocha-coffee-100-g.webp' },
         { id: 'private-club-almond-coffee-50-g', name: 'Private Club Almond Coffee', size: '50 g', price: 745, image: '/products/list/private-club-almond-coffee-50-g.webp' },
       ],
-      'Jacobs': [
-        { id: 'jacobs-kronung-100-g', name: 'Jacobs Kronung', size: '100 g', price: 1980, image: '/products/list/jacobs-kronung-100-g.webp' },
-        { id: 'jacobs-gold-100-g', name: 'Jacobs Gold', size: '100 g', price: 2650, image: '/products/list/jacobs-gold-100-g.webp' },
-        { id: 'jacobs-monarch-95-g', name: 'Jacobs Monarch', size: '95 g', price: 2199, image: '/products/list/jacobs-monarch-95-g.webp' },
-        { id: 'jacobs-monarch-47-5-g', name: 'Jacobs Monarch', size: '47.5 g', price: 1495, image: '/products/list/jacobs-monarch-47-5-g.webp' },
-      ],
-      'Segafredo': [
-        { id: 'segafredo-al-volo-granulated-coffee-100-g', name: 'Segafredo Al Volo Granulated Coffee', size: '100 g', price: 1890, image: '/products/list/segafredo-al-volo-granulated-coffee-100-g.webp' },
-        { id: 'segafredo-gold-freeze-dried-coffee-100-g', name: 'Segafredo Gold Freeze Dried Coffee', size: '100 g', price: 2390, image: '/products/list/segafredo-gold-freeze-dried-coffee-100-g.webp' },
-      ],
       'Davidoff': [
         { id: 'davidoff-fine-aroma-90-g', name: 'Davidoff Fine Aroma', size: '90 g', price: 2895, image: '/products/list/davidoff-fine-aroma-90-g.webp' },
         { id: 'davidoff-espresso-57-90-g', name: 'Davidoff Espresso 57', size: '90 g', price: 2895, image: '/products/list/davidoff-espresso-57-90-g.webp' },
         { id: 'davidoff-rich-aroma-90-g', name: 'Davidoff Rich Aroma', size: '90 g', price: 2895, image: '/products/list/davidoff-rich-aroma-90-g.webp' },
-      ],
-      'Lavazza': [
-        { id: 'lavazza-decaffeinato-ground-coffee-250-g', name: 'Lavazza Decaffeinato Ground Coffee', size: '250 g', price: 3695, image: '/products/list/lavazza-decaffeinato-ground-coffee-250-g.webp' },
       ],
       'Bean & Beyond': [
         { id: 'bean-beyond-vietnam-instant-coffee-100-g', name: 'Bean & Beyond Vietnam Instant Coffee', size: '100 g', price: 1995, image: '/products/list/bean-beyond-vietnam-instant-coffee-100-g.webp' },
@@ -822,12 +753,9 @@ export const listProducts = {
         { id: 'complan-strawberry-flavour-200-g', name: 'Complan Strawberry Flavour', size: '200 g', price: 695, image: '/products/list/complan-strawberry-flavour-200-g.webp' },
         { id: 'complan-strawberry-flavour-400-g', name: 'Complan Strawberry Flavour', size: '400 g', price: 1395, image: '/products/list/complan-strawberry-flavour-400-g.webp' },
       ],
-      'Comelle': [
-        { id: 'comelle-malty-malt-cocoa-powder-300-g', name: 'Comelle Malty Malt Cocoa Powder', size: '300 g', price: 800, image: '/products/list/comelle-malty-malt-cocoa-powder-300-g.webp' },
-      ],
       "Nature's Home": [
-        { id: 'natures-home-chocolate-malt-powder-15-g', name: "Nature's Home Chocolate Malt Powder", size: '15 g', price: 65, image: '/products/list/natures-home-chocolate-malt-powder-15-g.webp' },
-        { id: 'natures-home-chocolate-malt-powder-400-g', name: "Nature's Home Chocolate Malt Powder", size: '400 g', price: 950, image: '/products/list/natures-home-chocolate-malt-powder-400-g.webp' },
+        { id: 'natures-home-chocolate-malt-powder-15-g', name: "Nature's Home Chocolate Malt Powder", size: '15 g', price: 25, image: '/products/list/natures-home-chocolate-malt-powder-15-g.webp' },
+        { id: 'natures-home-chocolate-malt-powder-400-g', name: "Nature's Home Chocolate Malt Powder", size: '370 g', price: 945, image: '/products/list/natures-home-chocolate-malt-powder-400-g.webp' },
       ],
     },
     'juices': {
@@ -898,7 +826,7 @@ export const listProducts = {
         { id: 'shezan-twist-fruit-punch-200-ml', name: 'Shezan Twist Fruit Punch', size: '200 ml', price: 45, image: '/products/list/shezan-twist-fruit-punch-200-ml.webp' },
         { id: 'shezan-all-pure-mango-nectar-1-litre', name: 'Shezan All Pure Mango Nectar', size: '1 litre', price: 265, image: '/products/list/shezan-all-pure-mango-nectar-1-litre.webp' },
         { id: 'shezan-all-pure-apple-nectar-1-litre', name: 'Shezan All Pure Apple Nectar', size: '1 litre', price: 265, image: '/products/list/shezan-all-pure-apple-nectar-1-litre.webp' },
-        { id: 'shezan-100-orange-juice-1-litre', name: 'Shezan 100% Orange Juice', size: '1 litre', price: 430, image: '/products/list/shezan-100-orange-juice-1-litre.webp' },
+        { id: 'shezan-100-orange-juice-1-litre', name: 'Shezan 100% Orange Juice', size: '1 litre', price: 445, image: '/products/list/shezan-100-orange-juice-1-litre.webp' },
         { id: 'shezan-grape-glass-bottle-250-ml', name: 'Shezan Grape Glass Bottle', size: '250 ml', price: 120, image: '/products/list/shezan-grape-glass-bottle-250-ml.webp' },
         { id: 'shezan-mango-glass-bottle-pack-of-12-250-ml', name: 'Shezan Mango Glass Bottle (Pack of 12)', size: '12 x 250 ml', price: 1440, image: '/products/list/shezan-mango-glass-bottle-pack-of-12-250-ml.webp' },
         { id: 'shezan-lemon-barley-glass-bottle-pack-of-12-250-ml', name: 'Shezan Lemon Barley Glass Bottle (Pack of 12)', size: '12 x 250 ml', price: 1440, image: '/products/list/shezan-lemon-barley-glass-bottle-pack-of-12-250-ml.webp' },
@@ -918,10 +846,8 @@ export const listProducts = {
         { id: 'fresher-mango-nectar-250-ml', name: 'Fresher Mango Nectar', size: '250 ml', price: 95, image: '/products/list/fresher-mango-nectar-250-ml.webp' },
         { id: 'fresher-mango-juice-500-ml', name: 'Fresher Mango Juice', size: '500 ml', price: 135, image: '/products/list/fresher-mango-juice-500-ml.webp' },
         { id: 'fresher-mango-nectar-200-ml', name: 'Fresher Mango Nectar', size: '200 ml', price: 47, image: '/products/list/fresher-mango-nectar-200-ml.webp' },
-        { id: 'fresher-guava-nectar-250-ml', name: 'Fresher Guava Nectar', size: '250 ml', price: 100, image: '/products/list/fresher-guava-nectar-250-ml.webp' },
-        { id: 'fresher-peach-250-ml', name: 'Fresher Peach', size: '250 ml', price: 100, image: '/products/list/fresher-peach-250-ml.webp' },
-        { id: 'fresher-mango-nectar-350-ml', name: 'Fresher Mango Nectar', size: '350 ml', price: 110, image: '/products/list/fresher-mango-nectar-350-ml.webp' },
-        { id: 'fresher-guava-nectar-350-ml', name: 'Fresher Guava Nectar', size: '350 ml', price: 110, image: '/products/list/fresher-guava-nectar-350-ml.webp' },
+        { id: 'fresher-guava-nectar-250-ml', name: 'Fresher Guava Nectar', size: '250 ml', price: 95, image: '/products/list/fresher-guava-nectar-250-ml.webp' },
+        { id: 'fresher-peach-250-ml', name: 'Fresher Peach', size: '250 ml', price: 95, image: '/products/list/fresher-peach-250-ml.webp' },
         { id: 'fresher-orange-500-ml', name: 'Fresher Orange', size: '500 ml', price: 160, image: '/products/list/fresher-orange-500-ml.webp' },
         { id: 'fresher-red-grape-500-ml', name: 'Fresher Red Grape', size: '500 ml', price: 160, image: '/products/list/fresher-red-grape-500-ml.webp' },
         { id: 'fresher-peach-500-ml', name: 'Fresher Peach', size: '500 ml', price: 135, image: '/products/list/fresher-peach-500-ml.webp' },
@@ -929,7 +855,7 @@ export const listProducts = {
         { id: 'fresher-mango-no-added-sugar-500-ml', name: 'Fresher Mango No Added Sugar', size: '500 ml', price: 115, image: '/products/list/fresher-mango-no-added-sugar-500-ml.webp' },
         { id: 'fresher-peach-no-added-sugar-500-ml', name: 'Fresher Peach No Added Sugar', size: '500 ml', price: 115, image: '/products/list/fresher-peach-no-added-sugar-500-ml.webp' },
         { id: 'fresher-orange-no-added-sugar-500-ml', name: 'Fresher Orange No Added Sugar', size: '500 ml', price: 135, image: '/products/list/fresher-orange-no-added-sugar-500-ml.webp' },
-        { id: 'fresher-guava-no-added-sugar-500-ml', name: 'Fresher Guava No Added Sugar', size: '500 ml', price: 120, image: '/products/list/fresher-guava-no-added-sugar-500-ml.webp' },
+        { id: 'fresher-guava-no-added-sugar-500-ml', name: 'Fresher Guava No Added Sugar', size: '500 ml', price: 115, image: '/products/list/fresher-guava-no-added-sugar-500-ml.webp' },
         { id: 'fresher-pomegranate-no-added-sugar-500-ml', name: 'Fresher Pomegranate No Added Sugar', size: '500 ml', price: 135, image: '/products/list/fresher-pomegranate-no-added-sugar-500-ml.webp' },
         { id: 'fresher-orange-1-litre', name: 'Fresher Orange', size: '1 litre', price: 295, image: '/products/list/fresher-orange-1-litre.webp' },
         { id: 'fresher-mango-nectar-1-litre', name: 'Fresher Mango Nectar', size: '1 litre', price: 245, image: '/products/list/fresher-mango-nectar-1-litre.webp' },
@@ -942,11 +868,11 @@ export const listProducts = {
       ],
       'Nestle': [
         { id: 'nestle-nesfruta-apple-200-ml', name: 'Nestle Nesfruta Apple', size: '200 ml', price: 50, image: '/products/list/nestle-nesfruta-apple-200-ml.webp' },
-        { id: 'nestle-nesfruta-apple-1-litre', name: 'Nestle Nesfruta Apple', size: '1 litre', price: 250, image: '/products/list/nestle-nesfruta-apple-1-litre.webp' },
+        { id: 'nestle-nesfruta-apple-1-litre', name: 'Nestle Nesfruta Apple', size: '1 litre', price: 235, image: '/products/list/nestle-nesfruta-apple-1-litre.webp' },
         { id: 'nestle-nesfruta-mango-pack-of-24-200-ml', name: 'Nestle Nesfruta Mango (Pack of 24)', size: '24 x 200 ml', price: 1200, image: '/products/list/nestle-nesfruta-mango-pack-of-24-200-ml.webp' },
         { id: 'nestle-nesfruta-apple-pack-of-24-200-ml', name: 'Nestle Nesfruta Apple (Pack of 24)', size: '24 x 200 ml', price: 1200, image: '/products/list/nestle-nesfruta-apple-pack-of-24-200-ml.webp' },
-        { id: 'nestle-nesfruta-mango-pack-of-12-1-litre', name: 'Nestle Nesfruta Mango (Pack of 12)', size: '12 x 1 litre', price: 3000, image: '/products/list/nestle-nesfruta-mango-pack-of-12-1-litre.webp' },
-        { id: 'nestle-nesfruta-apple-pack-of-12-1-litre', name: 'Nestle Nesfruta Apple (Pack of 12)', size: '12 x 1 litre', price: 3000, image: '/products/list/nestle-nesfruta-apple-pack-of-12-1-litre.webp' },
+        { id: 'nestle-nesfruta-mango-pack-of-12-1-litre', name: 'Nestle Nesfruta Mango (Pack of 12)', size: '12 x 1 litre', price: 2880, image: '/products/list/nestle-nesfruta-mango-pack-of-12-1-litre.webp' },
+        { id: 'nestle-nesfruta-apple-pack-of-12-1-litre', name: 'Nestle Nesfruta Apple (Pack of 12)', size: '12 x 1 litre', price: 2820, image: '/products/list/nestle-nesfruta-apple-pack-of-12-1-litre.webp' },
       ],
       'Fruti Float': [
         { id: 'fruti-float-peach-can-240-ml', name: 'Fruti Float Peach Can', size: '240 ml', price: 120, image: '/products/list/fruti-float-peach-can-240-ml.webp' },
@@ -962,51 +888,6 @@ export const listProducts = {
         { id: 'co-fresh-coconut-milk-drink-pineapple-290-ml', name: 'Co Fresh Coconut Milk Drink Pineapple', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-pineapple-290-ml.webp' },
         { id: 'co-fresh-coconut-milk-drink-mocha-290-ml', name: 'Co Fresh Coconut Milk Drink Mocha', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-mocha-290-ml.webp' },
       ],
-      'Alraji': [
-        { id: 'alraji-mango-juice-1-litre', name: 'Alraji Mango Juice', size: '1 litre', price: 338, image: '/products/list/alraji-mango-juice-1-litre.webp' },
-        { id: 'alraji-pineapple-juice-1-litre', name: 'Alraji Pineapple Juice', size: '1 litre', price: 338, image: '/products/list/alraji-pineapple-juice-1-litre.webp' },
-        { id: 'alraji-peach-juice-1-litre', name: 'Alraji Peach Juice', size: '1 litre', price: 338, image: '/products/list/alraji-peach-juice-1-litre.webp' },
-        { id: 'alraji-cocktail-juice-1-litre', name: 'Alraji Cocktail Juice', size: '1 litre', price: 338, image: '/products/list/alraji-cocktail-juice-1-litre.webp' },
-        { id: 'alraji-pomegranate-juice-1-litre', name: 'Alraji Pomegranate Juice', size: '1 litre', price: 338, image: '/products/list/alraji-pomegranate-juice-1-litre.webp' },
-        { id: 'alraji-apple-juice-1-litre', name: 'Alraji Apple Juice', size: '1 litre', price: 338, image: '/products/list/alraji-apple-juice-1-litre.webp' },
-      ],
-      'Aylo': [
-        { id: 'aylo-mango-nectar-2-litre', name: 'Aylo Mango Nectar', size: '2 litre', price: 425, image: '/products/list/aylo-mango-nectar-2-litre.webp' },
-        { id: 'aylo-peach-nectar-2-litre', name: 'Aylo Peach Nectar', size: '2 litre', price: 425, image: '/products/list/aylo-peach-nectar-2-litre.webp' },
-        { id: 'aylo-apple-nectar-2-litre', name: 'Aylo Apple Nectar', size: '2 litre', price: 425, image: '/products/list/aylo-apple-nectar-2-litre.webp' },
-        { id: 'aylo-pomegranate-nectar-2-litre', name: 'Aylo Pomegranate Nectar', size: '2 litre', price: 425, image: '/products/list/aylo-pomegranate-nectar-2-litre.webp' },
-        { id: 'aylo-lychee-nectar-2-litre', name: 'Aylo Lychee Nectar', size: '2 litre', price: 395, image: '/products/list/aylo-lychee-nectar-2-litre.webp' },
-        { id: 'aylo-guava-nectar-2-litre', name: 'Aylo Guava Nectar', size: '2 litre', price: 395, image: '/products/list/aylo-guava-nectar-2-litre.webp' },
-        { id: 'aylo-mango-200-ml', name: 'Aylo Mango', size: '200 ml', price: 45, image: '/products/list/aylo-mango-200-ml.webp' },
-        { id: 'aylo-apple-200-ml', name: 'Aylo Apple', size: '200 ml', price: 45, image: '/products/list/aylo-apple-200-ml.webp' },
-        { id: 'aylo-peach-200-ml', name: 'Aylo Peach', size: '200 ml', price: 45, image: '/products/list/aylo-peach-200-ml.webp' },
-        { id: 'aylo-pomegranate-200-ml', name: 'Aylo Pomegranate', size: '200 ml', price: 45, image: '/products/list/aylo-pomegranate-200-ml.webp' },
-        { id: 'aylo-guava-200-ml', name: 'Aylo Guava', size: '200 ml', price: 45, image: '/products/list/aylo-guava-200-ml.webp' },
-        { id: 'aylo-mango-250-ml', name: 'Aylo Mango', size: '250 ml', price: 55, image: '/products/list/aylo-mango-250-ml.webp' },
-        { id: 'aylo-apple-250-ml', name: 'Aylo Apple', size: '250 ml', price: 55, image: '/products/list/aylo-apple-250-ml.webp' },
-        { id: 'aylo-peach-250-ml', name: 'Aylo Peach', size: '250 ml', price: 55, image: '/products/list/aylo-peach-250-ml.webp' },
-        { id: 'aylo-mango-500-ml', name: 'Aylo Mango', size: '500 ml', price: 100, image: '/products/list/aylo-mango-500-ml.webp' },
-        { id: 'aylo-apple-500-ml', name: 'Aylo Apple', size: '500 ml', price: 100, image: '/products/list/aylo-apple-500-ml.webp' },
-        { id: 'aylo-lychee-500-ml', name: 'Aylo Lychee', size: '500 ml', price: 100, image: '/products/list/aylo-lychee-500-ml.webp' },
-        { id: 'aylo-peach-500-ml', name: 'Aylo Peach', size: '500 ml', price: 100, image: '/products/list/aylo-peach-500-ml.webp' },
-        { id: 'aylo-pomegranate-500-ml', name: 'Aylo Pomegranate', size: '500 ml', price: 100, image: '/products/list/aylo-pomegranate-500-ml.webp' },
-        { id: 'aylo-guava-500-ml', name: 'Aylo Guava', size: '500 ml', price: 100, image: '/products/list/aylo-guava-500-ml.webp' },
-        { id: 'aylo-mango-1-litre', name: 'Aylo Mango', size: '1 litre', price: 190, image: '/products/list/aylo-mango-1-litre.webp' },
-        { id: 'aylo-apple-1-litre', name: 'Aylo Apple', size: '1 litre', price: 190, image: '/products/list/aylo-apple-1-litre.webp' },
-        { id: 'aylo-lychee-1-litre', name: 'Aylo Lychee', size: '1 litre', price: 190, image: '/products/list/aylo-lychee-1-litre.webp' },
-        { id: 'aylo-peach-1-litre', name: 'Aylo Peach', size: '1 litre', price: 190, image: '/products/list/aylo-peach-1-litre.webp' },
-        { id: 'aylo-pomegranate-1-litre', name: 'Aylo Pomegranate', size: '1 litre', price: 190, image: '/products/list/aylo-pomegranate-1-litre.webp' },
-        { id: 'aylo-guava-1-litre', name: 'Aylo Guava', size: '1 litre', price: 190, image: '/products/list/aylo-guava-1-litre.webp' },
-        { id: 'aylo-mango-tetra-pack-1-litre', name: 'Aylo Mango Tetra Pack', size: '1 litre', price: 220, image: '/products/list/aylo-mango-tetra-pack-1-litre.webp' },
-        { id: 'aylo-mango-pack-of-24-200-ml', name: 'Aylo Mango (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/aylo-mango-pack-of-24-200-ml.webp' },
-        { id: 'aylo-apple-pack-of-24-200-ml', name: 'Aylo Apple (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/aylo-apple-pack-of-24-200-ml.webp' },
-        { id: 'aylo-peach-pack-of-24-200-ml', name: 'Aylo Peach (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/aylo-peach-pack-of-24-200-ml.webp' },
-        { id: 'aylo-pomegranate-pack-of-24-200-ml', name: 'Aylo Pomegranate (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/aylo-pomegranate-pack-of-24-200-ml.webp' },
-        { id: 'aylo-guava-pack-of-24-200-ml', name: 'Aylo Guava (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/aylo-guava-pack-of-24-200-ml.webp' },
-      ],
-      'Tropico': [
-        { id: 'tropico-chaunsa-mango-fruit-drink-200-ml', name: 'Tropico Chaunsa Mango Fruit Drink', size: '200 ml', price: 45, image: '/products/list/tropico-chaunsa-mango-fruit-drink-200-ml.webp' },
-      ],
       'Malee': [
         { id: 'malee-coconut-water-330-ml', name: 'Malee Coconut Water', size: '330 ml', price: 525, image: '/products/list/malee-coconut-water-330-ml.webp' },
         { id: 'malee-coconut-water-1-litre', name: 'Malee Coconut Water', size: '1 litre', price: 1345, image: '/products/list/malee-coconut-water-1-litre.webp' },
@@ -1020,25 +901,9 @@ export const listProducts = {
         { id: 'slice-mango-pack-of-24-200-ml', name: 'Slice Mango (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/slice-mango-pack-of-24-200-ml.webp' },
         { id: 'slice-mango-pack-of-6-1-litre', name: 'Slice Mango (Pack of 6)', size: '6 x 1 litre', price: 1230, image: '/products/list/slice-mango-pack-of-6-1-litre.webp' },
       ],
-      'Vivo': [
-        { id: 'vivo-mango-250-ml', name: 'Vivo Mango', size: '250 ml', price: 60, image: '/products/list/vivo-mango-250-ml.webp' },
-        { id: 'vivo-mango-500-ml', name: 'Vivo Mango', size: '500 ml', price: 100, image: '/products/list/vivo-mango-500-ml.webp' },
-        { id: 'vivo-mango-1-litre', name: 'Vivo Mango', size: '1 litre', price: 180, image: '/products/list/vivo-mango-1-litre.webp' },
-        { id: 'vivo-mango-2-litre', name: 'Vivo Mango', size: '2 litre', price: 360, image: '/products/list/vivo-mango-2-litre.webp' },
-      ],
       'Haleeb': [
         { id: 'haleeb-tropico-chaunsa-1-litre', name: 'Haleeb Tropico Chaunsa', size: '1 litre', price: 210, image: '/products/list/haleeb-tropico-chaunsa-1-litre.webp' },
         { id: 'haleeb-chaunsa-pack-of-24-200-ml', name: 'Haleeb Chaunsa (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/haleeb-chaunsa-pack-of-24-200-ml.webp' },
-      ],
-      'Tops': [
-        { id: 'tops-frootopia-mango-pack-of-12-500-ml', name: 'Tops Frootopia Mango (Pack of 12)', size: '12 x 500 ml', price: 1320, image: '/products/list/tops-frootopia-mango-pack-of-12-500-ml.webp' },
-        { id: 'tops-frootopia-peach-pack-of-12-500-ml', name: 'Tops Frootopia Peach (Pack of 12)', size: '12 x 500 ml', price: 1320, image: '/products/list/tops-frootopia-peach-pack-of-12-500-ml.webp' },
-        { id: 'tops-mango-bottle-pack-of-12-250-ml', name: 'Tops Mango Bottle (Pack of 12)', size: '12 x 250 ml', price: 1320, image: '/products/list/tops-mango-bottle-pack-of-12-250-ml.webp' },
-        { id: 'tops-lychee-bottle-pack-of-12-250-ml', name: 'Tops Lychee Bottle (Pack of 12)', size: '12 x 250 ml', price: 1320, image: '/products/list/tops-lychee-bottle-pack-of-12-250-ml.webp' },
-        { id: 'tops-pineapple-bottle-pack-of-12-250-ml', name: 'Tops Pineapple Bottle (Pack of 12)', size: '12 x 250 ml', price: 1320, image: '/products/list/tops-pineapple-bottle-pack-of-12-250-ml.webp' },
-      ],
-      'Juice Up': [
-        { id: 'juice-up-apple-pack-of-24-200-ml', name: 'Juice Up Apple (Pack of 24)', size: '24 x 200 ml', price: 960, image: '/products/list/juice-up-apple-pack-of-24-200-ml.webp' },
       ],
       'Joiner': [
         { id: 'joiner-lychee-juice-320-ml', name: 'Joiner Lychee Juice', size: '320 ml', price: 335, image: '/products/list/joiner-lychee-juice-320-ml.webp' },
@@ -1056,7 +921,6 @@ export const listProducts = {
         { id: 'dewdrop-coconut-milk-drink-mango-290-ml', name: 'Dewdrop Coconut Milk Drink Mango', size: '290 ml', price: 375, image: '/products/list/dewdrop-coconut-milk-drink-mango-290-ml.webp' },
         { id: 'dewdrop-coconut-milk-drink-rose-290-ml', name: 'Dewdrop Coconut Milk Drink Rose', size: '290 ml', price: 375, image: '/products/list/dewdrop-coconut-milk-drink-rose-290-ml.webp' },
         { id: 'dewdrop-coconut-milk-drink-banana-290-ml', name: 'Dewdrop Coconut Milk Drink Banana', size: '290 ml', price: 375, image: '/products/list/dewdrop-coconut-milk-drink-banana-290-ml.webp' },
-        { id: 'dewdrop-coconut-milk-drink-coffee-290-ml', name: 'Dewdrop Coconut Milk Drink Coffee', size: '290 ml', price: 375, image: '/products/list/dewdrop-coconut-milk-drink-coffee-290-ml.webp' },
         { id: 'dewdrop-popping-boba-lychee-230-ml', name: 'Dewdrop Popping Boba Lychee', size: '230 ml', price: 250, image: '/products/list/dewdrop-popping-boba-lychee-230-ml.webp' },
         { id: 'dewdrop-popping-boba-mango-passion-fruit-230-ml', name: 'Dewdrop Popping Boba Mango Passion Fruit', size: '230 ml', price: 250, image: '/products/list/dewdrop-popping-boba-mango-passion-fruit-230-ml.webp' },
       ],
@@ -1064,19 +928,7 @@ export const listProducts = {
         { id: 'mr-falooda-drink-melon-290-ml', name: 'Mr. Falooda Drink Melon', size: '290 ml', price: 345, image: '/products/list/mr-falooda-drink-melon-290-ml.webp' },
         { id: 'mr-falooda-drink-rose-290-ml', name: 'Mr. Falooda Drink Rose', size: '290 ml', price: 345, image: '/products/list/mr-falooda-drink-rose-290-ml.webp' },
         { id: 'mr-falooda-drink-banana-290-ml', name: 'Mr. Falooda Drink Banana', size: '290 ml', price: 345, image: '/products/list/mr-falooda-drink-banana-290-ml.webp' },
-        { id: 'mr-falooda-drink-almond-290-ml', name: 'Mr. Falooda Drink Almond', size: '290 ml', price: 375, image: '/products/list/mr-falooda-drink-almond-290-ml.webp' },
-      ],
-      'Froot Full': [
-        { id: 'froot-full-pomegranate-reduced-calorie-nectar-2-litre', name: 'Froot Full Pomegranate Reduced Calorie Nectar', size: '2 litre', price: 450, image: '/products/list/froot-full-pomegranate-reduced-calorie-nectar-2-litre.webp' },
-        { id: 'froot-full-lychee-reduced-calorie-nectar-2-litre', name: 'Froot Full Lychee Reduced Calorie Nectar', size: '2 litre', price: 450, image: '/products/list/froot-full-lychee-reduced-calorie-nectar-2-litre.webp' },
-        { id: 'froot-full-mango-reduced-calorie-nectar-2-litre', name: 'Froot Full Mango Reduced Calorie Nectar', size: '2 litre', price: 450, image: '/products/list/froot-full-mango-reduced-calorie-nectar-2-litre.webp' },
-        { id: 'froot-full-peach-reduced-calorie-nectar-2-litre', name: 'Froot Full Peach Reduced Calorie Nectar', size: '2 litre', price: 450, image: '/products/list/froot-full-peach-reduced-calorie-nectar-2-litre.webp' },
-        { id: 'froot-full-apple-reduced-calorie-nectar-2-litre', name: 'Froot Full Apple Reduced Calorie Nectar', size: '2 litre', price: 450, image: '/products/list/froot-full-apple-reduced-calorie-nectar-2-litre.webp' },
-        { id: 'froot-full-lemon-reduced-calorie-nectar-2-litre', name: 'Froot Full Lemon Reduced Calorie Nectar', size: '2 litre', price: 450, image: '/products/list/froot-full-lemon-reduced-calorie-nectar-2-litre.webp' },
-      ],
-      'Fruti': [
-        { id: 'fruti-pomegranate-nectar-250-ml', name: 'Fruti Pomegranate Nectar', size: '250 ml', price: 140, image: '/products/list/fruti-pomegranate-nectar-250-ml.webp' },
-        { id: 'fruti-pome-glass-bottle-750-ml', name: 'Fruti Pome Glass Bottle', size: '750 ml', price: 370, image: '/products/list/fruti-pome-glass-bottle-750-ml.webp' },
+        { id: 'mr-falooda-drink-almond-290-ml', name: 'Mr. Falooda Drink Almond', size: '290 ml', price: 345, image: '/products/list/mr-falooda-drink-almond-290-ml.webp' },
       ],
     },
     'syrups': {
@@ -1084,9 +936,6 @@ export const listProducts = {
         { id: '1883-kiwi-syrup-1-litre', name: '1883 Kiwi Syrup', size: '1 litre', price: 4100, image: '/products/list/1883-kiwi-syrup-1-litre.webp' },
         { id: '1883-iced-peach-syrup-1-litre', name: '1883 Iced Peach Syrup', size: '1 litre', price: 4500, image: '/products/list/1883-iced-peach-syrup-1-litre.webp' },
         { id: '1883-strawberry-syrup-1-litre', name: '1883 Strawberry Syrup', size: '1 litre', price: 4500, image: '/products/list/1883-strawberry-syrup-1-litre.webp' },
-        { id: '1883-lime-syrup-1-litre', name: '1883 Lime Syrup', size: '1 litre', price: 3690, image: '/products/list/1883-lime-syrup-1-litre.webp' },
-        { id: '1883-caramel-syrup-1-litre', name: '1883 Caramel Syrup', size: '1 litre', price: 3690, image: '/products/list/1883-caramel-syrup-1-litre.webp' },
-        { id: '1883-hazelnut-syrup-1-litre', name: '1883 Hazelnut Syrup', size: '1 litre', price: 3690, image: '/products/list/1883-hazelnut-syrup-1-litre.webp' },
       ],
       'Shezan': [
         { id: 'shezan-orange-squash-800-ml', name: 'Shezan Orange Squash', size: '800 ml', price: 450, image: '/products/list/shezan-orange-squash-800-ml.webp' },
@@ -1118,7 +967,6 @@ export const listProducts = {
         { id: 'coca-cola-bottle-2-25-litre', name: 'Coca-Cola Bottle', size: '2.25 litre', price: 215, image: '/products/list/coca-cola-bottle-2-25-litre.webp' },
         { id: 'coca-cola-zero-can-250-ml', name: 'Coca-Cola Zero Can', size: '250 ml', price: 95, image: '/products/list/coca-cola-zero-can-250-ml.webp' },
         { id: 'coca-cola-zero-bottle-pack-of-12-350-ml', name: 'Coca-Cola Zero Bottle (Pack of 12)', size: '12 x 350 ml', price: 780, image: '/products/list/coca-cola-zero-bottle-pack-of-12-350-ml.webp' },
-        { id: 'coca-cola-zero-bottle-1-litre', name: 'Coca-Cola Zero Bottle', size: '1 litre', price: 128, image: '/products/list/coca-cola-zero-bottle-1-litre.webp' },
         { id: 'coca-cola-can-pack-of-12-250-ml', name: 'Coca-Cola Can (Pack of 12)', size: '12 x 250 ml', price: 1140, image: '/products/list/coca-cola-can-pack-of-12-250-ml.webp' },
         { id: 'coca-cola-zero-can-pack-of-12-250-ml', name: 'Coca-Cola Zero Can (Pack of 12)', size: '12 x 250 ml', price: 1140, image: '/products/list/coca-cola-zero-can-pack-of-12-250-ml.webp' },
         { id: 'coca-cola-bottle-pack-of-12-350-ml', name: 'Coca-Cola Bottle (Pack of 12)', size: '12 x 350 ml', price: 780, image: '/products/list/coca-cola-bottle-pack-of-12-350-ml.webp' },
@@ -1137,9 +985,8 @@ export const listProducts = {
         { id: 'sprite-bottle-350-ml', name: 'Sprite Bottle', size: '350 ml', price: 65, image: '/products/list/sprite-bottle-350-ml.webp' },
         { id: 'sprite-bottle-1-litre', name: 'Sprite Bottle', size: '1 litre', price: 120, image: '/products/list/sprite-bottle-1-litre.webp' },
         { id: 'sprite-bottle-2-litre', name: 'Sprite Bottle', size: '2 litre', price: 185, image: '/products/list/sprite-bottle-2-litre.webp' },
-        { id: 'sprite-bottle-2-25-litre', name: 'Sprite Bottle', size: '2.25 litre', price: 250, image: '/products/list/sprite-bottle-2-25-litre.webp' },
+        { id: 'sprite-bottle-2-25-litre', name: 'Sprite Bottle', size: '2.25 litre', price: 200, image: '/products/list/sprite-bottle-2-25-litre.webp' },
         { id: 'sprite-zero-bottle-350-ml', name: 'Sprite Zero Bottle', size: '350 ml', price: 65, image: '/products/list/sprite-zero-bottle-350-ml.webp' },
-        { id: 'sprite-zero-bottle-1-litre', name: 'Sprite Zero Bottle', size: '1 litre', price: 128, image: '/products/list/sprite-zero-bottle-1-litre.webp' },
         { id: 'sprite-lemon-mint-bottle-350-ml', name: 'Sprite Lemon Mint Bottle', size: '350 ml', price: 65, image: '/products/list/sprite-lemon-mint-bottle-350-ml.webp' },
         { id: 'sprite-lemon-mint-bottle-500-ml', name: 'Sprite Lemon Mint Bottle', size: '500 ml', price: 85, image: '/products/list/sprite-lemon-mint-bottle-500-ml.webp' },
         { id: 'sprite-lemon-mint-bottle-1-5-litre', name: 'Sprite Lemon Mint Bottle', size: '1.5 litre', price: 165, image: '/products/list/sprite-lemon-mint-bottle-1-5-litre.webp' },
@@ -1151,7 +998,6 @@ export const listProducts = {
         { id: 'sprite-bottle-pack-of-6-2-litre', name: 'Sprite Bottle (Pack of 6)', size: '6 x 2 litre', price: 1110, image: '/products/list/sprite-bottle-pack-of-6-2-litre.webp' },
         { id: 'sprite-zero-bottle-pack-of-12-350-ml', name: 'Sprite Zero Bottle (Pack of 12)', size: '12 x 350 ml', price: 780, image: '/products/list/sprite-zero-bottle-pack-of-12-350-ml.webp' },
         { id: 'sprite-zero-bottle-pack-of-12-500-ml', name: 'Sprite Zero Bottle (Pack of 12)', size: '12 x 500 ml', price: 1020, image: '/products/list/sprite-zero-bottle-pack-of-12-500-ml.webp' },
-        { id: 'sprite-zero-bottle-pack-of-6-1-litre', name: 'Sprite Zero Bottle (Pack of 6)', size: '6 x 1 litre', price: 960, image: '/products/list/sprite-zero-bottle-pack-of-6-1-litre.webp' },
         { id: 'sprite-zero-bottle-pack-of-6-1-5-litre', name: 'Sprite Zero Bottle (Pack of 6)', size: '6 x 1.5 litre', price: 990, image: '/products/list/sprite-zero-bottle-pack-of-6-1-5-litre.webp' },
         { id: 'sprite-lemon-mint-bottle-pack-of-12-350-ml', name: 'Sprite Lemon Mint Bottle (Pack of 12)', size: '12 x 350 ml', price: 780, image: '/products/list/sprite-lemon-mint-bottle-pack-of-12-350-ml.webp' },
         { id: 'sprite-lemon-mint-bottle-pack-of-12-500-ml', name: 'Sprite Lemon Mint Bottle (Pack of 12)', size: '12 x 500 ml', price: 1020, image: '/products/list/sprite-lemon-mint-bottle-pack-of-12-500-ml.webp' },
@@ -1243,13 +1089,12 @@ export const listProducts = {
         { id: 'next-cola-bottle-300-ml', name: 'Next Cola Bottle', size: '300 ml', price: 50, image: '/products/list/next-cola-bottle-300-ml.webp' },
         { id: 'next-cola-bottle-500-ml', name: 'Next Cola Bottle', size: '500 ml', price: 65, image: '/products/list/next-cola-bottle-500-ml.webp' },
         { id: 'next-cola-bottle-1-litre', name: 'Next Cola Bottle', size: '1 litre', price: 105, image: '/products/list/next-cola-bottle-1-litre.webp' },
-        { id: 'next-cola-bottle-2-25-litre', name: 'Next Cola Bottle', size: '2.25 litre', price: 220, image: '/products/list/next-cola-bottle-2-25-litre.webp' },
         { id: 'next-fizz-up-can-250-ml', name: 'Next Fizz Up Can', size: '250 ml', price: 85, image: '/products/list/next-fizz-up-can-250-ml.webp' },
-        { id: 'next-fizz-up-zero-can-250-ml', name: 'Next Fizz Up Zero Can', size: '250 ml', price: 90, image: '/products/list/next-fizz-up-zero-can-250-ml.webp' },
+        { id: 'next-fizz-up-zero-can-250-ml', name: 'Next Fizz Up Zero Can', size: '250 ml', price: 85, image: '/products/list/next-fizz-up-zero-can-250-ml.webp' },
         { id: 'next-fizz-up-bottle-300-ml', name: 'Next Fizz Up Bottle', size: '300 ml', price: 50, image: '/products/list/next-fizz-up-bottle-300-ml.webp' },
         { id: 'next-fizz-up-bottle-500-ml', name: 'Next Fizz Up Bottle', size: '500 ml', price: 65, image: '/products/list/next-fizz-up-bottle-500-ml.webp' },
         { id: 'next-fizz-up-bottle-1-litre', name: 'Next Fizz Up Bottle', size: '1 litre', price: 105, image: '/products/list/next-fizz-up-bottle-1-litre.webp' },
-        { id: 'next-fizz-up-bottle-2-25-litre', name: 'Next Fizz Up Bottle', size: '2.25 litre', price: 220, image: '/products/list/next-fizz-up-bottle-2-25-litre.webp' },
+        { id: 'next-fizz-up-bottle-2-25-litre', name: 'Next Fizz Up Bottle', size: '2.25 litre', price: 188, image: '/products/list/next-fizz-up-bottle-2-25-litre.webp' },
         { id: 'next-rango-bottle-1-5-litre', name: 'Next Rango Bottle', size: '1.5 litre', price: 140, image: '/products/list/next-rango-bottle-1-5-litre.webp' },
         { id: 'next-dare-bottle-1-5-litre', name: 'Next Dare Bottle', size: '1.5 litre', price: 140, image: '/products/list/next-dare-bottle-1-5-litre.webp' },
       ],
@@ -1265,21 +1110,13 @@ export const listProducts = {
         { id: 'murree-brewery-bigg-apple-bottle-1-5-litre', name: 'Murree Brewery Bigg Apple Bottle', size: '1.5 litre', price: 155, image: '/products/list/murree-brewery-bigg-apple-bottle-1-5-litre.webp' },
         { id: 'murree-brewery-bigg-lychee-bottle-500-ml', name: 'Murree Brewery Bigg Lychee Bottle', size: '500 ml', price: 80, image: '/products/list/murree-brewery-bigg-lychee-bottle-500-ml.webp' },
         { id: 'murree-brewery-bigg-lychee-bottle-1-5-litre', name: 'Murree Brewery Bigg Lychee Bottle', size: '1.5 litre', price: 155, image: '/products/list/murree-brewery-bigg-lychee-bottle-1-5-litre.webp' },
-        { id: 'murree-brewery-zeera-drink-bottle-250-ml', name: 'Murree Brewery Zeera Drink Bottle', size: '250 ml', price: 80, image: '/products/list/murree-brewery-zeera-drink-bottle-250-ml.webp' },
-        { id: 'murree-brewery-bigg-apple-bottle-300-ml', name: 'Murree Brewery Bigg Apple Bottle', size: '300 ml', price: 60, image: '/products/list/murree-brewery-bigg-apple-bottle-300-ml.webp' },
-        { id: 'murree-brewery-bigg-lychee-bottle-300-ml', name: 'Murree Brewery Bigg Lychee Bottle', size: '300 ml', price: 60, image: '/products/list/murree-brewery-bigg-lychee-bottle-300-ml.webp' },
-        { id: 'murree-brewery-bigg-apple-bottle-pack-of-12-300-ml', name: 'Murree Brewery Bigg Apple Bottle (Pack of 12)', size: '12 x 300 ml', price: 720, image: '/products/list/murree-brewery-bigg-apple-bottle-pack-of-12-300-ml.webp' },
+        { id: 'murree-brewery-zeera-drink-bottle-250-ml', name: 'Murree Brewery Zeera Drink Bottle', size: '250 ml', price: 85, image: '/products/list/murree-brewery-zeera-drink-bottle-250-ml.webp' },
         { id: 'murree-brewery-bigg-apple-bottle-pack-of-12-500-ml', name: 'Murree Brewery Bigg Apple Bottle (Pack of 12)', size: '12 x 500 ml', price: 960, image: '/products/list/murree-brewery-bigg-apple-bottle-pack-of-12-500-ml.webp' },
         { id: 'murree-brewery-bigg-apple-bottle-pack-of-6-1-5-litre', name: 'Murree Brewery Bigg Apple Bottle (Pack of 6)', size: '6 x 1.5 litre', price: 930, image: '/products/list/murree-brewery-bigg-apple-bottle-pack-of-6-1-5-litre.webp' },
-        { id: 'murree-brewery-bigg-lychee-bottle-pack-of-12-300-ml', name: 'Murree Brewery Bigg Lychee Bottle (Pack of 12)', size: '12 x 300 ml', price: 720, image: '/products/list/murree-brewery-bigg-lychee-bottle-pack-of-12-300-ml.webp' },
         { id: 'murree-brewery-bigg-lychee-bottle-pack-of-12-500-ml', name: 'Murree Brewery Bigg Lychee Bottle (Pack of 12)', size: '12 x 500 ml', price: 960, image: '/products/list/murree-brewery-bigg-lychee-bottle-pack-of-12-500-ml.webp' },
         { id: 'murree-brewery-bigg-lychee-bottle-pack-of-6-1-5-litre', name: 'Murree Brewery Bigg Lychee Bottle (Pack of 6)', size: '6 x 1.5 litre', price: 930, image: '/products/list/murree-brewery-bigg-lychee-bottle-pack-of-6-1-5-litre.webp' },
         { id: 'murree-brewery-peach-malt-can-250-ml', name: 'Murree Brewery Peach Malt Can', size: '250 ml', price: 85, image: '/products/list/murree-brewery-peach-malt-can-250-ml.webp' },
-        { id: 'murree-brewery-peach-malt-330-ml', name: 'Murree Brewery Peach Malt', size: '330 ml', price: 85, image: '/products/list/murree-brewery-peach-malt-330-ml.webp' },
-        { id: 'murree-brewery-lemon-malt-300-ml', name: 'Murree Brewery Lemon Malt', size: '300 ml', price: 85, image: '/products/list/murree-brewery-lemon-malt-300-ml.webp' },
-        { id: 'murree-brewery-pineapple-malt-300-ml', name: 'Murree Brewery Pineapple Malt', size: '300 ml', price: 85, image: '/products/list/murree-brewery-pineapple-malt-300-ml.webp' },
         { id: 'murree-brewery-peach-malt-pack-of-12-250-ml', name: 'Murree Brewery Peach Malt (Pack of 12)', size: '12 x 250 ml', price: 1020, image: '/products/list/murree-brewery-peach-malt-pack-of-12-250-ml.webp' },
-        { id: 'murree-brewery-mood-lemon-malt-pack-of-24-300-ml', name: 'Murree Brewery Mood Lemon Malt (Pack of 24)', size: '24 x 300 ml', price: 2040, image: '/products/list/murree-brewery-mood-lemon-malt-pack-of-24-300-ml.webp' },
       ],
       'Moussy': [
         { id: 'moussy-classic-malt-drink-330-ml', name: 'Moussy Classic Malt Drink', size: '330 ml', price: 485, image: '/products/list/moussy-classic-malt-drink-330-ml.webp' },
@@ -1292,19 +1129,7 @@ export const listProducts = {
         { id: 'barbican-pomegranate-malt-drink-330-ml', name: 'Barbican Pomegranate Malt Drink', size: '330 ml', price: 295, image: '/products/list/barbican-pomegranate-malt-drink-330-ml.webp' },
         { id: 'barbican-lemon-malt-drink-330-ml', name: 'Barbican Lemon Malt Drink', size: '330 ml', price: 295, image: '/products/list/barbican-lemon-malt-drink-330-ml.webp' },
         { id: 'barbican-peach-malt-drink-330-ml', name: 'Barbican Peach Malt Drink', size: '330 ml', price: 295, image: '/products/list/barbican-peach-malt-drink-330-ml.webp' },
-        { id: 'barbican-fusion-malt-drink-330-ml', name: 'Barbican Fusion Malt Drink', size: '330 ml', price: 325, image: '/products/list/barbican-fusion-malt-drink-330-ml.webp' },
         { id: 'barbican-classic-malt-drink-330-ml', name: 'Barbican Classic Malt Drink', size: '330 ml', price: 295, image: '/products/list/barbican-classic-malt-drink-330-ml.webp' },
-      ],
-      'Sufi': [
-        { id: 'sufi-cola-can-250-ml', name: 'Sufi Cola Can', size: '250 ml', price: 100, image: '/products/list/sufi-cola-can-250-ml.webp' },
-        { id: 'sufi-laman-can-250-ml', name: 'Sufi Laman Can', size: '250 ml', price: 100, image: '/products/list/sufi-laman-can-250-ml.webp' },
-      ],
-      'Star': [
-        { id: 'star-red-apple-bottle-1-5-litre', name: 'Star Red Apple Bottle', size: '1.5 litre', price: 150, image: '/products/list/star-red-apple-bottle-1-5-litre.webp' },
-        { id: 'star-red-lychee-bottle-1-5-litre', name: 'Star Red Lychee Bottle', size: '1.5 litre', price: 150, image: '/products/list/star-red-lychee-bottle-1-5-litre.webp' },
-      ],
-      'Fresher': [
-        { id: 'fresher-lychee-fizzy-drink-1-5-litre', name: 'Fresher Lychee Fizzy Drink', size: '1.5 litre', price: 140, image: '/products/list/fresher-lychee-fizzy-drink-1-5-litre.webp' },
       ],
     },
     'energy-drinks': {
@@ -1322,7 +1147,6 @@ export const listProducts = {
         { id: 'gatorade-blue-bolt-500-ml', name: 'Gatorade Blue Bolt', size: '500 ml', price: 105, image: '/products/list/gatorade-blue-bolt-500-ml.webp' },
         { id: 'gatorade-tropical-fruit-500-ml', name: 'Gatorade Tropical Fruit', size: '500 ml', price: 105, image: '/products/list/gatorade-tropical-fruit-500-ml.webp' },
         { id: 'gatorade-lemon-lime-500-ml', name: 'Gatorade Lemon Lime', size: '500 ml', price: 105, image: '/products/list/gatorade-lemon-lime-500-ml.webp' },
-        { id: 'gatorade-no-sugar-lemon-lime-pack-of-12-500-ml', name: 'Gatorade No Sugar Lemon Lime (Pack of 12)', size: '12 x 500 ml', price: 1200, image: '/products/list/gatorade-no-sugar-lemon-lime-pack-of-12-500-ml.webp' },
         { id: 'gatorade-blue-bolt-pack-of-12-500-ml', name: 'Gatorade Blue Bolt (Pack of 12)', size: '12 x 500 ml', price: 1260, image: '/products/list/gatorade-blue-bolt-pack-of-12-500-ml.webp' },
       ],
       'Revive': [
@@ -1331,14 +1155,9 @@ export const listProducts = {
         { id: 'revive-lychee-burst-pack-of-12-300-ml', name: 'Revive Lychee Burst (Pack of 12)', size: '12 x 300 ml', price: 600, image: '/products/list/revive-lychee-burst-pack-of-12-300-ml.webp' },
         { id: 'revive-lemonade-twist-pack-of-12-300-ml', name: 'Revive Lemonade Twist (Pack of 12)', size: '12 x 300 ml', price: 600, image: '/products/list/revive-lemonade-twist-pack-of-12-300-ml.webp' },
       ],
-      'Booster': [
-        { id: 'booster-stimulant-drink-250-ml', name: 'Booster Stimulant Drink', size: '250 ml', price: 86, image: '/products/list/booster-stimulant-drink-250-ml.webp' },
-      ],
       'Sting': [
-        { id: 'sting-berry-blast-300-ml', name: 'Sting Berry Blast', size: '300 ml', price: 75, image: '/products/list/sting-berry-blast-300-ml.webp' },
         { id: 'sting-berry-blast-500-ml', name: 'Sting Berry Blast', size: '500 ml', price: 115, image: '/products/list/sting-berry-blast-500-ml.webp' },
         { id: 'sting-gold-rush-500-ml', name: 'Sting Gold Rush', size: '500 ml', price: 115, image: '/products/list/sting-gold-rush-500-ml.webp' },
-        { id: 'sting-berry-blast-pack-of-12-300-ml', name: 'Sting Berry Blast (Pack of 12)', size: '12 x 300 ml', price: 899, image: '/products/list/sting-berry-blast-pack-of-12-300-ml.webp' },
         { id: 'sting-berry-blast-pack-of-12-500-ml', name: 'Sting Berry Blast (Pack of 12)', size: '12 x 500 ml', price: 1380, image: '/products/list/sting-berry-blast-pack-of-12-500-ml.webp' },
         { id: 'sting-gold-rush-pack-of-12-500-ml', name: 'Sting Gold Rush (Pack of 12)', size: '12 x 500 ml', price: 1380, image: '/products/list/sting-gold-rush-pack-of-12-500-ml.webp' },
       ],
@@ -1358,12 +1177,11 @@ export const listProducts = {
         { id: 'nestle-pure-life-water-500-ml', name: 'Nestle Pure Life Water', size: '500 ml', price: 65, image: '/products/list/nestle-pure-life-water-500-ml.webp' },
         { id: 'nestle-pure-life-water-1-5-litre', name: 'Nestle Pure Life Water', size: '1.5 litre', price: 95, image: '/products/list/nestle-pure-life-water-1-5-litre.webp' },
         { id: 'nestle-pure-life-water-330-ml', name: 'Nestle Pure Life Water', size: '330 ml', price: 55, image: '/products/list/nestle-pure-life-water-330-ml.webp' },
-        { id: 'nestle-pure-life-fit-water-pack-of-12-330-ml', name: 'Nestle Pure Life Fit Water (Pack of 12)', size: '12 x 330 ml', price: 720, image: '/products/list/nestle-pure-life-fit-water-pack-of-12-330-ml.webp' },
         { id: 'nestle-pure-life-water-pack-of-12-500-ml', name: 'Nestle Pure Life Water (Pack of 12)', size: '12 x 500 ml', price: 780, image: '/products/list/nestle-pure-life-water-pack-of-12-500-ml.webp' },
       ],
       'Murree Brewery': [
         { id: 'murree-brewery-sparkletts-water-1-5-litre', name: 'Murree Brewery Sparkletts Water', size: '1.5 litre', price: 85, image: '/products/list/murree-brewery-sparkletts-water-1-5-litre.webp' },
-        { id: 'murree-brewery-sparkletts-sparkling-water-330-ml', name: 'Murree Brewery Sparkletts Sparkling Water', size: '330 ml', price: 90, image: '/products/list/murree-brewery-sparkletts-sparkling-water-330-ml.webp' },
+        { id: 'murree-brewery-sparkletts-sparkling-water-330-ml', name: 'Murree Brewery Sparkletts Sparkling Water', size: '330 ml', price: 110, image: '/products/list/murree-brewery-sparkletts-sparkling-water-330-ml.webp' },
         { id: 'murree-brewery-sparkletts-water-500-ml', name: 'Murree Brewery Sparkletts Water', size: '500 ml', price: 45, image: '/products/list/murree-brewery-sparkletts-water-500-ml.webp' },
         { id: 'murree-brewery-sparkletts-water-pack-of-12-500-ml', name: 'Murree Brewery Sparkletts Water (Pack of 12)', size: '12 x 500 ml', price: 540, image: '/products/list/murree-brewery-sparkletts-water-pack-of-12-500-ml.webp' },
       ],
@@ -1372,20 +1190,6 @@ export const listProducts = {
         { id: 'qarshi-springley-mineral-water-1-5-litre', name: 'Qarshi Springley Mineral Water', size: '1.5 litre', price: 95, image: '/products/list/qarshi-springley-mineral-water-1-5-litre.webp' },
         { id: 'qarshi-springley-mineral-water-pack-of-12-500-ml', name: 'Qarshi Springley Mineral Water (Pack of 12)', size: '12 x 500 ml', price: 720, image: '/products/list/qarshi-springley-mineral-water-pack-of-12-500-ml.webp' },
         { id: 'qarshi-springley-mineral-water-pack-of-6-1-5-litre', name: 'Qarshi Springley Mineral Water (Pack of 6)', size: '6 x 1.5 litre', price: 570, image: '/products/list/qarshi-springley-mineral-water-pack-of-6-1-5-litre.webp' },
-      ],
-      'Sufi': [
-        { id: 'sufi-drinking-water-500-ml', name: 'Sufi Drinking Water', size: '500 ml', price: 55, image: '/products/list/sufi-drinking-water-500-ml.webp' },
-        { id: 'sufi-drinking-water-1-5-litre', name: 'Sufi Drinking Water', size: '1.5 litre', price: 90, image: '/products/list/sufi-drinking-water-1-5-litre.webp' },
-        { id: 'sufi-drinking-water-pack-of-12-500-ml', name: 'Sufi Drinking Water (Pack of 12)', size: '12 x 500 ml', price: 660, image: '/products/list/sufi-drinking-water-pack-of-12-500-ml.webp' },
-        { id: 'sufi-drinking-water-pack-of-6-1-5-litre', name: 'Sufi Drinking Water (Pack of 6)', size: '6 x 1.5 litre', price: 540, image: '/products/list/sufi-drinking-water-pack-of-6-1-5-litre.webp' },
-      ],
-      'Next': [
-        { id: 'water-next-500-ml', name: 'Water Next', size: '500 ml', price: 40, image: '/products/list/water-next-500-ml.webp' },
-        { id: 'water-next-1-5-litre', name: 'Water Next', size: '1.5 litre', price: 70, image: '/products/list/water-next-1-5-litre.webp' },
-      ],
-      'Sparkle': [
-        { id: 'sparkle-natural-water-1-5-litre', name: 'Sparkle Natural Water', size: '1.5 litre', price: 75, image: '/products/list/sparkle-natural-water-1-5-litre.webp' },
-        { id: 'sparkle-natural-water-pack-of-6-1-5-litre', name: 'Sparkle Natural Water (Pack of 6)', size: '6 x 1.5 litre', price: 450, image: '/products/list/sparkle-natural-water-pack-of-6-1-5-litre.webp' },
       ],
       'Perrier': [
         { id: 'maison-perrier-lime-sparkling-water-250-ml', name: 'Maison Perrier Lime Sparkling Water', size: '250 ml', price: 495, image: '/products/list/maison-perrier-lime-sparkling-water-250-ml.webp' },
@@ -1399,7 +1203,7 @@ export const listProducts = {
         { id: 'tapal-green-tea-ginger-honey-30-tea-bags', name: 'Tapal Green Tea Ginger Honey', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-ginger-honey-30-tea-bags.webp' },
         { id: 'tapal-green-tea-tropical-peach-30-tea-bags', name: 'Tapal Green Tea Tropical Peach', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-tropical-peach-30-tea-bags.webp' },
         { id: 'tapal-green-tea-moroccan-mint-30-tea-bags', name: 'Tapal Green Tea Moroccan Mint', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-moroccan-mint-30-tea-bags.webp' },
-        { id: 'tapal-green-tea-jasmine-30-tea-bags', name: 'Tapal Green Tea Jasmine', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-jasmine-30-tea-bags.webp' },
+        { id: 'tapal-green-tea-jasmine-30-tea-bags', name: 'Tapal Green Tea Jasmine', size: '30 tea bags', price: 278, image: '/products/list/tapal-green-tea-jasmine-30-tea-bags.webp' },
         { id: 'tapal-green-tea-pure-green-30-tea-bags', name: 'Tapal Green Tea Pure Green', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-pure-green-30-tea-bags.webp' },
         { id: 'tapal-green-tea-lemon-grass-jar-100-g', name: 'Tapal Green Tea Lemon Grass Jar', size: '100 g', price: 300, image: '/products/list/tapal-green-tea-lemon-grass-jar-100-g.webp' },
         { id: 'tapal-green-tea-jasmine-jar-100-g', name: 'Tapal Green Tea Jasmine Jar', size: '100 g', price: 300, image: '/products/list/tapal-green-tea-jasmine-jar-100-g.webp' },
@@ -1423,25 +1227,13 @@ export const listProducts = {
         { id: 'tang-orange-jar-750-g', name: 'Tang Orange Jar', size: '750 g', price: 810, image: '/products/list/tang-orange-jar-750-g.webp' },
         { id: 'tang-orange-2-5-kg', name: 'Tang Orange', size: '2.5 kg', price: 2495, image: '/products/list/tang-orange-2-5-kg.webp' },
         { id: 'tang-mango-2-5-kg', name: 'Tang Mango', size: '2.5 kg', price: 2495, image: '/products/list/tang-mango-2-5-kg.webp' },
-        { id: 'tang-lemon-pepper-pouch-pack-of-8-125-g', name: 'Tang Lemon Pepper Pouch (Pack of 8)', size: '8 x 125 g', price: 760, image: '/products/list/tang-lemon-pepper-pouch-pack-of-8-125-g.webp' },
-        { id: 'tang-pineapple-pouch-pack-of-8-125-g', name: 'Tang Pineapple Pouch (Pack of 8)', size: '8 x 125 g', price: 760, image: '/products/list/tang-pineapple-pouch-pack-of-8-125-g.webp' },
+        { id: 'tang-lemon-pepper-pouch-pack-of-8-125-g', name: 'Tang Lemon Pepper Pouch (Pack of 8)', size: '8 x 125 g', price: 792, image: '/products/list/tang-lemon-pepper-pouch-pack-of-8-125-g.webp' },
+        { id: 'tang-pineapple-pouch-pack-of-8-125-g', name: 'Tang Pineapple Pouch (Pack of 8)', size: '8 x 125 g', price: 792, image: '/products/list/tang-pineapple-pouch-pack-of-8-125-g.webp' },
         { id: 'tang-lemon-pepper-pouch-pack-of-10-125-g', name: 'Tang Lemon Pepper Pouch (Pack of 10)', size: '10 x 125 g', price: 990, image: '/products/list/tang-lemon-pepper-pouch-pack-of-10-125-g.webp' },
         { id: 'tang-pineapple-pouch-pack-of-10-125-g', name: 'Tang Pineapple Pouch (Pack of 10)', size: '10 x 125 g', price: 990, image: '/products/list/tang-pineapple-pouch-pack-of-10-125-g.webp' },
       ],
-      'Star': [
-        { id: 'star-mixer-instant-drink-orange-250-g', name: 'Star Mixer Instant Drink Orange', size: '250 g', price: 210, image: '/products/list/star-mixer-instant-drink-orange-250-g.webp' },
-        { id: 'star-mixer-instant-drink-orange-375-g', name: 'Star Mixer Instant Drink Orange', size: '375 g', price: 300, image: '/products/list/star-mixer-instant-drink-orange-375-g.webp' },
-        { id: 'star-mixer-instant-drink-orange-1-kg', name: 'Star Mixer Instant Drink Orange', size: '1 kg', price: 775, image: '/products/list/star-mixer-instant-drink-orange-1-kg.webp' },
-        { id: 'star-mixer-instant-drink-limo-pani-1-kg', name: 'Star Mixer Instant Drink Limo Pani', size: '1 kg', price: 775, image: '/products/list/star-mixer-instant-drink-limo-pani-1-kg.webp' },
-        { id: 'star-mixer-instant-drink-mango-1-kg', name: 'Star Mixer Instant Drink Mango', size: '1 kg', price: 775, image: '/products/list/star-mixer-instant-drink-mango-1-kg.webp' },
-        { id: 'star-bulbulay-fizzy-drink-limka-pack', name: 'Star Bulbulay Fizzy Drink Limka', size: 'pack', price: 480, image: '/products/list/star-bulbulay-fizzy-drink-limka-pack.webp' },
-      ],
       'Sun Sip': [
-        { id: 'sun-sip-limo-pani-375-g', name: 'Sun Sip Limo Pani', size: '375 g', price: 350, image: '/products/list/sun-sip-limo-pani-375-g.webp' },
-      ],
-      'Jouice': [
-        { id: 'jouice-instant-powder-kinnow-375-g', name: 'Jouice Instant Powder Kinnow', size: '375 g', price: 260, image: '/products/list/jouice-instant-powder-kinnow-375-g.webp' },
-        { id: 'jouice-instant-powder-fruit-punch-375-g', name: 'Jouice Instant Powder Fruit Punch', size: '375 g', price: 260, image: '/products/list/jouice-instant-powder-fruit-punch-375-g.webp' },
+        { id: 'sun-sip-limo-pani-375-g', name: 'Sun Sip Limo Pani', size: '340 g', price: 300, image: '/products/list/sun-sip-limo-pani-375-g.webp' },
       ],
     },
   },
@@ -1458,7 +1250,7 @@ export const listProducts = {
       'Nestle': [
         { id: 'nestle-bunyad-260-g', name: 'Nestle Bunyad', size: '260 g', price: 525, image: '/products/list/nestle-bunyad-260-g.webp' },
         { id: 'nestle-bunyad-600-g', name: 'Nestle Bunyad', size: '600 g', price: 1225, image: '/products/list/nestle-bunyad-600-g.webp' },
-        { id: 'nestle-everyday-850-g', name: 'Nestle Everyday', size: '850 g', price: 1765, image: '/products/list/nestle-everyday-850-g.webp' },
+        { id: 'nestle-everyday-850-g', name: 'Nestle Everyday', size: '850 g', price: 1715, image: '/products/list/nestle-everyday-850-g.webp' },
         { id: 'nestle-everyday-1-8-kg', name: 'Nestle Everyday', size: '1.8 kg', price: 3645, image: '/products/list/nestle-everyday-1-8-kg.webp' },
         { id: 'nestle-cerelac-nature-s-selection-175-g', name: 'Nestle Cerelac Nature\'s Selection', size: '175 g', price: 635, image: '/products/list/nestle-cerelac-nature-s-selection-175-g.webp' },
         { id: 'nestle-cerelac-nature-s-selection-pomegranate-cherries-apple-350-g', name: 'Nestle Cerelac Nature\'s Selection Pomegranate, Cherries & Apple', size: '350 g', price: 1245, image: '/products/list/nestle-cerelac-nature-s-selection-pomegranate-cherries-apple-350-g.webp' },
@@ -1526,18 +1318,12 @@ export const listProducts = {
         { id: 'dairy-omung-milk-1-5-litre', name: 'Dairy Omung Milk', size: '1.5 litre', price: 405, image: '/products/list/dairy-omung-milk-1-5-litre.webp' },
         { id: 'dairy-omung-milk-225-ml', name: 'Dairy Omung Milk', size: '225 ml', price: 65, image: '/products/list/dairy-omung-milk-225-ml.webp' },
       ],
-      'Pakola': [
-        { id: 'pakola-flavoured-milk-strawberry-pack-of-12-200-ml', name: 'Pakola Flavoured Milk Strawberry (Pack of 12)', size: '12 x 200 ml', price: 1026, image: '/products/list/pakola-flavoured-milk-strawberry-pack-of-12-200-ml.webp' },
-      ],
       'Milk Fields': [
         { id: 'milk-fields-flavoured-milk-chocolate-pack-of-24-180-ml', name: 'Milk Fields Flavoured Milk Chocolate (Pack of 24)', size: '24 x 180 ml', price: 2040, image: '/products/list/milk-fields-flavoured-milk-chocolate-pack-of-24-180-ml.webp' },
         { id: 'milk-fields-flavoured-milk-strawberry-pack-of-24-180-ml', name: 'Milk Fields Flavoured Milk Strawberry (Pack of 24)', size: '24 x 180 ml', price: 2040, image: '/products/list/milk-fields-flavoured-milk-strawberry-pack-of-24-180-ml.webp' },
       ],
     },
     'yogurt-cream': {
-      'CremYum': [
-        { id: 'cremyum-topping-cream-200-ml', name: 'CremYum Topping Cream', size: '200 ml', price: 150, image: '/products/list/cremyum-topping-cream-200-ml.webp' },
-      ],
       'Olpers': [
         { id: 'olpers-cream-200-ml', name: 'Olpers Cream', size: '200 ml', price: 225, image: '/products/list/olpers-cream-200-ml.webp' },
       ],
@@ -1553,13 +1339,6 @@ export const listProducts = {
       ],
       'Nurpur': [
         { id: 'nurpur-dairy-cream-200-ml', name: 'Nurpur Dairy Cream', size: '200 ml', price: 225, image: '/products/list/nurpur-dairy-cream-200-ml.webp' },
-      ],
-    },
-    'dairy-alternatives': {
-      'Orasi': [
-        { id: 'orasi-barista-almond-drink-1-litre', name: 'Orasi Barista Almond Drink', size: '1 litre', price: 1590, image: '/products/list/orasi-barista-almond-drink-1-litre.webp' },
-        { id: 'orasi-barista-oat-drink-1-litre', name: 'Orasi Barista Oat Drink', size: '1 litre', price: 1590, image: '/products/list/orasi-barista-oat-drink-1-litre.webp' },
-        { id: 'orasi-barista-coconut-drink-1-litre', name: 'Orasi Barista Coconut Drink', size: '1 litre', price: 1590, image: '/products/list/orasi-barista-coconut-drink-1-litre.webp' },
       ],
     },
     'butter-cheese': {
@@ -1593,7 +1372,7 @@ export const listProducts = {
       'Cadbury': [
         { id: 'cadbury-dairy-milk-26-g', name: 'Cadbury Dairy Milk', size: '26 g', price: 99, image: '/products/list/cadbury-dairy-milk-26-g.webp' },
         { id: 'cadbury-dairy-milk-56-g', name: 'Cadbury Dairy Milk', size: '56 g', price: 245, image: '/products/list/cadbury-dairy-milk-56-g.webp' },
-        { id: 'cadbury-dairy-milk-90-g', name: 'Cadbury Dairy Milk', size: '90 g', price: 495, image: '/products/list/cadbury-dairy-milk-90-g.webp' },
+        { id: 'cadbury-dairy-milk-90-g', name: 'Cadbury Dairy Milk', size: '90 g', price: 492, image: '/products/list/cadbury-dairy-milk-90-g.webp' },
       ],
     },
     'popcorn': {
@@ -1610,11 +1389,6 @@ export const listProducts = {
       'Imran Super Mart': [
         { id: 'steel-shaker-bottle', name: 'Steel Shaker Bottle', size: '', price: 2250, image: '/products/list/steel-shaker-bottle.webp' },
         { id: 'steel-muddler', name: 'Steel Muddler', size: '', price: 1450, image: '/products/list/steel-muddler.webp' },
-      ],
-    },
-    'home-essentials': {
-      'Imran Super Mart': [
-        { id: 'phitkari-alum-100-g', name: 'Phitkari (Alum)', size: '100 g', price: 40, image: '/products/loose/phitkari.webp' },
       ],
     },
   },

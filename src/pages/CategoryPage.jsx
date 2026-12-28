@@ -1,63 +1,9 @@
 import { useMemo, useState } from 'react';
 import { useParams, useSearchParams, Link } from 'react-router-dom';
-import { getCategoryBySlug, siteCategories } from '../data/siteCategories';
-import { realProducts } from '../data/realProducts';
-import { listProducts } from '../data/listProducts';
+import { getCategoryBySlug } from '../data/siteCategories';
+import { categoryProducts, stockedCategories, subImage } from '../data/catalog';
 import { categoryBrands } from '../data/categoryBrands';
 import ProductCard from '../components/ProductCard';
-
-// Builds the product grid for a category: real sourced products (name,
-// price, photo) where we have them for a subcategory, falling back to the
-// placeholder generator only for subcategories with no real data yet.
-const placeholderItem = (category, sub, i) => {
-  const price = 150 + i * 65;
-  return {
-    id: `${category.slug}-${sub.slug}-ph-${i}`,
-    name: `${sub.name} Item ${i + 1}`,
-    price,
-    weight: 'Standard pack',
-    subcategorySlug: sub.slug,
-  };
-};
-
-const categoryProducts = (category) => {
-  const subs = category.subcategories.length ? category.subcategories : [{ slug: 'general', name: category.name }];
-  const realForCategory = realProducts[category.slug] || {};
-
-  const listForCategory = listProducts[category.slug] || {};
-
-  return subs.flatMap((sub) => {
-    // Products from the store's own lists, tagged with their company.
-    const listed = Object.entries(listForCategory[sub.slug] || {}).flatMap(([company, items]) =>
-      items.map((p) => ({
-        id: `list-${p.id}`,
-        name: p.name,
-        price: p.price,
-        originalPrice: null,
-        weight: p.size || null,
-        image: p.image,
-        company,
-        replaces: p.replaces,
-        subcategorySlug: sub.slug,
-      }))
-    );
-    const replaced = new Set(listed.map((p) => p.replaces).filter(Boolean));
-    const real = (realForCategory[sub.slug] || [])
-      .map((p, i) => ({
-        id: `${category.slug}-${sub.slug}-${i}`,
-        name: p.name,
-        price: p.price,
-        weight: null,
-        image: p.image,
-        subcategorySlug: sub.slug,
-      }))
-      .filter((p) => !replaced.has(p.name));
-    const products = [...listed, ...real];
-    if (products.length) return products;
-    // No real data for this subcategory yet — fall back to 4 placeholders.
-    return Array.from({ length: 4 }, (_, i) => placeholderItem(category, sub, i));
-  });
-};
 
 // Groups products as subcategory heading > company heading > products.
 // Products without a company go last, under "More <subcategory>".
@@ -85,16 +31,6 @@ const initials = (name) =>
     .map((w) => w[0])
     .join('')
     .toUpperCase();
-
-// A real photo for a subcategory tile — reuses the first real sourced
-// product image for that subcategory so every tile is a genuine photo
-// instead of a generic icon or plain initials.
-const subImage = (categorySlug, subSlug) => {
-  const list = realProducts[categorySlug]?.[subSlug];
-  if (list && list.length) return list[0].image;
-  const listed = Object.values(listProducts[categorySlug]?.[subSlug] || {}).flat();
-  return listed.length ? listed[0].image : null;
-};
 
 const SORTS = {
   relevance: { label: 'Relevance', fn: () => 0 },
@@ -146,6 +82,10 @@ export default function CategoryPage() {
     .filter((p) => p.price <= effectiveMax)
     .sort(SORTS[sort].fn);
 
+  // Only subcategories that have products get a tile.
+  const stockedSubs = category.subcategories.filter((sub) =>
+    allProducts.some((p) => p.subcategorySlug === sub.slug)
+  );
   const brands = categoryBrands[category.slug] || [];
   const topPicks = allProducts.filter((p) => p.image).slice(0, 8);
 
@@ -170,7 +110,7 @@ export default function CategoryPage() {
 
           <div className="catpage-hero-text">
             <span className="catpage-hero-kicker">
-              {category.subcategories.slice(0, 3).map((s) => s.name).join(', ')}{category.subcategories.length > 3 ? ' & more' : ''}
+              {stockedSubs.slice(0, 3).map((s) => s.name).join(', ')}{stockedSubs.length > 3 ? ' & more' : ''}
             </span>
             <h1 className="catpage-title">{category.name}</h1>
             <p className="catpage-count">{products.length} products available</p>
@@ -230,7 +170,7 @@ export default function CategoryPage() {
           </div>
         )}
 
-        {category.subcategories.length > 0 && (
+        {stockedSubs.length > 0 && (
           <div className="catpage-shopby">
             <div className="catpage-shopby-head">
               <h2>Shop by category</h2>
@@ -253,7 +193,7 @@ export default function CategoryPage() {
                 </span>
                 <span className="catpage-sub-label">All</span>
               </button>
-              {category.subcategories.map((sub) => {
+              {stockedSubs.map((sub) => {
                 const photo = subImage(category.slug, sub.slug);
                 return (
                   <button
@@ -320,7 +260,7 @@ export default function CategoryPage() {
         <div className="catpage-other">
           <h2>Other Categories</h2>
           <div className="catpage-other-list">
-            {siteCategories
+            {stockedCategories
               .filter((c) => c.slug !== category.slug)
               .map((c) => (
                 <Link key={c.slug} to={`/category/${c.slug}`} className="catpage-other-chip">

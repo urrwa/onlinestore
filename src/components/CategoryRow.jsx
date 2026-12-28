@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { siteCategories } from '../data/siteCategories';
+import { stockedCategories } from '../data/catalog';
 
 // Twemoji flat illustrated icons — Twitter's open source emoji (same flat style as Walmart/Amazon/Flipkart)
 // Hosted on jsDelivr CDN (reliable, no CORS issues) — used as a fallback when no custom image is set
@@ -12,7 +12,7 @@ export default function CategoryRow() {
       <section className="cat-section">
         <div className="cat-inner">
           <div className="cat-scroll">
-            {siteCategories.map((cat) => (
+            {stockedCategories.map((cat) => (
               <Link key={cat.slug} to={`/category/${cat.slug}`} className="cat-item">
                 <div className="cat-icon-wrap">
                   <img
