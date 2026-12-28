@@ -47,8 +47,6 @@ export const categoryBrands = {
     { name: 'Nivea', image: '/products/12635430-0-M.webp' },
     { name: 'Colgate', image: '/products/12632278-0-M.webp' },
     { name: 'Lux', image: '/products/1717481144317.webp' },
-    { name: 'Gillette', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373775-1.webp' },
-    { name: 'Golden Rose', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1182008-1.jpg' },
     { name: 'Rimmel', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373648-1.webp' },
   ],
   'household-cleaning': [
@@ -73,19 +71,7 @@ export const categoryBrands = {
   ],
   'tech-essentials': [
     { name: 'Energizer', image: '/products/12639714-0-M.webp' },
-    { name: 'Faster', image: '/products/12642137-0-M.webp' },
     { name: 'Osaka', image: '/products/12626948-0-M.webp' },
     { name: 'Dany', image: '/products/331647.webp' },
-  ],
-  'pet-supplies': [
-    { name: 'Zimbo', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373156-1.webp' },
-    { name: 'Target', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1283852-1.jpg' },
-    { name: 'Faenbie', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1373960-1.webp' },
-    { name: 'Pet King', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1307433-1.jpg' },
-  ],
-  'accessories-more': [
-    { name: 'HM', image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/3/1374702-1.webp' },
-    { name: 'SJ Jewellery', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1344202-1.jpg' },
-    { name: 'Walkeaze', image: 'https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1349702-1.jpg' },
   ],
 };
