@@ -178,7 +178,7 @@ export const realProducts = {
   beverages: {
     coffee: [
       { name: 'Nescafe Classic Instant Coffee 50GM', price: 945, image: '/products/114779.webp' },
-      { name: 'Nescafe Classic Instant Coffee 100GM', price: 1395, image: '/products/114781.webp' },
+      { name: 'Nescafe Classic Instant Coffee 100GM', price: 2095, image: '/products/114781.webp' },
       { name: 'Nescafe Coffee Jar 200GM', price: 3845, image: '/products/1769577907818.webp' },
       { name: 'Klassno Coffee Original 3 In 1 Box 20 Sachets', price: 1376, image: '/products/1731059094204.webp' },
     ],
@@ -253,8 +253,8 @@ export const realProducts = {
     ],
     'nuts-dry-fruits': [
       { name: 'American Almonds (Badam) 1KG', price: 4955, image: '/products/loose/almonds.webp' },
-      { name: 'American Almonds (Badam) 250GM', price: 1297, image: '/products/loose/almonds.webp' },
-      { name: 'American Almonds 250GM', price: 1328, image: '/products/loose/almonds.webp' },
+      { name: 'American Almonds (Badam) 250GM', price: 1100, image: '/products/loose/almonds.webp' },
+      { name: 'American Almonds 250GM', price: 1100, image: '/products/loose/almonds.webp' },
       { name: 'Roasted American Almonds 500GM', price: 2831, image: '/products/loose/almonds.webp' },
     ],
     'snack-bars': [
