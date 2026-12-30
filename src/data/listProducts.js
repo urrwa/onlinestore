@@ -1409,4 +1409,11 @@ export const listProducts = {
       ],
     },
   },
+  'accessories-more': {
+    'tobacco': {
+      'John Player': [
+        { id: 'john-player-gold-leaf-red-pack-of-10', name: 'John Player Gold Leaf Red', size: 'Pack of 10', price: 5000, image: '/products/list/john-player-gold-leaf-red-pack-of-10.webp' },
+      ],
+    },
+  },
 };
