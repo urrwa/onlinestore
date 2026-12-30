@@ -65,7 +65,7 @@ export default function TermsPage() {
           Payment is by cash on delivery. Please check your items when they arrive and ask for your receipt.
         </p>
 
-        <h2>7. Cancellations, returns and refunds</h2>
+        <h2 id="returns">7. Cancellations, returns and refunds</h2>
         <p>
           You can cancel free of charge at any time before your order leaves the shop. Call us with your order
           number.
@@ -135,6 +135,7 @@ export default function TermsPage() {
         .terms-inner h1 { font-size: 28px; line-height: 1.25; color: #1A1A1A; }
         .terms-updated { font-size: 13px; color: #666; margin-top: 4px; }
         .terms-inner h2 { font-size: 18px; color: #1A1A1A; margin: 26px 0 6px; }
+        .terms-inner h2[id] { scroll-margin-top: 90px; }
         .terms-inner h2 ~ p + p { margin-top: 10px; }
         @media (max-width: 600px) {
           .terms-inner { padding: 20px 18px 28px; }
