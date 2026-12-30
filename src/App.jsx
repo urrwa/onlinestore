@@ -12,6 +12,7 @@ import GiftOffersPage from './pages/GiftOffersPage';
 import CheckoutPage from './pages/CheckoutPage';
 import OrderConfirmationPage from './pages/OrderConfirmationPage';
 import TermsPage from './pages/TermsPage';
+import HowToOrderPage from './pages/HowToOrderPage';
 import AboutPage from './pages/AboutPage';
 
 // On navigation, scrolls to the section named in the URL (#returns), else to the top
@@ -46,6 +47,7 @@ function App() {
           <Route path="/checkout" element={<CheckoutPage />} />
           <Route path="/order-confirmation/:orderId" element={<OrderConfirmationPage />} />
           <Route path="/terms" element={<TermsPage />} />
+          <Route path="/how-to-order" element={<HowToOrderPage />} />
           <Route path="/about" element={<AboutPage />} />
         </Routes>
       </main>
