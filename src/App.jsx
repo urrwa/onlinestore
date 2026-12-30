@@ -12,6 +12,7 @@ import GiftOffersPage from './pages/GiftOffersPage';
 import CheckoutPage from './pages/CheckoutPage';
 import OrderConfirmationPage from './pages/OrderConfirmationPage';
 import TermsPage from './pages/TermsPage';
+import AboutPage from './pages/AboutPage';
 
 // Scrolls to the top of the page whenever the route changes
 function ScrollOnNavigate() {
@@ -42,6 +43,7 @@ function App() {
           <Route path="/checkout" element={<CheckoutPage />} />
           <Route path="/order-confirmation/:orderId" element={<OrderConfirmationPage />} />
           <Route path="/terms" element={<TermsPage />} />
+          <Route path="/about" element={<AboutPage />} />
         </Routes>
       </main>
       <Footer />

@@ -78,7 +78,7 @@ export default function Footer() {
           <div className="footer-col">
             <h4 className="footer-col-title">Information</h4>
             <ul className="footer-list">
-              <li><a href="/about">About Us</a></li>
+              <li><Link to="/about">About Us</Link></li>
               <li><Link to="/terms">Terms &amp; Conditions</Link></li>
               <li><a href="/returns">Return Policy</a></li>
               <li><a href="/contact">Contact Us</a></li>
