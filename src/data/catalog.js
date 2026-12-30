@@ -8,7 +8,7 @@ import { listProducts } from './listProducts';
 export const categoryProducts = (category) =>
   category.subcategories.flatMap((sub) => {
     const listed = Object.entries(listProducts[category.slug]?.[sub.slug] || {}).flatMap(([company, items]) =>
-      items.map((p) => ({
+      items.filter((p) => !p.hidden).map((p) => ({
         id: `list-${p.id}`,
         name: p.name,
         price: p.price,
@@ -39,7 +39,7 @@ export const categoryProducts = (category) =>
 export const subImage = (categorySlug, subSlug) => {
   const real = (realProducts[categorySlug]?.[subSlug] || []).find((p) => !p.hidden);
   if (real) return real.image;
-  const listed = Object.values(listProducts[categorySlug]?.[subSlug] || {}).flat();
+  const listed = Object.values(listProducts[categorySlug]?.[subSlug] || {}).flat().filter((p) => !p.hidden);
   return listed.length ? listed[0].image : null;
 };
 
