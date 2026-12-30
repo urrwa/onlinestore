@@ -73,10 +73,8 @@ export const footerLinks = {
   ],
   information: [
     { label: 'About Us', href: '/about' },
-    { label: 'Privacy Policy', href: '/privacy' },
     { label: 'Terms & Conditions', href: '/terms' },
     { label: 'Return Policy', href: '/returns' },
-    { label: 'FAQs', href: '/faqs' },
     { label: 'VOC', href: '/voc' },
     { label: 'Open Box Delivery', href: '/delivery' },
   ],
