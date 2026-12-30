@@ -23,7 +23,7 @@ export const listProducts = {
         { id: 'shan-kabuli-pilau-masala-50-g', name: 'Shan Kabuli Pilau Masala', size: '50 g', price: 160, image: '/products/list/shan-kabuli-pilau-masala-50-g.webp' },
         { id: 'shan-chicken-broast-masala-125-g', name: 'Shan Chicken Broast Masala', size: '125 g', price: 160, image: '/products/list/shan-chicken-broast-masala-125-g.webp' },
         { id: 'shan-lahori-fish-masala-100-g', name: 'Shan Lahori Fish Masala', size: '100 g', price: 150, image: '/products/list/shan-lahori-fish-masala-100-g.webp' },
-        { id: 'shan-chinese-beef-chicken-chilli-mix-50-g', name: 'Shan Chinese Beef & Chicken Chilli Mix', size: '50 g', price: 150, image: '/products/list/shan-chinese-beef-chicken-chilli-mix-50-g.webp' },
+        { id: 'shan-chinese-beef-chicken-chilli-mix-50-g', name: 'Shan Chinese Beef & Chicken Chilli Mix', size: '50 g', price: 160, image: '/products/list/shan-chinese-beef-chicken-chilli-mix-50-g.webp' },
         { id: 'shan-chinese-manchurian-mix-50-g', name: 'Shan Chinese Manchurian Mix', size: '50 g', price: 150, image: '/products/list/shan-chinese-manchurian-mix-50-g.webp' },
         { id: 'shan-special-chaat-masala-85-g', name: 'Shan Special Chaat Masala', size: '85 g', price: 190, image: '/products/list/shan-special-chaat-masala-85-g.webp' },
         { id: 'shan-meat-tenderizer-40-g', name: 'Shan Meat Tenderizer', size: '40 g', price: 150, image: '/products/list/shan-meat-tenderizer-40-g.webp' },
@@ -65,9 +65,9 @@ export const listProducts = {
         { id: 'shan-chicken-jalfrezi-masala-50-g', name: 'Shan Chicken Jalfrezi Masala', size: '50 g', price: 160, image: '/products/list/shan-chicken-jalfrezi-masala-50-g.webp' },
         { id: 'shan-butter-chicken-masala-50-g', name: 'Shan Butter Chicken Masala', size: '50 g', price: 160, image: '/products/list/shan-butter-chicken-masala-50-g.webp' },
         { id: 'shan-special-pakora-mix-150-g', name: 'Shan Special Pakora Mix', size: '150 g', price: 150, image: '/products/list/shan-special-pakora-mix-150-g.webp' },
-        { id: 'shan-pure-refined-salt-800-g', name: 'Shan Pure Refined Salt', size: '800 g', price: 60, image: '/products/list/shan-pure-refined-salt-800-g.webp' },
-        { id: 'shan-pink-himalayan-salt-800-g', name: 'Shan Pink Himalayan Salt', size: '800 g', price: 90, image: '/products/list/shan-pink-himalayan-salt-800-g.webp' },
-        { id: 'shan-iodized-salt-800-g', name: 'Shan Iodized Salt', size: '800 g', price: 60, image: '/products/list/shan-iodized-salt-800-g.webp' },
+        { id: 'shan-pure-refined-salt-800-g', name: 'Shan Pure Refined Salt', size: '800 g', price: 75, image: '/products/list/shan-pure-refined-salt-800-g.webp' },
+        { id: 'shan-pink-himalayan-salt-800-g', name: 'Shan Pink Himalayan Salt', size: '800 g', price: 100, image: '/products/list/shan-pink-himalayan-salt-800-g.webp' },
+        { id: 'shan-iodized-salt-800-g', name: 'Shan Iodized Salt', size: '800 g', price: 75, image: '/products/list/shan-iodized-salt-800-g.webp' },
         { id: 'shan-kunna-matka-gosht-masala-1-kg', name: 'Shan Kunna Matka Gosht Masala', size: '1 kg', price: 1590, image: '/products/list/shan-kunna-matka-gosht-masala-1-kg.webp' },
         { id: 'shan-achar-gosht-masala-1-kg', name: 'Shan Achar Gosht Masala', size: '1 kg', price: 1590, image: '/products/list/shan-achar-gosht-masala-1-kg.webp' },
         { id: 'shan-tandoori-masala-1-kg', name: 'Shan Tandoori Masala', size: '1 kg', price: 1590, image: '/products/list/shan-tandoori-masala-1-kg.webp' },
@@ -158,9 +158,9 @@ export const listProducts = {
       'Imran Super Mart': [
         { id: 'gur-jaggery-500-g', name: 'Gur (Jaggery)', size: '500 g', price: 143, image: '/products/loose/gur.webp' },
         { id: 'salt-namak-500-g', name: 'Salt (Namak)', size: '500 g', price: 25, image: '/products/loose/table-salt.webp' },
-        { id: 'white-pepper-powder-1-kg', name: 'White Pepper Powder', size: '1 kg', price: 3400, image: '/products/loose/white-pepper-powder.webp' },
+        { id: 'white-pepper-powder-1-kg', name: 'White Pepper Powder', size: '1 kg', price: 3300, image: '/products/loose/white-pepper-powder.webp' },
         { id: 'garlic-powder-lehsan-1-kg', name: 'Garlic Powder (Lehsan)', size: '1 kg', price: 800, image: '/products/loose/garlic-powder.webp' },
-        { id: 'red-chilli-powder-laal-mirch-500-g', name: 'Red Chilli Powder (Laal Mirch)', size: '500 g', price: 360, image: '/products/loose/red-chilli-powder.webp' },
+        { id: 'red-chilli-powder-laal-mirch-500-g', name: 'Red Chilli Powder (Laal Mirch)', size: '500 g', price: 370, image: '/products/loose/red-chilli-powder.webp' },
         { id: 'red-chilli-flakes-250-g', name: 'Red Chilli Flakes', size: '250 g', price: 188, image: '/products/loose/red-chilli-flakes.webp' },
         { id: 'chicken-powder-150-g', name: 'Chicken Powder', size: '150 g', price: 275, image: '/products/loose/chicken-powder.webp' },
       ],
@@ -184,11 +184,11 @@ export const listProducts = {
       'Dashi': [
         { id: 'dashi-chicken-flavoured-zaiqa-powder-18-g', name: 'Dashi Chicken Flavoured Zaiqa Powder', size: '18 g', price: 25, image: '/products/list/dashi-chicken-flavoured-zaiqa-powder-18-g.webp' },
         { id: 'dashi-chicken-powder-100-g', name: 'Dashi Chicken Powder', size: '100 g', price: 115, image: '/products/list/dashi-chicken-powder-100-g.webp' },
-        { id: 'dashi-chicken-flavoured-zaiqa-powder-1-kg', name: 'Dashi Chicken Flavoured Zaiqa Powder', size: '1 kg', price: 800, image: '/products/list/dashi-chicken-flavoured-zaiqa-powder-1-kg.webp' },
+        { id: 'dashi-chicken-flavoured-zaiqa-powder-1-kg', name: 'Dashi Chicken Flavoured Zaiqa Powder', size: '1 kg', price: 845, image: '/products/list/dashi-chicken-flavoured-zaiqa-powder-1-kg.webp' },
       ],
       'Knorr': [
-        { id: 'knorr-chicken-powder-1-kg', name: 'Knorr Chicken Powder', size: '1 kg', price: 1750, image: '/products/list/knorr-chicken-powder-1-kg.webp' },
-        { id: 'knorr-chicken-soup-stock-1-kg', name: 'Knorr Chicken Soup Stock', size: '1 kg', price: 3300, image: '/products/list/knorr-chicken-soup-stock-1-kg.webp' },
+        { id: 'knorr-chicken-powder-1-kg', name: 'Knorr Chicken Powder', size: '1 kg', price: 1745, image: '/products/list/knorr-chicken-powder-1-kg.webp' },
+        { id: 'knorr-chicken-soup-stock-1-kg', name: 'Knorr Chicken Soup Stock', size: '1 kg', price: 2895, image: '/products/list/knorr-chicken-soup-stock-1-kg.webp' },
         { id: 'knorr-chicken-soup-stock-cubes-18-g', name: 'Knorr Chicken Soup Stock Cubes', size: '18 g', price: 75, image: '/products/list/knorr-chicken-soup-stock-cubes-18-g.webp' },
         { id: 'knorr-pulao-cubes-18-g', name: 'Knorr Pulao Cubes', size: '18 g', price: 75, image: '/products/list/knorr-pulao-cubes-18-g.webp' },
         { id: 'knorr-crispy-coating-mix-1-kg', name: 'Knorr Crispy Coating Mix', size: '1 kg', price: 1495, image: '/products/list/knorr-crispy-coating-mix-1-kg.webp' },
@@ -197,6 +197,9 @@ export const listProducts = {
       ],
       'Rite': [
         { id: 'rite-reduced-sodium-salt-100-g', name: 'Rite Reduced Sodium Salt', size: '100 g', price: 115, image: '/products/list/rite-reduced-sodium-salt-100-g.webp' },
+      ],
+      'Mehran': [
+        { id: 'mehran-qorma-masala-50-g', name: 'Mehran Qorma Masala', size: '50 g', price: 135, image: '/products/list/mehran-qorma-masala-50-g.webp' },
       ],
     },
     'breakfast-spreads': {
@@ -350,20 +353,20 @@ export const listProducts = {
         { id: 'meetha-soda-100-g', name: 'Meetha Soda', size: '100 g', price: 25, image: '/products/loose/meetha-soda.webp' },
         { id: 'cocoa-powder-80-g', name: 'Cocoa Powder', size: '80 g', price: 410, image: '/products/loose/cocoa-powder.webp' },
         { id: 'coconut-powder-1-kg', name: 'Coconut Powder', size: '1 kg', price: 1200, image: '/products/loose/coconut-powder.webp' },
-        { id: 'coconut-powder-100-g', name: 'Coconut Powder', size: '100 g', price: 160, image: '/products/loose/coconut-powder.webp' },
+        { id: 'coconut-powder-100-g', name: 'Coconut Powder', size: '100 g', price: 150, image: '/products/loose/coconut-powder.webp' },
       ],
       'Toppings & Syrups': [
         { id: 'youngs-crave-strawberry-topping-623-g', name: 'Young\'s Crave Strawberry Topping', size: '623 g', price: 695, image: '/products/list/youngs-crave-strawberry-topping-623-g.webp' },
         { id: 'youngs-crave-strawberry-topping-300-g', name: 'Young\'s Crave Strawberry Topping', size: '300 g', price: 415, image: '/products/list/youngs-crave-strawberry-topping-300-g.webp' },
         { id: 'youngs-crave-chocolate-topping-623-g', name: 'Young\'s Crave Chocolate Topping', size: '623 g', price: 695, image: '/products/list/youngs-crave-chocolate-topping-623-g.webp' },
         { id: 'youngs-crave-chocolate-topping-300-g', name: 'Young\'s Crave Chocolate Topping', size: '300 g', price: 415, image: '/products/list/youngs-crave-chocolate-topping-300-g.webp' },
-        { id: 'hersheys-chocolate-syrup-680-g', name: 'Hershey\'s Chocolate Syrup', size: '680 g', price: 1350, image: '/products/list/hersheys-chocolate-syrup-680-g.webp' },
+        { id: 'hersheys-chocolate-syrup-680-g', name: 'Hershey\'s Chocolate Syrup', size: '680 g', price: 1495, image: '/products/list/hersheys-chocolate-syrup-680-g.webp' },
         { id: 'hersheys-caramel-syrup-623-g', name: 'Hershey\'s Caramel Syrup', size: '623 g', price: 1495, image: '/products/list/hersheys-caramel-syrup-623-g.webp' },
         { id: 'nestle-nesquik-chocolate-syrup-623-g', name: 'Nestle Nesquik Chocolate Syrup', size: '623 g', price: 2195, image: '/products/list/nestle-nesquik-chocolate-syrup-623-g.webp' },
         { id: 'salmans-strawberry-topping-623-g', name: 'Salman\'s Strawberry Topping', size: '623 g', price: 735, image: '/products/list/salmans-strawberry-topping-623-g.webp' },
         { id: 'salmans-caramel-topping-623-g', name: 'Salman\'s Caramel Topping', size: '623 g', price: 735, image: '/products/list/salmans-caramel-topping-623-g.webp' },
         { id: 'salmans-coffee-topping-623-g', name: 'Salman\'s Coffee Topping', size: '623 g', price: 735, image: '/products/list/salmans-coffee-topping-623-g.webp' },
-        { id: 'american-garden-original-pancake-syrup-355-ml', name: 'American Garden Original Pancake Syrup', size: '355 ml', price: 1740, image: '/products/list/american-garden-original-pancake-syrup-355-ml.webp' },
+        { id: 'american-garden-original-pancake-syrup-355-ml', name: 'American Garden Original Pancake Syrup', size: '355 ml', price: 1395, image: '/products/list/american-garden-original-pancake-syrup-355-ml.webp' },
         { id: 'walls-carte-dor-chocolate-topping-1-2-kg', name: 'Wall\'s Carte D\'Or Chocolate Topping', size: '1.2 kg', price: 1475, image: '/products/list/walls-carte-dor-chocolate-topping-1-2-kg.webp' },
         { id: 'american-garden-blueberry-topping-filling-595-g', name: 'American Garden Blueberry Topping & Filling', size: '595 g', price: 2195, image: '/products/list/american-garden-blueberry-topping-filling-595-g.webp' },
         { id: 'american-garden-strawberry-topping-filling-595-g', name: 'American Garden Strawberry Topping & Filling', size: '595 g', price: 2095, image: '/products/list/american-garden-strawberry-topping-filling-595-g.webp' },
@@ -586,6 +589,7 @@ export const listProducts = {
       'Sugarie': [
         { id: 'sugarie-granulated-brown-sugar-500-g', name: 'Sugarie Granulated Brown Sugar', size: '500 g', price: 209, image: '/products/list/sugarie-granulated-brown-sugar-500-g.webp' },
         { id: 'sugarie-granulated-brown-sugar-1-kg', name: 'Sugarie Granulated Brown Sugar', size: '1 kg', price: 399, image: '/products/list/sugarie-granulated-brown-sugar-1-kg.webp' },
+        { id: 'sugarie-icing-sugar-300-g', name: 'Sugarie Icing Sugar', size: '300 g', price: 140, image: '/products/list/sugarie-icing-sugar-300-g.webp' },
       ],
       'Chashnik': [
         { id: 'chashnik-white-sugar-sachets-100-sachets', name: 'Chashnik White Sugar Sachets', size: '100 sachets', price: 295, image: '/products/list/chashnik-white-sugar-sachets-100-sachets.webp' },
@@ -659,6 +663,7 @@ export const listProducts = {
         { id: 'shangrila-chilli-sauce-700-ml', name: 'Shangrila Chilli Sauce', size: '700 ml', price: 285, image: '/products/list/shangrila-chilli-sauce-700-ml.webp' },
         { id: 'shangrila-worcestershire-sauce-275-ml', name: 'Shangrila Worcestershire Sauce', size: '275 ml', price: 165, image: '/products/list/shangrila-worcestershire-sauce-275-ml.webp' },
         { id: 'shangrila-classic-yellow-mustard-227-g', name: 'Shangrila Classic Yellow Mustard', size: '227 g', price: 595, image: '/products/list/shangrila-classic-yellow-mustard-227-g.webp' },
+        { id: 'shangrila-soy-sauce-120-ml', name: 'Shangrila Soy Sauce', size: '120 ml', price: 79, image: '/products/list/shangrila-soy-sauce-120-ml.webp' },
       ],
       'Dipitt': [
         { id: 'dipitt-hot-sauce-60-ml', name: 'Dipitt Hot Sauce', size: '60 ml', price: 210, image: '/products/list/dipitt-hot-sauce-60-ml.webp' },
@@ -747,6 +752,7 @@ export const listProducts = {
         { id: 'key-brand-green-chilli-sauce-350-ml', name: 'Key Brand Green Chilli Sauce', size: '350 ml', price: 185, image: '/products/list/key-brand-green-chilli-sauce-350-ml.webp' },
         { id: 'key-brand-soya-sauce-750-ml', name: 'Key Brand Soya Sauce', size: '750 ml', price: 260, image: '/products/list/key-brand-soya-sauce-750-ml.webp' },
         { id: 'key-brand-chilli-sauce-750-ml', name: 'Key Brand Chilli Sauce', size: '750 ml', price: 290, image: '/products/list/key-brand-chilli-sauce-750-ml.webp' },
+        { id: 'key-brand-white-vinegar-300-ml', name: 'Key Brand White Vinegar', size: '300 ml', price: 90, image: '/products/list/key-brand-white-vinegar-300-ml.webp' },
       ],
       'American Garden': [
         { id: 'american-garden-louisiana-style-hot-sauce-88-ml', name: 'American Garden Louisiana Style Hot Sauce', size: '88 ml', price: 495, image: '/products/list/american-garden-louisiana-style-hot-sauce-88-ml.webp' },
@@ -1052,6 +1058,11 @@ export const listProducts = {
         { id: 'sasso-olive-oil-extra-virgin-bottle-1-litre', name: 'Sasso Olive Oil Extra Virgin Bottle', size: '1 litre', price: 6495, image: '/products/list/sasso-olive-oil-extra-virgin-bottle-1-litre.webp' },
         { id: 'sasso-olive-oil-pure-bottle-500-ml', name: 'Sasso Olive Oil Pure Bottle', size: '500 ml', price: 3195, image: '/products/list/sasso-olive-oil-pure-bottle-500-ml.webp' },
       ],
+      'Olivell': [
+        { id: 'olivell-spanish-olive-oil-blend-bottle-1-litre', name: 'Olivell Spanish Olive Oil Blend Bottle', size: '1 litre', price: 1395, image: '/products/list/olivell-spanish-olive-oil-blend-bottle-1-litre.webp' },
+        { id: 'olivell-spanish-olive-oil-blend-bottle-3-litre', name: 'Olivell Spanish Olive Oil Blend Bottle', size: '3 litre', price: 3995, image: '/products/list/olivell-spanish-olive-oil-blend-bottle-3-litre.webp' },
+        { id: 'olivell-spanish-olive-oil-blend-tin-4-5-litre', name: 'Olivell Spanish Olive Oil Blend Tin', size: '4.5 litre', price: 5995, image: '/products/list/olivell-spanish-olive-oil-blend-tin-4-5-litre.webp' },
+      ],
     },
   },
   'beverages': {
@@ -1114,7 +1125,7 @@ export const listProducts = {
         { id: 'sliming-herb-tea-50-tea-bags-41-g', name: 'Sliming Herb Tea', size: '50 tea bags, 41 g', price: 995, image: '/products/list/sliming-herb-tea-50-tea-bags-41-g.webp' },
       ],
       'Nestea': [
-        { id: 'nestea-cardamom-chai-500-g', name: 'Nestea Cardamom Chai', size: '500 g', price: 1400, image: '/products/list/nestea-cardamom-chai-500-g.webp' },
+        { id: 'nestea-cardamom-chai-500-g', name: 'Nestea Cardamom Chai', size: '500 g', price: 1340, image: '/products/list/nestea-cardamom-chai-500-g.webp' },
         { id: 'nestea-peach-iced-tea-500-g', name: 'Nestea Peach Iced Tea', size: '500 g', price: 875, image: '/products/list/nestea-peach-iced-tea-500-g.webp' },
         { id: 'nestle-lemonade-powder-500-g', name: 'Nestle Lemonade Powder', size: '500 g', price: 800, image: '/products/list/nestea-lemonade-powder-500-g.webp' },
       ],
@@ -1149,6 +1160,8 @@ export const listProducts = {
         { id: 'nescafe-chilled-mocha-bottle-pack-of-12-220-ml', name: 'Nescafe Chilled Mocha Bottle (Pack of 12)', size: '12 x 220 ml', price: 1680, image: '/products/list/nescafe-chilled-mocha-bottle-pack-of-12-220-ml.webp' },
         { id: 'nescafe-chilled-cappuccino-bottle-pack-of-12-220-ml', name: 'Nescafe Chilled Cappuccino Bottle (Pack of 12)', size: '12 x 220 ml', price: 1680, image: '/products/list/nescafe-chilled-cappuccino-bottle-pack-of-12-220-ml.webp' },
         { id: 'nescafe-ice-roast-sachets-30-x-1-5-g', name: 'Nescafe Ice Roast Sachets', size: '30 x 1.5 g', price: 900, image: '/products/list/nescafe-ice-roast-sachets-30-x-1-5-g.webp' },
+        { id: 'nescafe-latte-sachet-14-5-g', name: 'Nescafe Latte Sachet', size: '14.5 g', price: 105, image: '/products/list/nescafe-latte-sachet-14-5-g.webp' },
+        { id: 'nescafe-classic-black-coffee-sachet-1-5-g', name: 'Nescafe Classic Black Coffee Sachet', size: '1.5 g', price: 30, image: '/products/list/nescafe-classic-black-coffee-sachet-1-5-g.webp' },
       ],
       'Indocafe': [
         { id: 'indocafe-fine-blend-50-g', name: 'Indocafe Fine Blend', size: '50 g', price: 675, image: '/products/list/indocafe-fine-blend-50-g.webp' },
@@ -1199,8 +1212,8 @@ export const listProducts = {
         { id: 'bean-beyond-almond-milk-cold-coffee-280-ml', name: 'Bean & Beyond Almond Milk Cold Coffee', size: '280 ml', price: 595, image: '/products/list/bean-beyond-almond-milk-cold-coffee-280-ml.webp' },
       ],
       'Jacobs': [
-        { id: 'jacobs-kronung-100-g', name: 'Jacobs Kronung', size: '100 g', price: 2375, image: '/products/list/jacobs-kronung-100-g.webp' },
-        { id: 'jacobs-gold-190-g', name: 'Jacobs Gold', size: '190 g', price: 3358, image: '/products/list/jacobs-gold-100-g.webp' },
+        { id: 'jacobs-kronung-100-g', name: 'Jacobs Kronung', size: '100 g', price: 1980, image: '/products/list/jacobs-kronung-100-g.webp' },
+        { id: 'jacobs-gold-190-g', name: 'Jacobs Gold', size: '190 g', price: 4490, image: '/products/list/jacobs-gold-100-g.webp' },
         { id: 'jacobs-monarch-47-5-g', name: 'Jacobs Monarch', size: '47.5 g', price: 1375, image: '/products/list/jacobs-monarch-47-5-g.webp' },
       ],
       'Segafredo': [
@@ -1209,6 +1222,12 @@ export const listProducts = {
       ],
       'Lavazza': [
         { id: 'lavazza-decaffeinato-ground-coffee-250-g', name: 'Lavazza Decaffeinato Ground Coffee', size: '250 g', price: 3250, image: '/products/list/lavazza-decaffeinato-ground-coffee-250-g.webp' },
+      ],
+      'illy': [
+        { id: 'illy-arabica-selection-nicaragua-coffee-beans-250-g', name: 'illy Arabica Selection Nicaragua Coffee Beans', size: '250 g', price: 4450, image: '/products/list/illy-arabica-selection-nicaragua-coffee-beans-250-g.webp' },
+      ],
+      'Compagnia dell\'Arabica': [
+        { id: 'compagnia-dellarabica-brasil-santos-coffee-beans-500-g', name: 'Compagnia dell\'Arabica Brasil Santos Coffee Beans', size: '500 g', price: 8250, image: '/products/list/compagnia-dellarabica-brasil-santos-coffee-beans-500-g.webp' },
       ],
     },
     'hot-chocolate': {
@@ -1353,8 +1372,8 @@ export const listProducts = {
         { id: 'fresher-guava-nectar-350-ml', name: 'Fresher Guava Nectar', size: '350 ml', price: 120, image: '/products/list/fresher-guava-nectar-350-ml.webp' },
       ],
       'Cappy': [
-        { id: 'cappy-pulpy-orange-350-ml', name: 'Cappy Pulpy Orange', size: '350 ml', price: 150, image: '/products/list/cappy-pulpy-orange-350-ml.webp' },
-        { id: 'cappy-pulpy-orange-pack-of-12-350-ml', name: 'Cappy Pulpy Orange (Pack of 12)', size: '12 x 350 ml', price: 1800, image: '/products/list/cappy-pulpy-orange-pack-of-12-350-ml.webp' },
+        { id: 'cappy-pulpy-orange-350-ml', name: 'Cappy Pulpy Orange', size: '350 ml', price: 120, image: '/products/list/cappy-pulpy-orange-350-ml.webp' },
+        { id: 'cappy-pulpy-orange-pack-of-12-350-ml', name: 'Cappy Pulpy Orange (Pack of 12)', size: '12 x 350 ml', price: 1440, image: '/products/list/cappy-pulpy-orange-pack-of-12-350-ml.webp' },
       ],
       'Nestle': [
         { id: 'nestle-nesfruta-apple-200-ml', name: 'Nestle Nesfruta Apple', size: '200 ml', price: 50, image: '/products/list/nestle-nesfruta-apple-200-ml.webp' },
@@ -1398,9 +1417,9 @@ export const listProducts = {
         { id: 'pure-heaven-peach-sparkling-juice-750-ml', name: 'Pure Heaven Peach Sparkling Juice', size: '750 ml', price: 1295, image: '/products/list/pure-heaven-peach-sparkling-juice-750-ml.webp' },
       ],
       'Slice': [
-        { id: 'slice-mango-200-ml', name: 'Slice Mango', size: '200 ml', price: 47, image: '/products/list/slice-mango-200-ml.webp' },
+        { id: 'slice-mango-200-ml', name: 'Slice Mango', size: '200 ml', price: 45, image: '/products/list/slice-mango-200-ml.webp' },
         { id: 'slice-mango-1-litre', name: 'Slice Mango', size: '1 litre', price: 205, image: '/products/list/slice-mango-1-litre.webp' },
-        { id: 'slice-mango-pack-of-24-200-ml', name: 'Slice Mango (Pack of 24)', size: '24 x 200 ml', price: 1120, image: '/products/list/slice-mango-pack-of-24-200-ml.webp' },
+        { id: 'slice-mango-pack-of-24-200-ml', name: 'Slice Mango (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/slice-mango-pack-of-24-200-ml.webp' },
         { id: 'slice-mango-pack-of-6-1-litre', name: 'Slice Mango (Pack of 6)', size: '6 x 1 litre', price: 1230, image: '/products/list/slice-mango-pack-of-6-1-litre.webp' },
       ],
       'Haleeb': [
@@ -1416,6 +1435,7 @@ export const listProducts = {
         { id: 'dewdrop-coconut-milk-drink-banana-290-ml', name: 'Dewdrop Coconut Milk Drink Banana', size: '290 ml', price: 375, image: '/products/list/dewdrop-coconut-milk-drink-banana-290-ml.webp' },
         { id: 'dewdrop-popping-boba-lychee-230-ml', name: 'Dewdrop Popping Boba Lychee', size: '230 ml', price: 250, image: '/products/list/dewdrop-popping-boba-lychee-230-ml.webp' },
         { id: 'dewdrop-popping-boba-mango-passion-fruit-230-ml', name: 'Dewdrop Popping Boba Mango Passion Fruit', size: '230 ml', price: 250, image: '/products/list/dewdrop-popping-boba-mango-passion-fruit-230-ml.webp' },
+        { id: 'dewdrop-coconut-milk-drink-coffee-290-ml', name: 'Dewdrop Coconut Milk Drink Coffee', size: '290 ml', price: 375, image: '/products/list/dewdrop-coconut-milk-drink-coffee-290-ml.webp' },
       ],
       'Mr. Falooda': [
         { id: 'mr-falooda-drink-melon-290-ml', name: 'Mr. Falooda Drink Melon', size: '290 ml', price: 345, image: '/products/list/mr-falooda-drink-melon-290-ml.webp' },
@@ -1500,12 +1520,14 @@ export const listProducts = {
         { id: 'monin-matcha-green-tea-frappe-base-1-kg', name: 'Monin Matcha Green Tea Frappe Base', size: '1 kg', price: 6960, image: '/products/list/monin-matcha-green-tea-frappe-base-1-kg.webp' },
         { id: 'monin-chocolate-frappe-base-1-kg', name: 'Monin Chocolate Frappe Base', size: '1 kg', price: 5690, image: '/products/list/monin-chocolate-frappe-base-1-kg.webp' },
         { id: 'monin-syrup-pump-1-piece', name: 'Monin Syrup Pump', size: '1 piece', price: 1200, image: '/products/list/monin-syrup-pump-1-piece.webp' },
+        { id: 'monin-caramel-sauce-1-89-litre', name: 'Monin Caramel Sauce', size: '1.89 litre', price: 5550, image: '/products/list/monin-caramel-sauce-1-89-litre.webp' },
+        { id: 'monin-dark-chocolate-sauce-1-89-litre', name: 'Monin Dark Chocolate Sauce', size: '1.89 litre', price: 6550, image: '/products/list/monin-dark-chocolate-sauce-1-89-litre.webp' },
       ],
       'Qarshi': [
         { id: 'qarshi-jam-e-shirin-500-ml', name: 'Qarshi Jam-e-Shirin', size: '500 ml', price: 335, image: '/products/list/qarshi-jam-e-shirin-500-ml.webp' },
-        { id: 'qarshi-jam-e-shirin-800-ml', name: 'Qarshi Jam-e-Shirin', size: '800 ml', price: 446, image: '/products/list/qarshi-jam-e-shirin-800-ml.webp' },
-        { id: 'qarshi-jam-e-shirin-1-5-litre', name: 'Qarshi Jam-e-Shirin', size: '1.5 litre', price: 798, image: '/products/list/qarshi-jam-e-shirin-1-5-litre.webp' },
-        { id: 'qarshi-jam-e-shirin-3-litre', name: 'Qarshi Jam-e-Shirin', size: '3 litre', price: 1418, image: '/products/list/qarshi-jam-e-shirin-3-litre.webp' },
+        { id: 'qarshi-jam-e-shirin-800-ml', name: 'Qarshi Jam-e-Shirin', size: '800 ml', price: 499, image: '/products/list/qarshi-jam-e-shirin-800-ml.webp' },
+        { id: 'qarshi-jam-e-shirin-1-5-litre', name: 'Qarshi Jam-e-Shirin', size: '1.5 litre', price: 850, image: '/products/list/qarshi-jam-e-shirin-1-5-litre.webp' },
+        { id: 'qarshi-jam-e-shirin-3-litre', name: 'Qarshi Jam-e-Shirin', size: '3 litre', price: 1475, image: '/products/list/qarshi-jam-e-shirin-3-litre.webp' },
         { id: 'qarshi-jam-e-shirin-sugar-free-800-ml', name: 'Qarshi Jam-e-Shirin Sugar Free', size: '800 ml', price: 515, image: '/products/list/qarshi-jam-e-shirin-sugar-free-800-ml.webp' },
       ],
     },
@@ -1740,6 +1762,9 @@ export const listProducts = {
         { id: 'sting-berry-blast-pack-of-12-500-ml', name: 'Sting Berry Blast (Pack of 12)', size: '12 x 500 ml', price: 1380, image: '/products/list/sting-berry-blast-pack-of-12-500-ml.webp' },
         { id: 'sting-gold-rush-pack-of-12-500-ml', name: 'Sting Gold Rush (Pack of 12)', size: '12 x 500 ml', price: 1380, image: '/products/list/sting-gold-rush-pack-of-12-500-ml.webp' },
       ],
+      'Booster': [
+        { id: 'booster-stimulant-drink-250-ml', name: 'Booster Stimulant Drink', size: '250 ml', price: 86, image: '/products/list/booster-stimulant-drink-250-ml.webp' },
+      ],
     },
     'mineral-water': {
       'Aquafina': [
@@ -1779,7 +1804,7 @@ export const listProducts = {
         { id: 'tapal-green-tea-ginger-honey-30-tea-bags', name: 'Tapal Green Tea Ginger Honey', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-ginger-honey-30-tea-bags.webp' },
         { id: 'tapal-green-tea-tropical-peach-30-tea-bags', name: 'Tapal Green Tea Tropical Peach', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-tropical-peach-30-tea-bags.webp' },
         { id: 'tapal-green-tea-moroccan-mint-30-tea-bags', name: 'Tapal Green Tea Moroccan Mint', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-moroccan-mint-30-tea-bags.webp' },
-        { id: 'tapal-green-tea-jasmine-30-tea-bags', name: 'Tapal Green Tea Jasmine', size: '30 tea bags', price: 278, image: '/products/list/tapal-green-tea-jasmine-30-tea-bags.webp' },
+        { id: 'tapal-green-tea-jasmine-30-tea-bags', name: 'Tapal Green Tea Jasmine', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-jasmine-30-tea-bags.webp' },
         { id: 'tapal-green-tea-pure-green-30-tea-bags', name: 'Tapal Green Tea Pure Green', size: '30 tea bags', price: 265, image: '/products/list/tapal-green-tea-pure-green-30-tea-bags.webp' },
         { id: 'tapal-green-tea-lemon-grass-jar-100-g', name: 'Tapal Green Tea Lemon Grass Jar', size: '100 g', price: 300, image: '/products/list/tapal-green-tea-lemon-grass-jar-100-g.webp' },
         { id: 'tapal-green-tea-jasmine-jar-100-g', name: 'Tapal Green Tea Jasmine Jar', size: '100 g', price: 300, image: '/products/list/tapal-green-tea-jasmine-jar-100-g.webp' },
@@ -1856,6 +1881,7 @@ export const listProducts = {
         { id: 'nestle-milkpak-full-cream-milk-1-litre', name: 'Nestle MilkPak Full Cream Milk', size: '1 litre', price: 365, image: '/products/list/nestle-milkpak-full-cream-milk-1-litre.webp' },
         { id: 'nestle-milkpak-full-cream-milk-250-ml', name: 'Nestle MilkPak Full Cream Milk', size: '250 ml', price: 95, image: '/products/list/nestle-milkpak-full-cream-milk-250-ml.webp' },
         { id: 'nestle-milkpak-hi-calcium-low-fat-milk-1-litre', name: 'Nestle MilkPak Hi-Calcium Low Fat Milk', size: '1 litre', price: 395, image: '/products/list/nestle-milkpak-hi-calcium-low-fat-milk-1-litre.webp' },
+        { id: 'nestle-milkpak-hi-calcium-low-fat-milk-200-ml', name: 'Nestle MilkPak Hi-Calcium Low Fat Milk', size: '200 ml', price: 107, image: '/products/list/nestle-milkpak-hi-calcium-low-fat-milk-200-ml.webp' },
         { id: 'nestle-milo-chocolate-malt-drink-180-ml', name: 'Nestle Milo Chocolate Malt Drink', size: '180 ml', price: 95, image: '/products/list/nestle-milo-chocolate-malt-drink-180-ml.webp' },
         { id: 'nestle-nesvita-move-plus-low-fat-milk-200-ml', name: 'Nestle Nesvita Move Plus Low Fat Milk', size: '200 ml', price: 100, image: '/products/list/nestle-nesvita-move-plus-low-fat-milk-200-ml.webp' },
         { id: 'nestle-milo-chocolate-malt-drink-pack-of-12-180-ml', name: 'Nestle Milo Chocolate Malt Drink (Pack of 12)', size: '12 x 180 ml', price: 1140, image: '/products/list/nestle-milo-chocolate-malt-drink-pack-of-12-180-ml.webp' },
@@ -1946,12 +1972,18 @@ export const listProducts = {
       'Swiss Premium': [
         { id: 'swiss-premium-cheddar-cheese-spread-250-g', name: 'Swiss Premium Cheddar Cheese Spread', size: '250 g', price: 795, image: '/products/list/swiss-premium-cheddar-cheese-spread-250-g.webp' },
       ],
+      'Achha': [
+        { id: 'achha-mozzarella-cheese-block-2-kg', name: 'Achha Mozzarella Cheese Block', size: '2 kg', price: 3000, image: '/products/list/achha-mozzarella-cheese-block-2-kg.webp' },
+      ],
+      'Philadelphia': [
+        { id: 'philadelphia-original-cream-cheese-spread-280-g', name: 'Philadelphia Original Cream Cheese Spread', size: '280 g', price: 3295, image: '/products/list/philadelphia-original-cream-cheese-spread-280-g.webp' },
+      ],
     },
     'dairy-alternatives': {
       'Orasi': [
-        { id: 'orasi-barista-almond-drink-1-litre', name: 'Orasi Barista Almond Drink', size: '1 litre', price: 1650, image: '/products/list/orasi-barista-almond-drink-1-litre.webp' },
-        { id: 'orasi-barista-oat-drink-1-litre', name: 'Orasi Barista Oat Drink', size: '1 litre', price: 1750, image: '/products/list/orasi-barista-oat-drink-1-litre.webp' },
-        { id: 'orasi-barista-coconut-drink-1-litre', name: 'Orasi Barista Coconut Drink', size: '1 litre', price: 1650, image: '/products/list/orasi-barista-coconut-drink-1-litre.webp' },
+        { id: 'orasi-barista-almond-drink-1-litre', name: 'Orasi Barista Almond Drink', size: '1 litre', price: 1590, image: '/products/list/orasi-barista-almond-drink-1-litre.webp' },
+        { id: 'orasi-barista-oat-drink-1-litre', name: 'Orasi Barista Oat Drink', size: '1 litre', price: 1590, image: '/products/list/orasi-barista-oat-drink-1-litre.webp' },
+        { id: 'orasi-barista-coconut-drink-1-litre', name: 'Orasi Barista Coconut Drink', size: '1 litre', price: 1590, image: '/products/list/orasi-barista-coconut-drink-1-litre.webp' },
       ],
     },
   },
@@ -1965,7 +1997,7 @@ export const listProducts = {
       'Cadbury': [
         { id: 'cadbury-dairy-milk-26-g', name: 'Cadbury Dairy Milk', size: '26 g', price: 99, image: '/products/list/cadbury-dairy-milk-26-g.webp' },
         { id: 'cadbury-dairy-milk-56-g', name: 'Cadbury Dairy Milk', size: '56 g', price: 245, image: '/products/list/cadbury-dairy-milk-56-g.webp' },
-        { id: 'cadbury-dairy-milk-90-g', name: 'Cadbury Dairy Milk', size: '90 g', price: 492, image: '/products/list/cadbury-dairy-milk-90-g.webp' },
+        { id: 'cadbury-dairy-milk-90-g', name: 'Cadbury Dairy Milk', size: '90 g', price: 495, image: '/products/list/cadbury-dairy-milk-90-g.webp' },
       ],
     },
     'popcorn': {
@@ -1980,7 +2012,7 @@ export const listProducts = {
   'home-kitchen': {
     'kitchen-accessories': {
       'Imran Super Mart': [
-        { id: 'steel-shaker-bottle', name: 'Steel Shaker Bottle', size: '', price: 2250, image: '/products/list/steel-shaker-bottle.webp' },
+        { id: 'steel-shaker-bottle', name: 'Steel Shaker Bottle', size: '', price: 1895, image: '/products/list/steel-shaker-bottle.webp' },
         { id: 'steel-muddler', name: 'Steel Muddler', size: '', price: 1450, image: '/products/list/steel-muddler.webp' },
       ],
       'Foil & Wraps': [

@@ -3,7 +3,7 @@ import { useCart } from '../CartContext';
 
 // Fresh Food
 const products = [
-  { id: 'ff1', name: 'Chicken Mince (Qeema) Per 250GM', price: 298, imageURL: '/products/12620195-0-M.webp' },
+  { id: 'ff1', name: 'Chicken Mince (Qeema) Per 250GM', price: 270, imageURL: '/products/12620195-0-M.webp' },
   { id: 'ff2', name: 'Mutton Mince (Qeema) Per 250GM', price: 813, imageURL: '/products/12620063-0-M.webp' },
   { id: 'ff3', name: 'Mutton Mix Per 250GM', price: 813, imageURL: '/products/12621010-0-M.webp' },
   { id: 'ff4', name: 'Red Snapper Fish Piece (2-4 Kg Approx)', price: 1599, imageURL: '/products/12624598-0-M.webp' },
