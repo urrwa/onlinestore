@@ -71,17 +71,16 @@ export default function TermsPage() {
           number.
         </p>
         <p>
-          If an item is wrong, damaged, expired or missing, contact us within 3 days of delivery. For chilled and
-          frozen food, contact us on the same day. Please keep the item, its packaging and the receipt, and send
-          a photo if you can.
+          <strong>Frozen items and electronic items cannot be returned, exchanged or refunded.</strong>
+        </p>
+        <p>
+          For all other items, if something is wrong, damaged, expired or missing, contact us within 3 days of
+          delivery. For chilled food, contact us on the same day. Please keep the item, its packaging and the
+          receipt, and send a photo if you can.
         </p>
         <p>
           Once we have checked the problem, you can choose a replacement or your money back. Refunds are paid in
           cash within 7 days, and we do not charge you for collecting a faulty or wrong item.
-        </p>
-        <p>
-          <strong>Electronic items and frozen items cannot be refunded.</strong> If one of these arrives wrong,
-          damaged or expired, we will replace it instead.
         </p>
         <p>We cannot take back items because you changed your mind after accepting the order.</p>
 
