@@ -25,9 +25,9 @@ export const realProducts = {
       { name: 'Super Grain All Purpose Flour 1KG', price: 819, image: '/products/12635936-0-M.webp' },
     ],
     'pulses-lentils': [
-      { name: 'Daal Chana 1KG', price: 289, image: '/products/loose/chana-dal.webp' },
-      { name: 'Daal Masoor (Washed) 1KG', price: 235, image: '/products/loose/red-masoor-dal.webp' },
-      { name: 'Daal Moong (Washed) 1KG', price: 299, image: '/products/loose/moong-dal.webp' },
+      { name: 'Daal Chana 1KG', price: 335, image: '/products/loose/chana-dal.webp' },
+      { name: 'Daal Masoor (Washed) 1KG', price: 320, image: '/products/loose/red-masoor-dal.webp' },
+      { name: 'Daal Moong (Washed) 1KG', price: 390, image: '/products/loose/moong-dal.webp' },
     ],
     'cooking-oil-ghee': [
       { name: 'Dalda Canola Oil 1L x 5', price: 3150, image: '/products/12620212-0-M.webp' },
@@ -37,8 +37,8 @@ export const realProducts = {
     ],
     'sugar-sweeteners': [
       { name: 'White Sugar 500GM', price: 75, image: '/products/loose/white-sugar.webp' },
-      { name: 'White Sugar 1KG', price: 165, image: '/products/loose/white-sugar.webp' },
-      { name: 'White Sugar 2KG', price: 325, image: '/products/loose/white-sugar.webp' },
+      { name: 'White Sugar 1KG', price: 150, image: '/products/loose/white-sugar.webp' },
+      { name: 'White Sugar 2KG', price: 300, image: '/products/loose/white-sugar.webp' },
     ],
     'spices-seasonings': [
       { name: 'National Biryani Masala 39GM', price: 125, image: '/products/12620343-0-M.webp' },
@@ -100,18 +100,18 @@ export const realProducts = {
       { name: 'Adams Burger Cheese Slices 10 Slices 200 GM', price: 695, image: '/products/cheese-adams-burger-slices-200g.webp' },
       { name: 'Adams Singles Cheddar Cheese Slices 10 Slices 200 GM', price: 645, image: '/products/cheese-adams-singles-cheddar-slices-200g.webp' },
       { name: 'Adams Mozzarella Cheese Slices 10 Slices 200 GM', price: 720, image: '/products/cheese-adams-mozzarella-slices-200g.webp' },
-      { name: 'Adams Sandwich Cheese Slices 10 Slices 200 GM', price: 665, image: '/products/cheese-adams-sandwich-slices-200g.webp' },
-      { name: 'Adams Toast Cheese Slices 10 Slices 200 GM', price: 665, image: '/products/cheese-adams-toast-slices-200g.webp' },
+      { name: 'Adams Sandwich Cheese Slices 10 Slices 200 GM', price: 645, image: '/products/cheese-adams-sandwich-slices-200g.webp' },
+      { name: 'Adams Toast Cheese Slices 10 Slices 200 GM', price: 645, image: '/products/cheese-adams-toast-slices-200g.webp' },
       { name: 'Adams Buffalo Mozzarella Cheese 200 GM', price: 720, image: '/products/cheese-adams-buffalo-mozzarella-200g.webp' },
       { name: 'Adams Burger Cheese Slices Catering Pack 1 KG', price: 2195, image: '/products/cheese-adams-burger-slices-1kg.webp' },
       { name: 'Adams Singles Cheddar Cheese Slices Catering Pack 1 KG', price: 2095, image: '/products/cheese-adams-singles-cheddar-slices-1kg.webp' },
       { name: 'Adams Processed Cheddar Cheese 2 KG', price: 3895, image: '/products/cheese-adams-processed-cheddar-2kg.webp' },
       { name: 'Adams Buffalo Mozzarella Cheese 2 KG', price: 5195, image: '/products/cheese-adams-buffalo-mozzarella-2kg.webp' },
-      { name: 'Achha Classic Mozzarella Shredded Cheese 2 KG', price: 2650, image: '/products/cheese-achha-classic-mozzarella-shredded-2kg.webp' },
-      { name: 'Achha Shredded Pizza Cheese Mozzarella & Cheddar 2 KG', price: 2900, image: '/products/cheese-achha-shredded-mozzarella-cheddar-2kg.webp' },
+      { name: 'Achha Classic Mozzarella Shredded Cheese 2 KG', price: 3200, image: '/products/cheese-achha-classic-mozzarella-shredded-2kg.webp' },
+      { name: 'Achha Shredded Pizza Cheese Mozzarella & Cheddar 2 KG', price: 2800, image: '/products/cheese-achha-shredded-mozzarella-cheddar-2kg.webp' },
     ],
     'eggs': [
-      { name: 'White Eggs (Tray of 30)', price: 860, image: '/products/12620325-0-M.webp' },
+      { name: 'White Eggs (Tray of 30)', price: 830, image: '/products/12620325-0-M.webp' },
       { name: 'Wahdat Protein White Eggs 12', price: 396, image: '/products/12620543-0-M.webp' },
       { name: 'Menu Eggs 12', price: 396, image: '/products/12625075-0-M.webp' },
     ],
@@ -153,7 +153,7 @@ export const realProducts = {
       { name: 'OPA Peas 500GM', price: 440, image: '/products/12638304-0-M.webp' },
     ],
     'frozen-snacks': [
-      { name: 'PK Chicken Samosa 24 Pieces', price: 995, image: '/products/1739876150812.webp' },
+      { name: 'PK Chicken Samosa 24 Pieces', price: 960, image: '/products/1739876150812.webp' },
       { name: 'Menu Chicken Samosa PP 1000GM', price: 1485, image: '/products/12640923-0-M.webp' },
       { name: 'Dawn Chicken Samosa 480gm', price: 1040, image: '/products/12635260-0-M.webp' },
       { name: 'Dawn Aloo Samosa 480gm', price: 660, image: '/products/12635261-0-M.webp' },
@@ -169,7 +169,7 @@ export const realProducts = {
     ],
     'ice-cream': [
       { name: 'Hico Ice Cream Kulfa 1.5LTR', price: 1225, image: '/products/1701761657714.webp' },
-      { name: 'Hico Ice Cream Vanilla 1.5LTR', price: 1165, image: '/products/1702548043706.webp' },
+      { name: 'Hico Ice Cream Vanilla 1.5LTR', price: 1145, image: '/products/1702548043706.webp' },
       { name: 'Walls Magnum Classic Ice Cream', price: 299, image: '/products/1726811568315.webp' },
       { name: 'Walls Magnum Almond Ice Cream', price: 299, image: '/products/1726811875176.webp' },
     ],
@@ -252,7 +252,7 @@ export const realProducts = {
       { name: 'KernelPop 12 in 1 Cheese 90gm', price: 160, image: '/products/12622252-0-M.webp' },
     ],
     'nuts-dry-fruits': [
-      { name: 'American Almonds (Badam) 1KG', price: 4955, image: '/products/loose/almonds.webp' },
+      { name: 'American Almonds (Badam) 1KG', price: 4400, image: '/products/loose/almonds.webp' },
       { name: 'American Almonds (Badam) 250GM', price: 1100, image: '/products/loose/almonds.webp' },
       { name: 'American Almonds 250GM', price: 1100, image: '/products/loose/almonds.webp' },
       { name: 'Roasted American Almonds 500GM', price: 2831, image: '/products/loose/almonds.webp' },
@@ -275,13 +275,13 @@ export const realProducts = {
       { name: 'Ponds Face Wash Bright Beauty 100 GM', price: 456, image: '/products/12620270-0-M.webp' },
       { name: 'Ponds Pure Detox Face Wash 100GM', price: 460, image: '/products/12621197-0-M.webp' },
       { name: 'Ponds Lotion Triple Vitamin 200ML', price: 553, image: '/products/12620518-0-M.webp' },
-      { name: 'Ponds Face Wash Pure White 50GM', price: 290, image: '/products/12634140-0-M.webp' },
+      { name: 'Ponds Face Wash Pure White 50GM', price: 344, image: '/products/12634140-0-M.webp' },
     ],
     haircare: [
       { name: 'Sunsilk Shampoo Hairfall 680 ML', price: 1375, image: '/products/12620486-0-M.webp' },
       { name: 'Dove Shampoo Intense Repair 700ML', price: 1620, image: '/products/12621819-0-M.webp' },
       { name: 'Sunsilk Shampoo Thick and Long 680ML', price: 1375, image: '/products/12622162-0-M.webp' },
-      { name: 'Sunsilk Shampoo Thick and Long 185ML', price: 490, image: '/products/12621994-0-M.webp' },
+      { name: 'Sunsilk Shampoo Thick and Long 185ML', price: 495, image: '/products/12621994-0-M.webp' },
     ],
     'body-care': [
       { name: 'Fair & Lovely Lotion 100ML', price: 298, image: '/products/12639982-0-M.webp' },
@@ -315,7 +315,7 @@ export const realProducts = {
     'fragrances-deodorants': [
       { name: 'Nivea Roll-on Deodorant Cool Kick 50ML', price: 1195, image: '/products/12624830-0-M.webp' },
       { name: 'Krone Noir Deodorant 120ML', price: 645, image: '/products/1708671376120.webp' },
-      { name: 'Hemani Deodorant Cricket', price: 395, image: '/products/1719483514582.webp' },
+      { name: 'Hemani Deodorant Cricket', price: 320, image: '/products/1719483514582.webp' },
     ],
     'feminine-care': [
       { name: 'Butterfly Ultra Thin Economy Sanitary Pads Extra Large', price: 199, image: '/products/12639862-0-M.webp' },
@@ -341,7 +341,7 @@ export const realProducts = {
     dishwashing: [
       { name: 'Vim Lemon Dishwash 750 ML', price: 540, image: '/products/12624740-0-M.webp' },
       { name: 'Max Dishwash Liquid 275ML', price: 175, image: '/products/12621625-0-M.webp' },
-      { name: 'Vim Liquid Lemon Dishwash 500 ML', price: 440, image: '/products/12620732-0-M.webp' },
+      { name: 'Vim Liquid Lemon Dishwash 500 ML', price: 445, image: '/products/12620732-0-M.webp' },
       { name: 'Max Lemon Dishwash Pouch 790 GM', price: 175, image: '/products/12620328-0-M.webp' },
     ],
     'floor-surface-cleaners': [
@@ -477,7 +477,7 @@ export const realProducts = {
 
   'tech-essentials': {
     batteries: [
-      { name: 'Energizer Alkaline Battery Max AA x4+2', price: 1423, image: '/products/12639714-0-M.webp' },
+      { name: 'Energizer Alkaline Battery Max AA x4+2', price: 1076, image: '/products/12639714-0-M.webp' },
       { name: 'Battery Alk Energizer AAx8', price: 2079, image: '/products/12626056-0-M.webp' },
       { name: 'Battery Alk Energizer AAAx8', price: 2036, image: '/products/12626059-0-M.webp' },
     ],

@@ -1,16 +1,16 @@
 import { BigSection } from './ProductSection';
 
 const products = [
-  { id: 'pls1', name: 'Red Lobia', price: 198, weight: '900g', imageURL: '/products/loose/red-lobia.webp' },
-  { id: 'pls2', name: 'Daal Moong (Washed)', price: 299, weight: '900g', imageURL: '/products/loose/moong-dal.webp' },
+  { id: 'pls1', name: 'Red Lobia', price: 505, weight: '900g', imageURL: '/products/loose/red-lobia.webp' },
+  { id: 'pls2', name: 'Daal Moong (Washed)', price: 350, weight: '900g', imageURL: '/products/loose/moong-dal.webp' },
   { id: 'pls3', name: 'Kainat Sella Rice 5KG', price: 1725, weight: '5 KG', imageURL: '/products/loose/sella-rice.webp' },
-  { id: 'pls4', name: 'Lal Lobia', price: 399, weight: '900g', imageURL: '/products/loose/red-lobia.webp' },
+  { id: 'pls4', name: 'Lal Lobia', price: 505, weight: '900g', imageURL: '/products/loose/red-lobia.webp' },
   { id: 'pls5', name: 'White Chana (Kabuli)', price: 285, weight: '900g', imageURL: '/products/loose/white-chana.webp' },
-  { id: 'pls6', name: 'Daal Chana', price: 289, weight: '900g', imageURL: '/products/loose/chana-dal.webp' },
-  { id: 'pls8', name: 'Daal Masoor (Whole)', price: 225, weight: '900g', imageURL: '/products/loose/brown-masoor-dal.webp' },
-  { id: 'pls9', name: 'Daal Moong (Yellow)', price: 299, weight: '900g', imageURL: '/products/loose/moong-dal.webp' },
+  { id: 'pls6', name: 'Daal Chana', price: 300, weight: '900g', imageURL: '/products/loose/chana-dal.webp' },
+  { id: 'pls8', name: 'Daal Masoor (Whole)', price: 275, weight: '900g', imageURL: '/products/loose/brown-masoor-dal.webp' },
+  { id: 'pls9', name: 'Daal Moong (Yellow)', price: 350, weight: '900g', imageURL: '/products/loose/moong-dal.webp' },
   { id: 'pls10', name: 'Super Kernel Basmati Rice 1KG', price: 349, weight: '1 KG', imageURL: '/products/loose/basmati-rice.webp' },
-  { id: 'pls11', name: 'Daal Mash (Whole)', price: 415, weight: '900g', imageURL: '/products/loose/mash-dal.webp' },
+  { id: 'pls11', name: 'Daal Mash (Whole)', price: 525, weight: '900g', imageURL: '/products/loose/mash-dal.webp' },
   { id: 'pls12', name: 'Daal Chana (Bareek) 500GM', price: 170, weight: '500g', imageURL: '/products/loose/chana-dal.webp' },
 ];
 
