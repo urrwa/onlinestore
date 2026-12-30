@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 
 // To change the video, replace these two files in public/videos and raise the
 // version number, so browsers don't keep showing the old one.
-const VERSION = 1;
+const VERSION = 2;
 const VIDEO = `/videos/how-to-order.mp4?v=${VERSION}`;
 const POSTER = `/videos/how-to-order.jpg?v=${VERSION}`;
 
@@ -21,15 +21,15 @@ const STEPS = [
   },
   {
     title: 'Fill in your details',
-    text: 'Write your name, mobile number and full address. We deliver in Faisalabad only. You don’t need an account.',
+    text: 'Write your name, mobile number, full address and city. We deliver all over Pakistan. You don’t need an account.',
   },
   {
     title: 'Place your order',
-    text: 'Delivery costs Rs 150, and is free on orders of Rs 2,500 or more. Check the total, tap Place Order and keep the order number you see.',
+    text: 'In Faisalabad, delivery costs Rs 150 and is free on orders of Rs 2,500 or more. For other cities, such as Lahore or Multan, the charge depends on the city, and we call you to confirm it. Tap Place Order and keep the order number you see.',
   },
   {
     title: 'Get your delivery',
-    text: 'Orders usually arrive within 2 days. Check your items when they arrive, and pay in cash.',
+    text: 'In Faisalabad, orders usually arrive within 2 days. For other cities, we tell you the delivery time by phone. Check your items when they arrive, and pay in cash.',
   },
 ];
 
