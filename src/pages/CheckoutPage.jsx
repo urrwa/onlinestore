@@ -136,12 +136,8 @@ export default function CheckoutPage() {
                 <label htmlFor="city">City</label>
                 <select id="city" value={form.city} onChange={updateField('city')}>
                   <option>Faisalabad</option>
-                  <option>Lahore</option>
-                  <option>Karachi</option>
-                  <option>Islamabad</option>
-                  <option>Rawalpindi</option>
-                  <option>Multan</option>
                 </select>
+                <span className="checkout-city-note">We deliver in Faisalabad only.</span>
                 {errors.city && <span className="checkout-error">{errors.city}</span>}
               </div>
             </section>
@@ -220,6 +216,9 @@ export default function CheckoutPage() {
             <button type="submit" className="checkout-place-btn" disabled={placing}>
               {placing ? 'Placing Order…' : 'Place Order'}
             </button>
+            <p className="checkout-terms-note">
+              By placing your order, you agree to our <Link to="/terms">Terms &amp; Conditions</Link>.
+            </p>
             <Link to="/" className="checkout-continue-link">← Continue Shopping</Link>
           </aside>
         </form>
@@ -321,6 +320,9 @@ const pageStyles = `
     color: #CC0000;
     font-weight: 600;
   }
+  .checkout-city-note { font-size: 12px; color: #666; }
+  .checkout-terms-note { font-size: 12px; color: #666; text-align: center; margin-top: 10px; }
+  .checkout-terms-note a { color: #CC0000; text-decoration: underline; }
   .checkout-payment-option {
     display: flex;
     align-items: center;

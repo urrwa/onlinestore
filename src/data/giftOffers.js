@@ -7,7 +7,7 @@ export const giftOffers = Object.values(listProducts)
   .flatMap((subcategories) => Object.values(subcategories))
   .flatMap((companies) => Object.values(companies))
   .flat()
-  .filter((p) => p.freeGift)
+  .filter((p) => p.freeGift && !p.hidden)
   .map((p) => ({
     id: `list-${p.id}`,
     name: p.name,

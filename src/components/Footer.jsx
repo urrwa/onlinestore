@@ -80,7 +80,7 @@ export default function Footer() {
             <ul className="footer-list">
               <li><a href="/about">About Us</a></li>
               <li><a href="/privacy">Privacy Policy</a></li>
-              <li><a href="/terms">Terms &amp; Conditions</a></li>
+              <li><Link to="/terms">Terms &amp; Conditions</Link></li>
               <li><a href="/returns">Return Policy</a></li>
               <li><a href="/faq">FAQs</a></li>
               <li><a href="/contact">Contact Us</a></li>
@@ -98,10 +98,7 @@ export default function Footer() {
             </div>
             <h4 className="footer-col-title" style={{marginTop: '20px'}}>Payment Methods</h4>
             <div className="payment-methods">
-              <span className="pay-tag">Cash</span>
-              <span className="pay-tag">JazzCash</span>
-              <span className="pay-tag">EasyPaisa</span>
-              <span className="pay-tag">Bank Transfer</span>
+              <span className="pay-tag">Cash on Delivery</span>
             </div>
           </div>
 

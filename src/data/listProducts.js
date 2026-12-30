@@ -6,6 +6,8 @@
 // `freeGift` names the gift packed with the product. Those products also show in
 // the Free Gifts category and home page section (see giftOffers.js).
 //
+// `hidden: true` takes a product off the site; remove it to bring it back.
+//
 // `replaces` names a product in realProducts.js that is the same item; the
 // old entry is hidden so the item isn't listed twice.
 
@@ -2002,7 +2004,7 @@ export const listProducts = {
   'accessories-more': {
     'tobacco': {
       'John Player': [
-        { id: 'john-player-gold-leaf-red-pack-of-10', name: 'John Player Gold Leaf Red', size: 'Pack of 10', price: 5000, image: '/products/list/john-player-gold-leaf-red-pack-of-10.webp' },
+        { id: 'john-player-gold-leaf-red-pack-of-10', name: 'John Player Gold Leaf Red', size: 'Pack of 10', price: 5000, image: '/products/list/john-player-gold-leaf-red-pack-of-10.webp', hidden: true },
       ],
     },
   },
