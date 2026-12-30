@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useCart } from '../CartContext';
+import ProductPhoto from './ProductPhoto';
 
 // Fresh Food
 const products = [
@@ -65,7 +66,7 @@ export function ProductCard({ product }) {
 
       {/* Right: image */}
       <div className="store-product-img-wrap">
-        <img src={product.imageURL || product.image} alt={product.name} className="store-product-img" loading="lazy" />
+        <ProductPhoto src={product.imageURL || product.image} alt={product.name} className="store-product-img" />
       </div>
     </div>
   );

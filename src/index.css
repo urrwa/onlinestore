@@ -360,3 +360,35 @@ img {
   .gift-title { font-size: 22px; }
   .gift-card-body { padding: 16px; }
 }
+
+/* Product photo that switches to a second one (components/ProductPhoto.jsx) */
+.photo-pair {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.photo-pair > img { display: block; transition: opacity 0.35s ease, transform 0.2s; }
+.photo-pair > img + img { position: absolute; inset: 0; opacity: 0; }
+.photo-pair--second > img { opacity: 0; }
+.photo-pair--second > img + img { opacity: 1; }
+.photo-pair-dots { display: none; }
+@media (hover: none) {
+  .photo-pair-dots {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 4px;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    pointer-events: none;
+  }
+  .photo-pair-dots i { width: 6px; height: 6px; border-radius: 50%; background: #c4c4c4; }
+  .photo-pair-dots i:first-child,
+  .photo-pair--second .photo-pair-dots i:last-child { background: #CC0000; }
+  .photo-pair--second .photo-pair-dots i:first-child { background: #c4c4c4; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .photo-pair > img { transition: none; }
+}

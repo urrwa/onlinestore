@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useCart } from '../CartContext';
+import ProductPhoto from './ProductPhoto';
 
 const products = [
   { id: 'exp1', name: 'Peek Freans Rio Strawberry And Vanilla Ticky Pack', price: 236, imageURL: '/products/12621709-0-M.webp' },
@@ -32,7 +33,7 @@ function ProductCard({ product }) {
   return (
     <div className="store-product-card">
       <div className="store-product-img-wrap">
-        <img src={product.imageURL} alt={product.name} className="store-product-img" loading="lazy" />
+        <ProductPhoto src={product.imageURL} alt={product.name} className="store-product-img" />
       </div>
       <div className="store-product-info">
         <p className="store-product-name">{product.name}</p>
