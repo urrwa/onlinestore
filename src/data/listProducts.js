@@ -398,6 +398,9 @@ export const listProducts = {
         { id: 'ben-dels-artichoke-hearts-400-g', name: 'Ben-Dels Artichoke Hearts', size: '400 g', price: 845, image: '/products/list/ben-dels-artichoke-hearts-400-g.webp' },
         { id: 'mitchells-sarson-ka-saag-425-g', name: 'Mitchell\'s Sarson Ka Saag', size: '425 g', price: 335, image: '/products/list/mitchells-sarson-ka-saag-425-g.webp' },
         { id: 'novi-black-beans-400-g', name: 'Novi Black Beans', size: '400 g', price: 400, image: '/products/list/novi-black-beans-400-g.webp' },
+        { id: 'novi-red-kidney-beans-400-g', name: 'Novi Red Kidney Beans', size: '400 g', price: 400, image: '/products/list/novi-red-kidney-beans-400-g.webp' },
+        { id: 'novi-baked-beans-in-tomato-sauce-400-g', name: 'Novi Baked Beans in Tomato Sauce', size: '400 g', price: 475, image: '/products/list/novi-baked-beans-in-tomato-sauce-400-g.webp' },
+        { id: 'novi-chick-peas-400-g', name: 'Novi Chick Peas', size: '400 g', price: 400, image: '/products/list/novi-chick-peas-400-g.webp' },
       ],
       'Coconut & Condensed Milk': [
         { id: 'suree-thai-coconut-cream-400-ml', name: 'Suree Thai Coconut Cream', size: '400 ml', price: 695, image: '/products/list/suree-thai-coconut-cream-400-ml.webp' },
@@ -453,6 +456,8 @@ export const listProducts = {
         { id: 'shangrila-mixed-pickle-chunks-750-g', name: 'Shangrila Mixed Pickle Chunks', size: '750 g', price: 565, image: '/products/list/shangrila-mixed-pickle-chunks-750-g.webp' },
         { id: 'shangrila-mixed-pickle-in-oil-800-g', name: 'Shangrila Mixed Pickle in Oil', size: '800 g', price: 515, image: '/products/list/shangrila-mixed-pickle-in-oil-800-g.webp' },
         { id: 'shangrila-mango-pickle-in-oil-1-kg', name: 'Shangrila Mango Pickle in Oil', size: '1 kg', price: 515, image: '/products/list/shangrila-mango-pickle-in-oil-1-kg.webp' },
+        { id: 'shangrila-tomato-ketchup-225-g', name: 'Shangrila Tomato Ketchup', size: '225 g', price: 135, image: '/products/list/shangrila-tomato-ketchup-225-g.webp' },
+        { id: 'shangrila-chilli-garlic-sauce-225-g', name: 'Shangrila Chilli Garlic Sauce', size: '225 g', price: 135, image: '/products/list/shangrila-chilli-garlic-sauce-225-g.webp' },
       ],
       'Dipitt': [
         { id: 'dipitt-hot-sauce-60-ml', name: 'Dipitt Hot Sauce', size: '60 ml', price: 210, image: '/products/list/dipitt-hot-sauce-60-ml.webp' },
@@ -534,6 +539,7 @@ export const listProducts = {
         { id: 'key-brand-soya-sauce-300-ml', name: 'Key Brand Soya Sauce', size: '300 ml', price: 135, image: '/products/list/key-brand-soya-sauce-300-ml.webp' },
         { id: 'key-brand-worcestershire-sauce-225-ml', name: 'Key Brand Worcestershire Sauce', size: '225 ml', price: 155, image: '/products/list/key-brand-worcestershire-sauce-225-ml.webp' },
         { id: 'key-brand-steak-sauce-dip-marinade-350-g', name: 'Key Brand Steak Sauce Dip & Marinade', size: '350 g', price: 240, image: '/products/list/key-brand-steak-sauce-dip-marinade-350-g.webp' },
+        { id: 'key-brand-green-chilli-sauce-350-ml', name: 'Key Brand Green Chilli Sauce', size: '350 ml', price: 185, image: '/products/list/key-brand-green-chilli-sauce-350-ml.webp' },
       ],
       'American Garden': [
         { id: 'american-garden-louisiana-style-hot-sauce-88-ml', name: 'American Garden Louisiana Style Hot Sauce', size: '88 ml', price: 495, image: '/products/list/american-garden-louisiana-style-hot-sauce-88-ml.webp' },
@@ -630,6 +636,7 @@ export const listProducts = {
       ],
       'Imran Super Mart': [
         { id: 'peshawari-kahwa-85-g', name: 'Peshawari Kahwa', size: '85 g', price: 595, image: '/products/loose/peshawari-kahwa.webp' },
+        { id: 'dried-lemon-grass-100-g', name: 'Dried Lemon Grass', size: '100 g', price: 85, image: '/products/loose/dried-lemon-grass.webp' },
       ],
       'Deer': [
         { id: 'deer-tea-extreme-850-g', name: 'Deer Tea Extreme', size: '850 g', price: 1750, image: '/products/list/deer-tea-extreme-850-g.webp' },
@@ -663,6 +670,11 @@ export const listProducts = {
       ],
       'Sliming Herb': [
         { id: 'sliming-herb-tea-50-tea-bags-41-g', name: 'Sliming Herb Tea', size: '50 tea bags, 41 g', price: 995, image: '/products/list/sliming-herb-tea-50-tea-bags-41-g.webp' },
+      ],
+      'Nestea': [
+        { id: 'nestea-cardamom-chai-500-g', name: 'Nestea Cardamom Chai', size: '500 g', price: 1400, image: '/products/list/nestea-cardamom-chai-500-g.webp' },
+        { id: 'nestea-peach-iced-tea-500-g', name: 'Nestea Peach Iced Tea', size: '500 g', price: 875, image: '/products/list/nestea-peach-iced-tea-500-g.webp' },
+        { id: 'nestle-lemonade-powder-500-g', name: 'Nestle Lemonade Powder', size: '500 g', price: 800, image: '/products/list/nestea-lemonade-powder-500-g.webp' },
       ],
     },
     'coffee': {
@@ -743,6 +755,18 @@ export const listProducts = {
         { id: 'bean-beyond-mocha-cold-coffee-280-ml', name: 'Bean & Beyond Mocha Cold Coffee', size: '280 ml', price: 595, image: '/products/list/bean-beyond-mocha-cold-coffee-280-ml.webp' },
         { id: 'bean-beyond-coconut-milk-cold-coffee-280-ml', name: 'Bean & Beyond Coconut Milk Cold Coffee', size: '280 ml', price: 595, image: '/products/list/bean-beyond-coconut-milk-cold-coffee-280-ml.webp' },
         { id: 'bean-beyond-almond-milk-cold-coffee-280-ml', name: 'Bean & Beyond Almond Milk Cold Coffee', size: '280 ml', price: 595, image: '/products/list/bean-beyond-almond-milk-cold-coffee-280-ml.webp' },
+      ],
+      'Jacobs': [
+        { id: 'jacobs-kronung-100-g', name: 'Jacobs Kronung', size: '100 g', price: 2375, image: '/products/list/jacobs-kronung-100-g.webp' },
+        { id: 'jacobs-gold-190-g', name: 'Jacobs Gold', size: '190 g', price: 3358, image: '/products/list/jacobs-gold-100-g.webp' },
+        { id: 'jacobs-monarch-47-5-g', name: 'Jacobs Monarch', size: '47.5 g', price: 1375, image: '/products/list/jacobs-monarch-47-5-g.webp' },
+      ],
+      'Segafredo': [
+        { id: 'segafredo-al-volo-granulated-coffee-100-g', name: 'Segafredo Al Volo Granulated Coffee', size: '100 g', price: 2250, image: '/products/list/segafredo-al-volo-granulated-coffee-100-g.webp' },
+        { id: 'segafredo-gold-freeze-dried-coffee-100-g', name: 'Segafredo Gold Freeze Dried Coffee', size: '100 g', price: 2350, image: '/products/list/segafredo-gold-freeze-dried-coffee-100-g.webp' },
+      ],
+      'Lavazza': [
+        { id: 'lavazza-decaffeinato-ground-coffee-250-g', name: 'Lavazza Decaffeinato Ground Coffee', size: '250 g', price: 3250, image: '/products/list/lavazza-decaffeinato-ground-coffee-250-g.webp' },
       ],
     },
     'hot-chocolate': {
@@ -878,6 +902,8 @@ export const listProducts = {
         { id: 'fresher-mango-nectar-1-litre', name: 'Fresher Mango Nectar', size: '1 litre', price: 245, image: '/products/list/fresher-mango-nectar-1-litre.webp' },
         { id: 'fresher-peach-1-litre', name: 'Fresher Peach', size: '1 litre', price: 275, image: '/products/list/fresher-peach-1-litre.webp' },
         { id: 'fresher-mango-nectar-pack-of-24-200-ml', name: 'Fresher Mango Nectar (Pack of 24)', size: '24 x 200 ml', price: 1128, image: '/products/list/fresher-mango-nectar-pack-of-24-200-ml.webp' },
+        { id: 'fresher-mango-nectar-350-ml', name: 'Fresher Mango Nectar', size: '350 ml', price: 120, image: '/products/list/fresher-mango-nectar-350-ml.webp' },
+        { id: 'fresher-guava-nectar-350-ml', name: 'Fresher Guava Nectar', size: '350 ml', price: 120, image: '/products/list/fresher-guava-nectar-350-ml.webp' },
       ],
       'Cappy': [
         { id: 'cappy-pulpy-orange-350-ml', name: 'Cappy Pulpy Orange', size: '350 ml', price: 120, image: '/products/list/cappy-pulpy-orange-350-ml.webp' },
@@ -946,6 +972,23 @@ export const listProducts = {
         { id: 'mr-falooda-drink-rose-290-ml', name: 'Mr. Falooda Drink Rose', size: '290 ml', price: 345, image: '/products/list/mr-falooda-drink-rose-290-ml.webp' },
         { id: 'mr-falooda-drink-banana-290-ml', name: 'Mr. Falooda Drink Banana', size: '290 ml', price: 345, image: '/products/list/mr-falooda-drink-banana-290-ml.webp' },
         { id: 'mr-falooda-drink-almond-290-ml', name: 'Mr. Falooda Drink Almond', size: '290 ml', price: 345, image: '/products/list/mr-falooda-drink-almond-290-ml.webp' },
+      ],
+      'Alraji': [
+        { id: 'alraji-mango-juice-1-litre', name: 'Alraji Mango Juice', size: '1 litre', price: 320, image: '/products/list/alraji-mango-juice-1-litre.webp' },
+        { id: 'alraji-pineapple-juice-1-litre', name: 'Alraji Pineapple Juice', size: '1 litre', price: 320, image: '/products/list/alraji-pineapple-juice-1-litre.webp' },
+        { id: 'alraji-peach-juice-1-litre', name: 'Alraji Peach Juice', size: '1 litre', price: 320, image: '/products/list/alraji-peach-juice-1-litre.webp' },
+        { id: 'alraji-cocktail-juice-1-litre', name: 'Alraji Cocktail Juice', size: '1 litre', price: 320, image: '/products/list/alraji-cocktail-juice-1-litre.webp' },
+        { id: 'alraji-pomegranate-juice-1-litre', name: 'Alraji Pomegranate Juice', size: '1 litre', price: 320, image: '/products/list/alraji-pomegranate-juice-1-litre.webp' },
+        { id: 'alraji-apple-juice-1-litre', name: 'Alraji Apple Juice', size: '1 litre', price: 320, image: '/products/list/alraji-apple-juice-1-litre.webp' },
+      ],
+      'Aylo': [
+        { id: 'aylo-peach-nectar-2-litre', name: 'Aylo Peach Nectar', size: '2 litre', price: 425, image: '/products/list/aylo-peach-nectar-2-litre.webp' },
+        { id: 'aylo-apple-nectar-2-litre', name: 'Aylo Apple Nectar', size: '2 litre', price: 425, image: '/products/list/aylo-apple-nectar-2-litre.webp' },
+        { id: 'aylo-lychee-nectar-2-litre', name: 'Aylo Lychee Nectar', size: '2 litre', price: 425, image: '/products/list/aylo-lychee-nectar-2-litre.webp' },
+        { id: 'aylo-guava-nectar-2-litre', name: 'Aylo Guava Nectar', size: '2 litre', price: 425, image: '/products/list/aylo-guava-nectar-2-litre.webp' },
+      ],
+      'Tropico': [
+        { id: 'tropico-chaunsa-mango-fruit-drink-200-ml', name: 'Tropico Chaunsa Mango Fruit Drink', size: '200 ml', price: 60, image: '/products/list/tropico-chaunsa-mango-fruit-drink-200-ml.webp' },
       ],
     },
     'syrups': {
@@ -1406,6 +1449,11 @@ export const listProducts = {
       'Imran Super Mart': [
         { id: 'steel-shaker-bottle', name: 'Steel Shaker Bottle', size: '', price: 2250, image: '/products/list/steel-shaker-bottle.webp' },
         { id: 'steel-muddler', name: 'Steel Muddler', size: '', price: 1450, image: '/products/list/steel-muddler.webp' },
+      ],
+    },
+    'home-essentials': {
+      'Imran Super Mart': [
+        { id: 'phitkari-alum-100-g', name: 'Phitkari (Alum)', size: '100 g', price: 60, image: '/products/loose/phitkari.webp' },
       ],
     },
   },
