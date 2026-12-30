@@ -953,16 +953,6 @@ export const listProducts = {
         { id: 'co-fresh-coconut-milk-drink-melon-290-ml', name: 'Co Fresh Coconut Milk Drink Melon', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-melon-290-ml.webp' },
         { id: 'co-fresh-coconut-milk-drink-rose-290-ml', name: 'Co Fresh Coconut Milk Drink Rose', size: '290 ml', price: 350, image: '/products/list/co-fresh-coconut-milk-drink-rose-290-ml.webp' },
         { id: 'co-fresh-coconut-milk-drink-almond-290-ml', name: 'Co Fresh Coconut Milk Drink Almond', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-almond-290-ml.webp' },
-        { id: 'co-fresh-coconut-milk-drink-banana-290-ml', name: 'Co Fresh Coconut Milk Drink Banana', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-banana-290-ml.webp' },
-        { id: 'co-fresh-coconut-milk-drink-chocolate-290-ml', name: 'Co Fresh Coconut Milk Drink Chocolate', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-chocolate-290-ml.webp' },
-        { id: 'co-fresh-coconut-milk-drink-mango-290-ml', name: 'Co Fresh Coconut Milk Drink Mango', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-mango-290-ml.webp' },
-        { id: 'co-fresh-coconut-milk-drink-original-290-ml', name: 'Co Fresh Coconut Milk Drink Original', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-original-290-ml.webp' },
-        { id: 'co-fresh-coconut-milk-drink-pineapple-290-ml', name: 'Co Fresh Coconut Milk Drink Pineapple', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-pineapple-290-ml.webp' },
-        { id: 'co-fresh-coconut-milk-drink-mocha-290-ml', name: 'Co Fresh Coconut Milk Drink Mocha', size: '290 ml', price: 375, image: '/products/list/co-fresh-coconut-milk-drink-mocha-290-ml.webp' },
-      ],
-      'Malee': [
-        { id: 'malee-coconut-water-330-ml', name: 'Malee Coconut Water', size: '330 ml', price: 525, image: '/products/list/malee-coconut-water-330-ml.webp' },
-        { id: 'malee-coconut-water-1-litre', name: 'Malee Coconut Water', size: '1 litre', price: 1345, image: '/products/list/malee-coconut-water-1-litre.webp' },
       ],
       'Pure Heaven': [
         { id: 'pure-heaven-peach-sparkling-juice-750-ml', name: 'Pure Heaven Peach Sparkling Juice', size: '750 ml', price: 1295, image: '/products/list/pure-heaven-peach-sparkling-juice-750-ml.webp' },
@@ -976,15 +966,6 @@ export const listProducts = {
       'Haleeb': [
         { id: 'haleeb-tropico-chaunsa-1-litre', name: 'Haleeb Tropico Chaunsa', size: '1 litre', price: 210, image: '/products/list/haleeb-tropico-chaunsa-1-litre.webp' },
         { id: 'haleeb-chaunsa-pack-of-24-200-ml', name: 'Haleeb Chaunsa (Pack of 24)', size: '24 x 200 ml', price: 1080, image: '/products/list/haleeb-chaunsa-pack-of-24-200-ml.webp' },
-      ],
-      'Joiner': [
-        { id: 'joiner-lychee-juice-320-ml', name: 'Joiner Lychee Juice', size: '320 ml', price: 335, image: '/products/list/joiner-lychee-juice-320-ml.webp' },
-        { id: 'joiner-pineapple-juice-320-ml', name: 'Joiner Pineapple Juice', size: '320 ml', price: 335, image: '/products/list/joiner-pineapple-juice-320-ml.webp' },
-        { id: 'joiner-strawberry-juice-320-ml', name: 'Joiner Strawberry Juice', size: '320 ml', price: 335, image: '/products/list/joiner-strawberry-juice-320-ml.webp' },
-        { id: 'joiner-orange-juice-320-ml', name: 'Joiner Orange Juice', size: '320 ml', price: 335, image: '/products/list/joiner-orange-juice-320-ml.webp' },
-        { id: 'joiner-grape-juice-320-ml', name: 'Joiner Grape Juice', size: '320 ml', price: 335, image: '/products/list/joiner-grape-juice-320-ml.webp' },
-        { id: 'joiner-mango-juice-320-ml', name: 'Joiner Mango Juice', size: '320 ml', price: 335, image: '/products/list/joiner-mango-juice-320-ml.webp' },
-        { id: 'joiner-peach-juice-320-ml', name: 'Joiner Peach Juice', size: '320 ml', price: 335, image: '/products/list/joiner-peach-juice-320-ml.webp' },
       ],
       'Dewdrop': [
         { id: 'dewdrop-coconut-milk-drink-original-290-ml', name: 'Dewdrop Coconut Milk Drink Original', size: '290 ml', price: 375, image: '/products/list/dewdrop-coconut-milk-drink-original-290-ml.webp' },
@@ -1257,10 +1238,6 @@ export const listProducts = {
         { id: 'red-bull-energy-drink-pack-of-24-250-ml', name: 'Red Bull Energy Drink (Pack of 24)', size: '24 x 250 ml', price: 11040, image: '/products/list/red-bull-energy-drink-pack-of-24-250-ml.webp' },
         { id: 'red-bull-red-edition-watermelon-pack-of-24-250-ml', name: 'Red Bull Red Edition Watermelon (Pack of 24)', size: '24 x 250 ml', price: 11040, image: '/products/list/red-bull-red-edition-watermelon-pack-of-24-250-ml.webp' },
       ],
-      'Predator': [
-        { id: 'predator-peach-energy-drink-250-ml', name: 'Predator Peach Energy Drink', size: '250 ml', price: 55, image: '/products/list/predator-peach-energy-drink-250-ml.webp' },
-        { id: 'predator-peach-energy-drink-pack-of-12-250-ml', name: 'Predator Peach Energy Drink (Pack of 12)', size: '12 x 250 ml', price: 660, image: '/products/list/predator-peach-energy-drink-pack-of-12-250-ml.webp' },
-      ],
       'Gatorade': [
         { id: 'gatorade-blue-bolt-500-ml', name: 'Gatorade Blue Bolt', size: '500 ml', price: 105, image: '/products/list/gatorade-blue-bolt-500-ml.webp' },
         { id: 'gatorade-tropical-fruit-500-ml', name: 'Gatorade Tropical Fruit', size: '500 ml', price: 105, image: '/products/list/gatorade-tropical-fruit-500-ml.webp' },
@@ -1308,9 +1285,6 @@ export const listProducts = {
         { id: 'qarshi-springley-mineral-water-1-5-litre', name: 'Qarshi Springley Mineral Water', size: '1.5 litre', price: 95, image: '/products/list/qarshi-springley-mineral-water-1-5-litre.webp' },
         { id: 'qarshi-springley-mineral-water-pack-of-12-500-ml', name: 'Qarshi Springley Mineral Water (Pack of 12)', size: '12 x 500 ml', price: 720, image: '/products/list/qarshi-springley-mineral-water-pack-of-12-500-ml.webp' },
         { id: 'qarshi-springley-mineral-water-pack-of-6-1-5-litre', name: 'Qarshi Springley Mineral Water (Pack of 6)', size: '6 x 1.5 litre', price: 570, image: '/products/list/qarshi-springley-mineral-water-pack-of-6-1-5-litre.webp' },
-      ],
-      'Perrier': [
-        { id: 'maison-perrier-lime-sparkling-water-250-ml', name: 'Maison Perrier Lime Sparkling Water', size: '250 ml', price: 495, image: '/products/list/maison-perrier-lime-sparkling-water-250-ml.webp' },
       ],
     },
     'matcha-green-tea': {
