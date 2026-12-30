@@ -80,8 +80,8 @@ export default function Footer() {
             <ul className="footer-list">
               <li><Link to="/about">About Us</Link></li>
               <li><Link to="/terms">Terms &amp; Conditions</Link></li>
-              <li><a href="/returns">Return Policy</a></li>
-              <li><a href="/contact">Contact Us</a></li>
+              <li><Link to="/terms#returns">Return Policy</Link></li>
+              <li><Link to="/about#contact">Contact Us</Link></li>
             </ul>
           </div>
 

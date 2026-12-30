@@ -25,7 +25,7 @@ export default function AboutPage() {
           <Link to="/terms">Terms &amp; Conditions</Link> for delivery, returns and refunds.
         </p>
 
-        <h2>Visit or contact us</h2>
+        <h2 id="contact">Visit or contact us</h2>
         <p>
           Address: 21-Z-SSR Block Z, Madina Town, Faisalabad<br />
           Open: Monday to Sunday, 7:30 AM to 12:30 AM<br />
@@ -50,6 +50,7 @@ export default function AboutPage() {
         .about-inner a { color: #CC0000; overflow-wrap: anywhere; }
         .about-inner h1 { font-size: 28px; line-height: 1.25; color: #1A1A1A; }
         .about-inner h2 { font-size: 18px; color: #1A1A1A; margin: 26px 0 6px; }
+        .about-inner h2[id] { scroll-margin-top: 90px; }
         .about-inner p { margin-top: 10px; }
         @media (max-width: 600px) {
           .about-inner { padding: 20px 18px 28px; }

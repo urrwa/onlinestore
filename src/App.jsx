@@ -14,12 +14,15 @@ import OrderConfirmationPage from './pages/OrderConfirmationPage';
 import TermsPage from './pages/TermsPage';
 import AboutPage from './pages/AboutPage';
 
-// Scrolls to the top of the page whenever the route changes
+// On navigation, scrolls to the section named in the URL (#returns), else to the top
 function ScrollOnNavigate() {
-  const { pathname } = useLocation();
+  const { pathname, hash, key } = useLocation();
+  const sectionVisit = hash && key; // so clicking the same section link again scrolls back to it
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
+    const section = hash && document.getElementById(hash.slice(1));
+    if (section) section.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }, [pathname, hash, sectionVisit]);
   return null;
 }
 
