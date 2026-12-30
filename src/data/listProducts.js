@@ -1035,6 +1035,13 @@ export const listProducts = {
         { id: 'coca-cola-bottle-pack-of-6-1-5-litre', name: 'Coca-Cola Bottle (Pack of 6)', size: '6 x 1.5 litre', price: 990, image: '/products/list/coca-cola-bottle-pack-of-6-1-5-litre.webp' },
         { id: 'coca-cola-bottle-pack-of-6-2-litre', name: 'Coca-Cola Bottle (Pack of 6)', size: '6 x 2 litre', price: 1110, image: '/products/list/coca-cola-bottle-pack-of-6-2-litre.webp' },
         { id: 'coca-cola-bottle-pack-of-6-2-25-litre', name: 'Coca-Cola Bottle (Pack of 6)', size: '6 x 2.25 litre', price: 1290, image: '/products/list/coca-cola-bottle-pack-of-6-2-25-litre.webp' },
+        { id: 'coca-cola-zero-bottle-350-ml', name: 'Coca-Cola Zero Bottle', size: '350 ml', price: 65, image: '/products/list/coca-cola-zero-bottle-350-ml.webp' },
+        { id: 'coca-cola-zero-bottle-500-ml', name: 'Coca-Cola Zero Bottle', size: '500 ml', price: 85, image: '/products/list/coca-cola-zero-bottle-500-ml.webp' },
+        { id: 'coca-cola-zero-bottle-pack-of-12-500-ml', name: 'Coca-Cola Zero Bottle (Pack of 12)', size: '12 x 500 ml', price: 1020, image: '/products/list/coca-cola-zero-bottle-pack-of-12-500-ml.webp' },
+        { id: 'coca-cola-zero-bottle-pack-of-6-1-5-litre', name: 'Coca-Cola Zero Bottle (Pack of 6)', size: '6 x 1.5 litre', price: 990, image: '/products/list/coca-cola-zero-bottle-pack-of-6-1-5-litre.webp' },
+        { id: 'coca-cola-original-can-imported-330-ml', name: 'Coca-Cola Original Can (Imported)', size: '330 ml', price: 395, image: '/products/list/coca-cola-original-can-imported-330-ml.webp' },
+        { id: 'coca-cola-zero-sugar-can-imported-320-ml', name: 'Coca-Cola Zero Sugar Can (Imported)', size: '320 ml', price: 495, image: '/products/list/coca-cola-zero-sugar-can-imported-320-ml.webp' },
+        { id: 'coca-cola-vanilla-zero-sugar-can-imported-320-ml', name: 'Coca-Cola Vanilla Zero Sugar Can (Imported)', size: '320 ml', price: 495, image: '/products/list/coca-cola-vanilla-zero-sugar-can-imported-320-ml.webp' },
       ],
       'Sprite': [
         { id: 'sprite-can-250-ml', name: 'Sprite Can', size: '250 ml', price: 95, image: '/products/list/sprite-can-250-ml.webp' },
