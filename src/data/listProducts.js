@@ -397,7 +397,7 @@ export const listProducts = {
         { id: 'mara-red-kidney-beans-400-g', name: 'Mara Red Kidney Beans', size: '400 g', price: 295, image: '/products/list/mara-red-kidney-beans-400-g.webp' },
         { id: 'ben-dels-artichoke-hearts-400-g', name: 'Ben-Dels Artichoke Hearts', size: '400 g', price: 845, image: '/products/list/ben-dels-artichoke-hearts-400-g.webp' },
         { id: 'mitchells-sarson-ka-saag-425-g', name: 'Mitchell\'s Sarson Ka Saag', size: '425 g', price: 335, image: '/products/list/mitchells-sarson-ka-saag-425-g.webp' },
-        { id: 'novi-black-beans-400-g', name: 'Novi Black Beans', size: '400 g', price: 475, image: '/products/list/novi-black-beans-400-g.webp' },
+        { id: 'novi-black-beans-400-g', name: 'Novi Black Beans', size: '400 g', price: 400, image: '/products/list/novi-black-beans-400-g.webp' },
       ],
       'Coconut & Condensed Milk': [
         { id: 'suree-thai-coconut-cream-400-ml', name: 'Suree Thai Coconut Cream', size: '400 ml', price: 695, image: '/products/list/suree-thai-coconut-cream-400-ml.webp' },
