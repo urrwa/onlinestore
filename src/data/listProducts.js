@@ -186,6 +186,7 @@ export const listProducts = {
       ],
       'Nestle': [
         { id: 'nestle-koko-krunch-duo-300-g', name: 'Nestle Koko Krunch Duo', size: '300 g', price: 1335, image: '/products/list/nestle-koko-krunch-duo-300-g.webp' },
+        { id: 'nestle-nesquik-chocolate-cereal-340-g', name: 'Nestle Nesquik Chocolate Cereal', size: '340 g', price: 1995, image: '/products/list/nestle-nesquik-chocolate-cereal-340-g.webp' },
         { id: 'nestle-milo-cereal-150-g', name: 'Nestle Milo Cereal', size: '150 g', price: 735, image: '/products/list/nestle-milo-cereal-150-g.webp' },
       ],
       'Alba': [
@@ -317,6 +318,7 @@ export const listProducts = {
         { id: 'youngs-crave-chocolate-topping-300-g', name: 'Young\'s Crave Chocolate Topping', size: '300 g', price: 415, image: '/products/list/youngs-crave-chocolate-topping-300-g.webp' },
         { id: 'hersheys-chocolate-syrup-680-g', name: 'Hershey\'s Chocolate Syrup', size: '680 g', price: 1495, image: '/products/list/hersheys-chocolate-syrup-680-g.webp' },
         { id: 'hersheys-caramel-syrup-623-g', name: 'Hershey\'s Caramel Syrup', size: '623 g', price: 1495, image: '/products/list/hersheys-caramel-syrup-623-g.webp' },
+        { id: 'nestle-nesquik-chocolate-syrup-623-g', name: 'Nestle Nesquik Chocolate Syrup', size: '623 g', price: 2195, image: '/products/list/nestle-nesquik-chocolate-syrup-623-g.webp' },
         { id: 'salmans-strawberry-topping-623-g', name: 'Salman\'s Strawberry Topping', size: '623 g', price: 735, image: '/products/list/salmans-strawberry-topping-623-g.webp' },
         { id: 'salmans-caramel-topping-623-g', name: 'Salman\'s Caramel Topping', size: '623 g', price: 735, image: '/products/list/salmans-caramel-topping-623-g.webp' },
         { id: 'salmans-coffee-topping-623-g', name: 'Salman\'s Coffee Topping', size: '623 g', price: 735, image: '/products/list/salmans-coffee-topping-623-g.webp' },
@@ -772,6 +774,11 @@ export const listProducts = {
     'hot-chocolate': {
       'Nestle': [
         { id: 'nestle-nesquik-chocolate-420-g', name: 'Nestle Nesquik Chocolate', size: '420 g', price: 1295, image: '/products/list/nestle-nesquik-chocolate-420-g.webp' },
+        { id: 'nestle-nesquik-chocolate-300-g', name: 'Nestle Nesquik Chocolate', size: '300 g', price: 1495, image: '/products/list/nestle-nesquik-chocolate-300-g.webp' },
+        { id: 'nestle-nesquik-chocolate-500-g', name: 'Nestle Nesquik Chocolate', size: '500 g', price: 2295, image: '/products/list/nestle-nesquik-chocolate-500-g.webp' },
+        { id: 'nestle-nesquik-instant-chocolate-tin-390-g', name: 'Nestle Nesquik Instant Chocolate Tin', size: '390 g', price: 1595, image: '/products/list/nestle-nesquik-instant-chocolate-tin-390-g.webp' },
+        { id: 'nestle-nesquik-strawberry-300-g', name: 'Nestle Nesquik Strawberry', size: '300 g', price: 1495, image: '/products/list/nestle-nesquik-strawberry-300-g.webp' },
+        { id: 'nestle-nesquik-banana-300-g', name: 'Nestle Nesquik Banana', size: '300 g', price: 1495, image: '/products/list/nestle-nesquik-banana-300-g.webp' },
         { id: 'nestle-milo-active-go-tin-400-g', name: 'Nestle Milo Active-Go Tin', size: '400 g', price: 1695, image: '/products/list/nestle-milo-active-go-tin-400-g.webp' },
         { id: 'nestle-milo-activ-go-powder-15-g', name: 'Nestle Milo Activ-Go Powder', size: '15 g', price: 60, image: '/products/list/nestle-milo-activ-go-powder-15-g.webp' },
         { id: 'nestle-milo-all-in-1-cocoa-malt-150-g', name: 'Nestle Milo All in 1 Cocoa Malt', size: '150 g', price: 450, image: '/products/list/nestle-milo-all-in-1-cocoa-malt-150-g.webp' },
