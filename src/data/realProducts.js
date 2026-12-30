@@ -107,8 +107,8 @@ export const realProducts = {
       { name: 'Adams Singles Cheddar Cheese Slices Catering Pack 1 KG', price: 2095, image: '/products/cheese-adams-singles-cheddar-slices-1kg.webp' },
       { name: 'Adams Processed Cheddar Cheese 2 KG', price: 3895, image: '/products/cheese-adams-processed-cheddar-2kg.webp' },
       { name: 'Adams Buffalo Mozzarella Cheese 2 KG', price: 5195, image: '/products/cheese-adams-buffalo-mozzarella-2kg.webp' },
-      { name: 'Achha Classic Mozzarella Shredded Cheese 2 KG', price: 3200, image: '/products/cheese-achha-classic-mozzarella-shredded-2kg.webp', hidden: true },
-      { name: 'Achha Shredded Pizza Cheese Mozzarella & Cheddar 2 KG', price: 2950, image: '/products/cheese-achha-shredded-mozzarella-cheddar-2kg.webp', hidden: true },
+      { name: 'Achha Classic Mozzarella Shredded Cheese 2 KG', price: 2650, image: '/products/cheese-achha-classic-mozzarella-shredded-2kg.webp' },
+      { name: 'Achha Shredded Pizza Cheese Mozzarella & Cheddar 2 KG', price: 2900, image: '/products/cheese-achha-shredded-mozzarella-cheddar-2kg.webp' },
     ],
     'eggs': [
       { name: 'White Eggs (Tray of 30)', price: 860, image: '/products/12620325-0-M.webp' },
@@ -116,9 +116,9 @@ export const realProducts = {
       { name: 'Menu Eggs 12', price: 396, image: '/products/12625075-0-M.webp' },
     ],
     'dairy-alternatives': [
-      { name: 'V.Natural Soy Milk Chocolate 300ml', price: 950, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1281553-1.jpg', hidden: true },
-      { name: 'V.Natural Soy Milk Vanilla 300ml', price: 950, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1281549-1.jpg', hidden: true },
-      { name: 'V.Natural Soy Milk Banana 300ml', price: 950, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1281551-1.jpg', hidden: true },
+      { name: 'V.Natural Soy Milk Chocolate 300ml', price: 550, image: '/products/list/v-natural-soy-milk-chocolate-300-ml.webp' },
+      { name: 'V.Natural Soy Milk Vanilla 300ml', price: 550, image: '/products/list/v-natural-soy-milk-vanilla-300-ml.webp' },
+      { name: 'V.Natural Soy Milk Banana 300ml', price: 550, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1281551-1.jpg' },
     ],
   },
 
@@ -263,7 +263,7 @@ export const realProducts = {
       { name: 'Reload Salted Caramel & Almond Granola Bar 40g', price: 195, image: 'https://media.naheed.pk/catalog/product/cache/f69f58396c302047f779d3a7206e314c/1/2/1237185-rpl-1.jpg' },
     ],
     crackers: [
-      { name: 'Fish Cracker 80 GM', price: 125, image: '/products/12625569-0-M.webp', hidden: true },
+      { name: 'Fish Cracker 200 GM', price: 135, image: '/products/12625569-0-M.webp' },
       { name: 'Chana Mix Nimko 500GM', price: 525, image: '/products/loose/chana-mix-nimko.webp' },
       { name: 'Lahori Nimko 1KG', price: 1022, image: '/products/loose/lahori-nimko.webp' },
       { name: 'Mong Papad 100 GM', price: 145, image: '/products/12622064-0-M.webp' },
