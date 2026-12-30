@@ -1163,7 +1163,6 @@ export const listProducts = {
         { id: '7up-mini-can-imported-150-ml', name: '7UP Mini Can (Imported)', size: '150 ml', price: 320, image: '/products/list/7up-mini-can-imported-150-ml.webp' },
         { id: '7up-can-pack-of-12-250-ml', name: '7UP Can (Pack of 12)', size: '12 x 250 ml', price: 1200, image: '/products/list/7up-can-pack-of-12-250-ml.webp' },
         { id: '7up-bottle-pack-of-12-345-ml', name: '7UP Bottle (Pack of 12)', size: '12 x 345 ml', price: 780, image: '/products/list/7up-bottle-pack-of-12-345-ml.webp' },
-        { id: '7up-ultimate-refreshment-pack-pack-of-6-345-ml', name: '7UP Ultimate Refreshment Pack (Pack of 6)', size: '6 x 345 ml', price: 420, image: '/products/list/7up-ultimate-refreshment-pack-pack-of-6-345-ml.webp' },
         { id: '7up-bottle-pack-of-12-500-ml', name: '7UP Bottle (Pack of 12)', size: '12 x 500 ml', price: 1080, image: '/products/list/7up-bottle-pack-of-12-500-ml.webp' },
         { id: '7up-bottle-pack-of-6-1-litre', name: '7UP Bottle (Pack of 6)', size: '6 x 1 litre', price: 720, image: '/products/list/7up-bottle-pack-of-6-1-litre.webp' },
         { id: '7up-bottle-pack-of-6-1-5-litre', name: '7UP Bottle (Pack of 6)', size: '6 x 1.5 litre', price: 960, image: '/products/list/7up-bottle-pack-of-6-1-5-litre.webp' },
