@@ -2,9 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from '../CartContext';
 import { saveOrder } from '../data/orders';
-
-const DELIVERY_FEE = 150;
-const FREE_DELIVERY_THRESHOLD = 2500;
+import { citySuggestions, getDelivery } from '../data/delivery';
 
 export default function CheckoutPage() {
   const { cart, addToCart, removeFromCart, totalItems, totalPrice, clearCart } = useCart();
@@ -14,14 +12,16 @@ export default function CheckoutPage() {
     fullName: '',
     phone: '',
     address: '',
-    city: 'Faisalabad',
+    city: '',
     paymentMethod: 'cod',
   });
   const [errors, setErrors] = useState({});
   const [placing, setPlacing] = useState(false);
 
-  const deliveryFee = totalPrice >= FREE_DELIVERY_THRESHOLD || totalPrice === 0 ? 0 : DELIVERY_FEE;
-  const grandTotal = totalPrice + deliveryFee;
+  const hasCity = form.city.trim() !== '';
+  // deliveryFee is null until the shop confirms the charge for that city
+  const { fee: deliveryFee, freeFrom, days: deliveryDays } = getDelivery(form.city, totalPrice);
+  const grandTotal = totalPrice + (deliveryFee ?? 0);
 
   const updateField = (field) => (e) => setForm((f) => ({ ...f, [field]: e.target.value }));
 
@@ -59,6 +59,7 @@ export default function CheckoutPage() {
       paymentMethod: form.paymentMethod,
       subtotal: totalPrice,
       deliveryFee,
+      deliveryDays,
       total: grandTotal,
     });
 
@@ -134,10 +135,18 @@ export default function CheckoutPage() {
               </div>
               <div className="checkout-field">
                 <label htmlFor="city">City</label>
-                <select id="city" value={form.city} onChange={updateField('city')}>
-                  <option>Faisalabad</option>
-                </select>
-                <span className="checkout-city-note">We deliver in Faisalabad only.</span>
+                <input
+                  id="city"
+                  type="text"
+                  list="city-suggestions"
+                  value={form.city}
+                  onChange={updateField('city')}
+                  placeholder="e.g. Faisalabad, Lahore, Multan"
+                />
+                <datalist id="city-suggestions">
+                  {citySuggestions.map((c) => <option key={c} value={c} />)}
+                </datalist>
+                <span className="checkout-city-note">We deliver all over Pakistan.</span>
                 {errors.city && <span className="checkout-error">{errors.city}</span>}
               </div>
             </section>
@@ -202,15 +211,24 @@ export default function CheckoutPage() {
             </div>
             <div className="checkout-summary-row">
               <span>Delivery Fee</span>
-              <span>{deliveryFee === 0 ? 'FREE' : `PKR ${deliveryFee.toLocaleString()}`}</span>
+              <span>
+                {!hasCity ? 'Enter your city'
+                  : deliveryFee === null ? 'To be confirmed'
+                    : deliveryFee === 0 ? 'FREE' : `PKR ${deliveryFee.toLocaleString()}`}
+              </span>
             </div>
-            {deliveryFee > 0 && (
+            {hasCity && deliveryFee === null && (
               <p className="checkout-summary-note">
-                Add PKR {(FREE_DELIVERY_THRESHOLD - totalPrice).toLocaleString()} more for free delivery
+                The delivery charge depends on your city. We will call you to confirm it before sending your order.
+              </p>
+            )}
+            {deliveryFee > 0 && freeFrom !== null && (
+              <p className="checkout-summary-note">
+                Add PKR {(freeFrom - totalPrice).toLocaleString()} more for free delivery
               </p>
             )}
             <div className="checkout-summary-row checkout-summary-total">
-              <span>Total</span>
+              <span>{deliveryFee === null ? 'Total before delivery' : 'Total'}</span>
               <span>PKR {grandTotal.toLocaleString()}</span>
             </div>
             <button type="submit" className="checkout-place-btn" disabled={placing}>
@@ -469,7 +487,7 @@ const pageStyles = `
   .checkout-continue-link:hover { color: #CC0000; }
 
   @media (max-width: 900px) {
-    .checkout-layout { grid-template-columns: 1fr; }
+    .checkout-layout { grid-template-columns: minmax(0, 1fr); }
     .checkout-summary { position: static; }
   }
 `;

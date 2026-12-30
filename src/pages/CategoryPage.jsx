@@ -132,7 +132,7 @@ export default function CategoryPage() {
           <div className="catpage-ad-text">
             <span className="catpage-ad-kicker">Imran Super Mart Promise</span>
             <h2>Fresh Stock, Fair Prices, Delivered to Your Door</h2>
-            <p>Shop {category.name} and more — free delivery across Faisalabad on orders of PKR 2,500 or more.</p>
+            <p>Shop {category.name} and more — we deliver all over Pakistan, with free delivery in Faisalabad on orders of PKR 2,500 or more.</p>
           </div>
           <div className="catpage-ad-badges">
             <span className="catpage-ad-badge">🚚 Fast Delivery</span>

@@ -10,7 +10,11 @@ export default function OrderConfirmationPage() {
   }
 
   const placedDate = new Date(order.placedAt);
-  const estimatedDelivery = new Date(placedDate.getTime() + 2 * 24 * 60 * 60 * 1000);
+  // deliveryFee is null when the shop still has to confirm the charge for that city.
+  // Orders saved before deliveryDays existed were all promised 2 days.
+  const feePending = order.deliveryFee === null;
+  const deliveryDays = order.deliveryDays === undefined ? 2 : order.deliveryDays;
+  const estimatedDelivery = deliveryDays && new Date(placedDate.getTime() + deliveryDays * 24 * 60 * 60 * 1000);
 
   const dateFmt = (d) =>
     d.toLocaleDateString('en-PK', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
@@ -40,7 +44,7 @@ export default function OrderConfirmationPage() {
           </div>
           <div className="oc-card-row">
             <span>Estimated Delivery</span>
-            <strong>{dateFmt(estimatedDelivery)}</strong>
+            <strong>{estimatedDelivery ? dateFmt(estimatedDelivery) : 'We will confirm by phone'}</strong>
           </div>
           <div className="oc-card-row">
             <span>Payment Method</span>
@@ -87,10 +91,18 @@ export default function OrderConfirmationPage() {
             </div>
             <div className="oc-totals-row">
               <span>Delivery Fee</span>
-              <span>{order.deliveryFee === 0 ? 'FREE' : `PKR ${order.deliveryFee.toLocaleString()}`}</span>
+              <span>
+                {feePending ? 'To be confirmed'
+                  : order.deliveryFee === 0 ? 'FREE' : `PKR ${order.deliveryFee.toLocaleString()}`}
+              </span>
             </div>
+            {feePending && (
+              <p className="oc-fee-note">
+                The delivery charge depends on your city. We will call you to confirm it before sending your order.
+              </p>
+            )}
             <div className="oc-totals-row oc-totals-grand">
-              <span>Total Paid</span>
+              <span>{feePending ? 'Total before delivery' : 'Total'}</span>
               <span>PKR {order.total.toLocaleString()}</span>
             </div>
           </div>
@@ -115,6 +127,7 @@ export default function OrderConfirmationPage() {
           color: #1A1A1A;
           margin: 4px 0 6px;
         }
+        .oc-fee-note { font-size: 12.5px; color: #666; text-align: left; margin: 2px 0 8px; }
         .oc-sub { color: #666; font-size: 14px; margin: 0 0 24px; }
 
         .oc-card {

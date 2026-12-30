@@ -24,8 +24,8 @@ export default function TermsPage() {
           accepted when we confirm it with you or send it out for delivery.
         </p>
         <p>
-          We may decline an order if an item is unavailable, the address is outside our delivery area, or we
-          cannot reach you by phone.
+          We may decline an order if an item is unavailable, we cannot deliver to the address, or we cannot reach
+          you by phone.
         </p>
 
         <h2>3. Prices</h2>
@@ -51,12 +51,16 @@ export default function TermsPage() {
 
         <h2>5. Delivery</h2>
         <p>
-          We deliver in Faisalabad only. Delivery costs Rs 150, and is free on orders of Rs 2,500 or more. The
-          charge is shown at checkout before you place your order.
+          We deliver all over Pakistan. In Faisalabad, delivery costs Rs 150 and is free on orders of Rs 2,500 or
+          more. The charge is shown at checkout before you place your order.
         </p>
         <p>
-          Orders usually arrive within 2 days. This is an estimate, because weather, traffic or strikes can cause
-          delays. We will call you if your order is running late.
+          For other cities, the delivery charge depends on the city. We will call you to confirm the charge and
+          the delivery time before we send your order. If you do not agree, you can cancel at no cost.
+        </p>
+        <p>
+          Orders in Faisalabad usually arrive within 2 days. Delivery times are estimates, because weather,
+          traffic or strikes can cause delays. We will call you if your order is running late.
         </p>
         <p>Please make sure someone is there to receive the order and pay for it.</p>
 
