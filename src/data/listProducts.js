@@ -237,6 +237,9 @@ export const listProducts = {
         { id: 'shezan-apple-jam-tin-1050-g', name: 'Shezan Apple Jam Tin', size: '1050 g', price: 620, image: '/products/list/shezan-apple-jam-tin-1050-g.webp' },
         { id: 'shezan-mango-jam-tin-1050-g', name: 'Shezan Mango Jam Tin', size: '1050 g', price: 620, image: '/products/list/shezan-mango-jam-tin-1050-g.webp' },
         { id: 'shezan-mango-jam-200-g', name: 'Shezan Mango Jam', size: '200 g', price: 190, image: '/products/list/shezan-mango-jam-200-g.webp' },
+        { id: 'shezan-mixed-fruit-jam-190-g', name: 'Shezan Mixed Fruit Jam', size: '190 g', price: 190, image: '/products/list/shezan-mixed-fruit-jam-190-g.webp' },
+        { id: 'shezan-apple-jam-190-g', name: 'Shezan Apple Jam', size: '190 g', price: 200, image: '/products/list/shezan-apple-jam-190-g.webp' },
+        { id: 'shezan-sweet-orange-marmalade-190-g', name: 'Shezan Sweet Orange Marmalade', size: '190 g', price: 199, image: '/products/list/shezan-sweet-orange-marmalade-190-g.webp' },
       ],
       'Marhaba': [
         { id: 'marhaba-honey-1-kg', name: 'Marhaba Honey', size: '1 kg', price: 1395, image: '/products/list/marhaba-honey-1-kg.webp' },
@@ -263,6 +266,7 @@ export const listProducts = {
         { id: 'swat-acacia-honey-1-kg', name: 'Swat Acacia Honey', size: '1 kg', price: 1345, image: '/products/list/swat-acacia-honey-1-kg.webp' },
         { id: 'swat-acacia-honey-500-g', name: 'Swat Acacia Honey', size: '500 g', price: 745, image: '/products/list/swat-acacia-honey-500-g.webp' },
         { id: 'swat-acacia-honey-250-g', name: 'Swat Acacia Honey', size: '250 g', price: 395, image: '/products/list/swat-acacia-honey-250-g.webp' },
+        { id: 'swat-acacia-honey-125-g', name: 'Swat Acacia Honey', size: '125 g', price: 290, image: '/products/list/swat-acacia-honey-125-g.webp' },
       ],
       'Salman\'s': [
         { id: 'salmans-pak-honey-1-kg', name: 'Salman\'s Pak Honey', size: '1 kg', price: 1395, image: '/products/list/salmans-pak-honey-1-kg.webp' },
@@ -282,6 +286,9 @@ export const listProducts = {
         { id: 'natures-home-crunchy-peanut-butter-340-g', name: 'Nature\'s Home Crunchy Peanut Butter', size: '340 g', price: 995, image: '/products/list/natures-home-crunchy-peanut-butter-340-g.webp' },
         { id: 'natures-home-creamy-peanut-butter-340-g', name: 'Nature\'s Home Creamy Peanut Butter', size: '340 g', price: 995, image: '/products/list/natures-home-creamy-peanut-butter-340-g.webp' },
       ],
+      'Hamdard': [
+        { id: 'hamdard-honey-250-g', name: 'Hamdard Honey', size: '250 g', price: 450, image: '/products/list/hamdard-honey-250-g.webp' },
+      ],
     },
     'rice-grains': {
       'Guard': [
@@ -290,6 +297,7 @@ export const listProducts = {
         { id: 'guard-sella-rice-1-kg', name: 'Guard Sella Rice', size: '1 kg', price: 515, image: '/products/list/guard-sella-rice-1-kg.webp' },
         { id: 'guard-brown-rice-1-5-kg', name: 'Guard Brown Rice', size: '1.5 kg', price: 795, image: '/products/list/guard-brown-rice-1-5-kg.webp' },
         { id: 'guard-ultimate-basmati-rice-5-kg', name: 'Guard Ultimate Basmati Rice', size: '5 kg', price: 2695, image: '/products/list/guard-ultimate-basmati-rice-5-kg.webp' },
+        { id: 'guard-super-kernel-basmati-rice-1-kg', name: 'Guard Super Kernel Basmati Rice', size: '1 kg', price: 500, image: '/products/list/guard-super-kernel-basmati-rice-1-kg.webp' },
       ],
       'Imran Super Mart': [
         { id: 'basmati-rice-5-kg', name: 'Basmati Rice', size: '5 kg', price: 2295, image: '/products/loose/basmati-rice.webp' },
@@ -299,6 +307,8 @@ export const listProducts = {
       'Imran Super Mart': [
         { id: 'meetha-soda-100-g', name: 'Meetha Soda', size: '100 g', price: 25, image: '/products/loose/meetha-soda.webp' },
         { id: 'cocoa-powder-80-g', name: 'Cocoa Powder', size: '80 g', price: 410, image: '/products/loose/cocoa-powder.webp' },
+        { id: 'coconut-powder-1-kg', name: 'Coconut Powder', size: '1 kg', price: 1200, image: '/products/loose/coconut-powder.webp' },
+        { id: 'coconut-powder-100-g', name: 'Coconut Powder', size: '100 g', price: 160, image: '/products/loose/coconut-powder.webp' },
       ],
       'Toppings & Syrups': [
         { id: 'youngs-crave-strawberry-topping-623-g', name: 'Young\'s Crave Strawberry Topping', size: '623 g', price: 695, image: '/products/list/youngs-crave-strawberry-topping-623-g.webp' },
@@ -354,6 +364,12 @@ export const listProducts = {
         { id: 'national-banana-jelly-80-g', name: 'National Banana Jelly', size: '80 g', price: 175, image: '/products/list/national-banana-jelly-80-g.webp' },
         { id: 'national-mango-jelly-80-g', name: 'National Mango Jelly', size: '80 g', price: 170, image: '/products/list/national-mango-jelly-80-g.webp' },
       ],
+      'Eka': [
+        { id: 'eka-300-bread-improver-500-g', name: 'Eka-300 Bread Improver', size: '500 g', price: 530, image: '/products/list/eka-300-bread-improver-500-g.webp' },
+      ],
+      'Crispo': [
+        { id: 'crispo-orange-jelly-82-g', name: 'Crispo Orange Jelly', size: '82 g', price: 175, image: '/products/list/crispo-orange-jelly-82-g.webp' },
+      ],
     },
     'pasta-noodles': {
       'Bake Parlor': [
@@ -381,6 +397,7 @@ export const listProducts = {
         { id: 'mara-red-kidney-beans-400-g', name: 'Mara Red Kidney Beans', size: '400 g', price: 295, image: '/products/list/mara-red-kidney-beans-400-g.webp' },
         { id: 'ben-dels-artichoke-hearts-400-g', name: 'Ben-Dels Artichoke Hearts', size: '400 g', price: 845, image: '/products/list/ben-dels-artichoke-hearts-400-g.webp' },
         { id: 'mitchells-sarson-ka-saag-425-g', name: 'Mitchell\'s Sarson Ka Saag', size: '425 g', price: 335, image: '/products/list/mitchells-sarson-ka-saag-425-g.webp' },
+        { id: 'novi-black-beans-400-g', name: 'Novi Black Beans', size: '400 g', price: 475, image: '/products/list/novi-black-beans-400-g.webp' },
       ],
       'Coconut & Condensed Milk': [
         { id: 'suree-thai-coconut-cream-400-ml', name: 'Suree Thai Coconut Cream', size: '400 ml', price: 695, image: '/products/list/suree-thai-coconut-cream-400-ml.webp' },
