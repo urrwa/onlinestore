@@ -107,7 +107,7 @@ export default function Footer() {
         <div className="footer-bottom">
           <div className="footer-bottom-inner">
             <span>© 2026 Imran Super Mart — Madina Town, Faisalabad. All Rights Reserved.</span>
-            <span className="footer-bottom-right">Made with ❤️ for Faisalabad</span>
+            <span className="footer-bottom-right">We deliver all over Pakistan</span>
           </div>
         </div>
 

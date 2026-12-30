@@ -17,8 +17,9 @@ export default function AboutPage() {
           rice, daal and spices.
         </p>
         <p>
-          You can visit our store or order on this website. We deliver in Faisalabad, and you pay in cash when
-          your order arrives. Delivery is free on orders of Rs 2,500 or more.
+          You can visit our store or order on this website. We deliver all over Pakistan, and you pay in
+          cash when your order arrives. Delivery in Faisalabad is free on orders of Rs 2,500 or more. For other
+          cities, the charge depends on the city, and we confirm it by phone before sending your order.
         </p>
         <p>
           If you need help with a product or an order, please call us. See our{' '}
