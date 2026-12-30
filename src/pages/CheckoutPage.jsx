@@ -487,7 +487,7 @@ const pageStyles = `
   .checkout-continue-link:hover { color: #CC0000; }
 
   @media (max-width: 900px) {
-    .checkout-layout { grid-template-columns: 1fr; }
+    .checkout-layout { grid-template-columns: minmax(0, 1fr); }
     .checkout-summary { position: static; }
   }
 `;
