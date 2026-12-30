@@ -1,4 +1,5 @@
 import { useCart } from '../CartContext';
+import ProductPhoto from './ProductPhoto';
 
 export default function ProductCard({ product }) {
   const { cart, addToCart, removeFromCart } = useCart();
@@ -51,7 +52,7 @@ export default function ProductCard({ product }) {
         {/* Right: Image */}
         <div className="pcard-img-wrap">
           {product.image ? (
-            <img src={product.image} alt={product.name} className="pcard-img" loading="lazy" />
+            <ProductPhoto src={product.image} alt={product.name} className="pcard-img" />
           ) : (
             <div className="pcard-img-placeholder">
               <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ddd" strokeWidth="1.5">
