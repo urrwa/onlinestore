@@ -372,6 +372,9 @@ img {
 .photo-pair > img + img { position: absolute; inset: 0; opacity: 0; }
 .photo-pair--second > img { opacity: 0; }
 .photo-pair--second > img + img { opacity: 1; }
+.photo-pair--single > img { transition: transform 0.35s ease; }
+/* The hover rules of the cards also set a transform, so this has to win. */
+.photo-pair.photo-pair--zoom > img { transform: scale(1.7) !important; }
 .photo-pair-dots { display: none; }
 @media (hover: none) {
   .photo-pair-dots {
